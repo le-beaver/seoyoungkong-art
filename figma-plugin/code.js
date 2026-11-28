@@ -10,7 +10,7 @@ const hex = h => { const n = parseInt(h.slice(1), 16); return { r: ((n >> 16) & 
 const solid = h => [{ type: 'SOLID', color: hex(h) }];
 
 let T = null; // theme.json from content.json
-let SITE_URL = ''; // e.g. https://le-beaver.github.io/seoyoungkong-art
+let SITE_URL = ''; // e.g. https://www.seoyoungkong.art
 // Figma only accepts full URLs as links; site-internal links become SITE_URL + path.
 const absUrl = h => !h ? h : /^[a-z]+:/i.test(h) ? h : SITE_URL + (h.startsWith('/') ? h : '/' + h);
 const link = (node, s, e, h) => { try { node.setRangeHyperlink(s, e, { type: 'URL', value: absUrl(h) }); } catch (err) { console.warn('link skipped', h, err); } };

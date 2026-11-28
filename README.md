@@ -3,7 +3,7 @@
 Portfolio of Seoyoung (Elly) Kong, rebuilt from the Squarespace site as a free static site and edited from Figma.
 
 - **Editing guide:** [EDITING.md](EDITING.md)
-- **Live:** https://le-beaver.github.io/seoyoungkong-art/
+- **Live:** https://www.seoyoungkong.art
 
 ## How it fits together
 - `content/site.json` holds every page, section and block (text, image, video, embed, shape, button). It's the single source of content.

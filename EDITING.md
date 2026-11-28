@@ -1,6 +1,6 @@
 # Editing your site from Figma
 
-Your site: **https://le-beaver.github.io/seoyoungkong-art/** (later: your own domain).
+Your site: **https://www.seoyoungkong.art** (seoyoungkong.art and the old le-beaver.github.io/seoyoungkong-art address both forward there).
 Your Figma file: **https://www.figma.com/design/jTcylE29HWPZX0raAYuQmM** (“Seoyoung Site”).
 It costs nothing to run. The only bill is your domain.
 
@@ -48,15 +48,10 @@ Make all changes inside the **Site · …** pages, directly inside a **Section**
 - **Rebuild** replaces the Site · pages with what's live now. Publish your edits before you press it.
 - **History.** Every change is saved as a commit on GitHub, so anything can be undone.
 
-## Connecting seoyoungkong.art later
-1. In the repo on GitHub: **Settings** → **Pages** → **Custom domain** → type `www.seoyoungkong.art` → **Save**.
-2. At your domain registrar, add these DNS records:
-   - `CNAME` for `www` → `le-beaver.github.io`
-   - `A` records for the bare domain `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-3. Run:
-   ```bash
-   gh variable set CUSTOM_DOMAIN --repo le-beaver/seoyoungkong-art --body "www.seoyoungkong.art"
-   ```
-   Then re-run the **Deploy site** action on GitHub, or ask Claude to.
-4. Once GitHub shows the certificate, tick **Enforce HTTPS**.
-5. Optional: update the address in the plugin's **Website address** box.
+## Your domain (done 2026-11-28)
+seoyoungkong.art is registered at Squarespace Domains (domain only, about $20/year). Its DNS points at GitHub Pages:
+- `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+- `CNAME` for `www` → `le-beaver.github.io`
+- `3d` → your 3D portfolio (Firebase), unchanged.
+
+GitHub: repo **Settings → Pages** has custom domain `www.seoyoungkong.art` with HTTPS enforced, and the repo variable `CUSTOM_DOMAIN` is `www.seoyoungkong.art`, so the site builds for the domain root. Don't delete those, or the site goes back to the github.io address.

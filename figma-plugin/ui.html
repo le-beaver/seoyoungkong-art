@@ -23,7 +23,7 @@
 <p>Edit text and images on the “Site · …” pages. Keep this window open and your edits go live by themselves about 20 seconds after you stop editing, or press Publish.</p>
 
 <label for="site">Website address</label>
-<input id="site" placeholder="https://le-beaver.github.io/seoyoungkong-art">
+<input id="site" placeholder="https://www.seoyoungkong.art">
 
 <button id="build" class="secondary">Rebuild Figma pages from the live site</button>
 <p class="warn" style="margin-top:6px">Rebuilding replaces the “Site · …” pages with what is live now. Publish your edits first.</p>
@@ -151,7 +151,10 @@ let waiters = {};
 onmessage = e => {
   const m = e.data.pluginMessage; if (!m) return;
   if (m.type === 'settings') {
-    $('site').value = m.settings.site || 'https://le-beaver.github.io/seoyoungkong-art';
+    // the site moved from github.io to its own domain; old saved addresses are upgraded
+    const s = (m.settings.site || '').replace(/\/$/, '');
+    $('site').value = !s || s === 'https://le-beaver.github.io/seoyoungkong-art' ? 'https://www.seoyoungkong.art' : s;
+    if (s !== $('site').value) setTimeout(save, 0);
     $('repo').value = m.settings.repo || 'le-beaver/seoyoungkong-art';
     $('token').value = m.settings.token || '';
     $('auto').checked = m.settings.auto !== false;
