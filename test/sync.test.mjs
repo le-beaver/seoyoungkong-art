@@ -155,6 +155,25 @@ check('moving a layer back restores its original area', load().pages[0].sections
   homeSec.children.pop();
 }
 
+// 3d) Sections reordered / deleted in Figma follow on the site (art page: swap last two, drop the second)
+{
+  const art = pages.find(p => pd(p).slug === '/art');
+  const ids = () => load().pages.find(p => p.slug === 'art').sections.map(s => s.sid);
+  run(write('f3d0.json', doc));   // snapshot sids
+  const all = ids(), n = all.length;
+  const fr = art.children.slice();
+  const a = fr[n - 2], b = fr[n - 1], ya = a.absoluteBoundingBox.y, yb = b.absoluteBoundingBox.y;
+  a.absoluteBoundingBox = { ...a.absoluteBoundingBox, y: yb }; b.absoluteBoundingBox = { ...b.absoluteBoundingBox, y: ya };
+  const saved = art.children; art.children = fr.filter((_, i) => i !== 1); doc.version = 'v3d';
+  const want = all.filter((_, i) => i !== 1); want.push(want.splice(want.length - 2, 1)[0]);
+  run(write('f3d.json', doc));
+  check('deleted section frame removes the section', ids().length === n - 1 && !ids().includes(all[1]), `${n} -> ${ids().length}`);
+  check('swapped section frames reorder the sections', ids().join() === want.join(), ids().join());
+  run(write('f3d2.json', doc));   // same drawing again: must stay stable
+  check('re-running the same drawing keeps the order', ids().join() === want.join());
+  art.children = saved; doc.version = 'v3d3';
+}
+
 // 4) Safety: wiping a page in Figma does not wipe the site
 const adw = pages.find(p => pd(p).slug === '/ad-work'); adw.children.forEach(s => (s.children = [])); doc.version = 'v4';
 o = run(write('f4.json', doc));

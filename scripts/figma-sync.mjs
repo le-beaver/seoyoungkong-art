@@ -145,21 +145,34 @@ const pageFrames = [];
 })(file.document);
 if (!pageFrames.length) { console.log('No "Site · …" pages in this Figma file yet. Run the plugin once.'); process.exit(0); }
 
-const newState = { version: file.version, nodes: { ...state.nodes } };
+const newState = { version: file.version, nodes: { ...state.nodes }, seeds: { ...(state.seeds || {}) } };
+let sidsAdded = false;
 
 for (const pf of pageFrames) {
   const slug = (pd(pf).slug || '').replace(/^\//, '');
   const page = slug === '__footer' ? { title: 'Footer', sections: site.footer.sections } : site.pages.find(p => p.slug === slug);
   if (!page) { console.log('Skipping unknown page', slug); continue; }
   const sectionFrames = (pf.children || []).filter(c => pd(c).kind === 'section');
+  const isFooter = slug === '__footer';
+  // Sections carry a stable sid. Figma frames carry the index they were drawn with; the order list for that
+  // drawing (its seed) is remembered so reordering sections here never scrambles later syncs.
+  let sidN = Math.max(-1, ...page.sections.map(s => +String(s.sid || '').replace(/\D/g, '') || -1));
+  for (const s of page.sections) if (!s.sid) { s.sid = 's' + (++sidN); sidsAdded = true; }
+  const seed = sectionFrames.length ? pd(sectionFrames[0]).seed : '';
+  const snap = state.seeds && state.seeds[slug];
+  const drawOrder = snap && snap.seed === seed ? snap.order : page.sections.map(s => s.sid);
+  newState.seeds[slug] = { seed, order: drawOrder };
+  const kept = new Map();   // sid -> frame y
   // Galleries are read-only in Figma (and older Figma files don't draw them at all), so they never count or get deleted.
-  let seen = 0, total = page.sections.reduce((n, s) => n + s.blocks.filter(b => b.type !== 'gallery').length, 0);
+  let seen = 0, total = 0;
   const pending = [];
 
   for (const sf of sectionFrames) {
     const si = +pd(sf).index;
-    const sec = page.sections[si];
+    const sec = page.sections.find(x => x.sid === drawOrder[si]);
     if (!sec) continue;
+    kept.set(sec.sid, sf.absoluteBoundingBox ? sf.absoluteBoundingBox.y : 0);
+    total += sec.blocks.filter(b => b.type !== 'gallery').length;
     const padTop = +pd(sf).padTop || 0;
     const present = new Set();
     const seenIds = new Set();   // block ids already used by an earlier layer in this section
@@ -313,11 +326,21 @@ for (const pf of pageFrames) {
     continue;
   }
   for (const fn of pending) await fn();
+
+  // Sections deleted or moved in Figma. Needs at least one section frame, never touches the footer.
+  if (!isFooter && kept.size) {
+    const gone = page.sections.filter(x => !kept.has(x.sid));
+    for (const g of gone) out(`${page.title}: removed section ${g.sid} (${g.blocks.length} blocks)`);
+    const rest = page.sections.filter(x => kept.has(x.sid));
+    rest.sort((a, b) => kept.get(a.sid) - kept.get(b.sid));
+    if (rest.some((x, i) => x !== page.sections.filter(y => kept.has(y.sid))[i])) out(`${page.title}: sections reordered`);
+    page.sections.splice(0, page.sections.length, ...rest);
+  }
 }
 
 if (!DRY) {
   fs.writeFileSync(STATE_PATH, JSON.stringify(newState, null, 2) + '\n');
-  if (changes.length) fs.writeFileSync(SITE_PATH, JSON.stringify(site, null, 2));
+  if (changes.length || sidsAdded) fs.writeFileSync(SITE_PATH, JSON.stringify(site, null, 2));
 }
 const summary = changes.length ? `Figma edits: ${changes.length} change(s)\n\n- ${changes.join('\n- ')}` : 'No content changes.';
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `changed=${changes.length ? 'true' : 'false'}\n`);

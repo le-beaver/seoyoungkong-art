@@ -45,22 +45,9 @@
           "trim": true
         },
         {
-          "label": "The Spatialist",
-          "at": "2ac64c540942a9850700",
-          "img": "2ac64c540942a9850700",
-          "logo": true,
-          "trim": true
-        },
-        {
           "label": "Ninja Crispi",
           "at": "0852acf73cebed2b13d8",
           "img": "0852acf73cebed2b13d8",
-          "logo": true
-        },
-        {
-          "label": "Fiora",
-          "at": "yui_3_17_2_1_1764485881967_9286",
-          "img": "yui_3_17_2_1_1764485881967_9286",
           "logo": true
         },
         {
@@ -128,11 +115,6 @@
           "img": "8903e21edec351fcc946"
         },
         {
-          "label": "Magazine",
-          "at": "914e38d9bf6d87729afc",
-          "img": "6630826b66b60cee7464"
-        },
-        {
           "label": "Comic",
           "at": "120d2eecc2582e3dac5f",
           "img": "400d341baa25b8640313"
@@ -196,7 +178,8 @@
             "scaled": false,
             "html": "<pre style=\"text-align:center\"><code>Connect with me: ellyk0310@gmail.com</code></pre>"
           }
-        ]
+        ],
+        "sid": "s0"
       }
     ]
   },
@@ -536,7 +519,8 @@
               "scaled": false,
               "html": "<p class=\"sqsrte-large\" style=\"text-align: center\"><strong><span class=\"sqsrte-text-color--white\">Have Time? Click Here to see my interactive Portfolio</span></strong></p>"
             }
-          ]
+          ],
+          "sid": "s0"
         }
       ]
     },
@@ -575,7 +559,8 @@
               "scaled": true,
               "html": "<p class=\"sqsrte-large\" data-rte-preserve-empty=\"true\">AD Work</p>"
             }
-          ]
+          ],
+          "sid": "s0"
         },
         {
           "theme": "white",
@@ -628,7 +613,8 @@
               "alt": "",
               "dims": "678x678"
             }
-          ]
+          ],
+          "sid": "s1"
         },
         {
           "theme": "white",
@@ -906,7 +892,8 @@
               "scaled": false,
               "html": "<p data-rte-preserve-empty=\"true\">With the current state of the world, where more people live farther apart yet are connected by technology, we sometimes forget about those who really matter. However, even if we remember to call, especially our parents, what do we even talk about? Give yourself a reason to call by gamifying the connection. (Yes, it’s true, we made the integration.)</p>"
             }
-          ]
+          ],
+          "sid": "s2"
         },
         {
           "theme": "black",
@@ -959,7 +946,8 @@
               "alt": "",
               "dims": "354x630"
             }
-          ]
+          ],
+          "sid": "s3"
         },
         {
           "theme": "black",
@@ -1111,7 +1099,8 @@
               "scaled": false,
               "html": "<p data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--white\">Whether we intend to or not, taking on any endurance sport will oftentimes leave us working hard alone. Working out will always be difficult, but having a community to fall back on makes it easier.</span></p>"
             }
-          ]
+          ],
+          "sid": "s4"
         },
         {
           "theme": "white",
@@ -1144,7 +1133,8 @@
               "alt": "",
               "dims": "2453x1409"
             }
-          ]
+          ],
+          "sid": "s5"
         },
         {
           "theme": "white",
@@ -1320,7 +1310,8 @@
               "scaled": false,
               "html": "<p data-rte-preserve-empty=\"true\">Owning a cat introduces a kind of psychological chaos, where their unpredictable behavior makes owners overanalyze, question everything, and ultimately change their own behavior to keep the peace. So we reframed cat ownership for what it really feels like: a one-sided, slightly toxic relationship. But maybe it’s all in your head?</p>"
             }
-          ]
+          ],
+          "sid": "s6"
         },
         {
           "theme": "black",
@@ -1373,7 +1364,8 @@
               "alt": "",
               "dims": "929x929"
             }
-          ]
+          ],
+          "sid": "s7"
         },
         {
           "theme": "black-bold",
@@ -1567,400 +1559,337 @@
               "scaled": false,
               "html": "<p data-rte-preserve-empty=\"true\"><strong>Sometimes you need a break, a break from everything, a break to hide away from the rest of the world, where no one will find you. The Great Basin National Park is tucked away where no one visits. Lose yourself amongst the caves, trees, and stars.</strong></p>"
             }
-          ]
+          ],
+          "sid": "s8"
         },
         {
-          "theme": "white",
+          "theme": "black-bold",
           "padTop": "calc(0vmax / 10)",
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
           "width": "full-bleed",
-          "rowsMobile": 7,
-          "rowsDesktop": 5,
+          "rowsMobile": 13,
+          "rowsDesktop": 8,
           "rowScale": 0.0215,
           "gap": 11,
           "blocks": [
             {
-              "id": "2ac64c540942a9850700",
-              "type": "image",
-              "m": {
-                "area": "1/2/7/10",
-                "z": 9,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "2/9/5/19",
-                "z": 8,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-2ac64c540942a9850700 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/464;\n      }\n      #block-2ac64c540942a9850700 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-2ac64c540942a9850700 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-2ac64c540942a9850700 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-2ac64c540942a9850700 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/map-out-rooms-with-cleans-10-76c9244e.webp",
-              "alt": "",
-              "dims": "1920x464"
-            }
-          ]
-        },
-        {
-          "theme": "white",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 219,
-          "rowsDesktop": 86,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "f8d20975a3632b5f23c2",
-              "type": "image",
-              "m": {
-                "area": "3/2/18/10",
-                "z": 3,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "32/2/47/10",
-                "z": 3,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-f8d20975a3632b5f23c2 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1556/1949;\n      }\n      #block-f8d20975a3632b5f23c2 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-f8d20975a3632b5f23c2 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-f8d20975a3632b5f23c2 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-f8d20975a3632b5f23c2 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/google-serp-feng-shui-mockup-final-0c94280d.webp",
-              "alt": "",
-              "dims": "1556x1949",
-              "lightbox": "dark"
-            },
-            {
-              "id": "d9d0d148094d1df9642b",
-              "type": "image",
-              "m": {
-                "area": "18/2/33/10",
-                "z": 4,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "32/10/47/26",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-d9d0d148094d1df9642b {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1705/1040;\n      }\n      #block-d9d0d148094d1df9642b .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-d9d0d148094d1df9642b .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-d9d0d148094d1df9642b .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-d9d0d148094d1df9642b {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/14-a82993f9.webp",
-              "alt": "",
-              "dims": "1705x1040",
-              "lightbox": "dark"
-            },
-            {
-              "id": "09bec9024b494a543508",
-              "type": "image",
-              "m": {
-                "area": "33/2/48/10",
-                "z": 8,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "47/14/57/26",
-                "z": 7,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-09bec9024b494a543508 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-09bec9024b494a543508 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-09bec9024b494a543508 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-09bec9024b494a543508 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-09bec9024b494a543508 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/18-bb8e0957.webp",
-              "alt": "",
-              "dims": "1920x1080",
-              "lightbox": "dark"
-            },
-            {
-              "id": "8353c6fefbe438079dfa",
-              "type": "image",
-              "m": {
-                "area": "48/2/63/10",
-                "z": 4,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "6/2/21/10",
-                "z": 4,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-8353c6fefbe438079dfa {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1080/1350;\n      }\n      #block-8353c6fefbe438079dfa .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-8353c6fefbe438079dfa .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-8353c6fefbe438079dfa .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-8353c6fefbe438079dfa {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/1-3da9a304.webp",
-              "alt": "",
-              "dims": "1080x1350",
-              "lightbox": "dark"
-            },
-            {
-              "id": "546825d9e2b259b4e4d1",
-              "type": "image",
-              "m": {
-                "area": "63/2/78/10",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "6/10/21/18",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-546825d9e2b259b4e4d1 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1080/1350;\n      }\n      #block-546825d9e2b259b4e4d1 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-546825d9e2b259b4e4d1 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-546825d9e2b259b4e4d1 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-546825d9e2b259b4e4d1 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/2-06987957.webp",
-              "alt": "",
-              "dims": "1080x1350",
-              "lightbox": "dark"
-            },
-            {
-              "id": "a0e837b3bf9e3515454f",
-              "type": "image",
-              "m": {
-                "area": "78/2/93/10",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "6/18/21/26",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-a0e837b3bf9e3515454f {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1080/1350;\n      }\n      #block-a0e837b3bf9e3515454f .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-a0e837b3bf9e3515454f .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-a0e837b3bf9e3515454f .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-a0e837b3bf9e3515454f {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/3-c56a72c9.webp",
-              "alt": "",
-              "dims": "1080x1350",
-              "lightbox": "dark"
-            },
-            {
-              "id": "cc38137f5f90f72f4353",
-              "type": "image",
-              "m": {
-                "area": "93/2/108/10",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "21/2/32/14",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-cc38137f5f90f72f4353 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-cc38137f5f90f72f4353 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-cc38137f5f90f72f4353 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-cc38137f5f90f72f4353 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-cc38137f5f90f72f4353 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/16-e8eab677.webp",
-              "alt": "",
-              "dims": "1920x1080",
-              "lightbox": "dark"
-            },
-            {
-              "id": "34560bee5f73ed690419",
-              "type": "image",
-              "m": {
-                "area": "108/2/123/10",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "21/14/32/26",
-                "z": 7,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-34560bee5f73ed690419 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-34560bee5f73ed690419 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-34560bee5f73ed690419 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-34560bee5f73ed690419 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-34560bee5f73ed690419 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/map-out-rooms-with-cleans-9-5ecc3bcd.webp",
-              "alt": "",
-              "dims": "1920x1080",
-              "lightbox": "dark"
-            },
-            {
-              "id": "ecf9f8a66b94e46511e1",
-              "type": "image",
-              "m": {
-                "area": "123/2/138/10",
-                "z": 7,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "47/2/57/14",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-ecf9f8a66b94e46511e1 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-ecf9f8a66b94e46511e1 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-ecf9f8a66b94e46511e1 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-ecf9f8a66b94e46511e1 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-ecf9f8a66b94e46511e1 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/17-46632b18.webp",
-              "alt": "",
-              "dims": "1920x1080",
-              "lightbox": "dark"
-            },
-            {
-              "id": "46754c4993bead85a448",
-              "type": "image",
-              "m": {
-                "area": "138/2/153/10",
-                "z": 9,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "57/14/67/26",
-                "z": 8,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-46754c4993bead85a448 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-46754c4993bead85a448 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-46754c4993bead85a448 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-46754c4993bead85a448 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-46754c4993bead85a448 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/20-557244d1.webp",
-              "alt": "",
-              "dims": "1920x1080",
-              "lightbox": "dark"
-            },
-            {
-              "id": "7f19040e9734d8e7d9b8",
-              "type": "image",
-              "m": {
-                "area": "153/2/168/10",
-                "z": 8,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "57/2/67/14",
-                "z": 7,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-7f19040e9734d8e7d9b8 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-7f19040e9734d8e7d9b8 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-7f19040e9734d8e7d9b8 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-7f19040e9734d8e7d9b8 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-7f19040e9734d8e7d9b8 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/19-60e0ca52.webp",
-              "alt": "",
-              "dims": "1920x1080",
-              "lightbox": "dark"
-            },
-            {
-              "id": "3ba997516ec789b425bd",
-              "type": "image",
-              "m": {
-                "area": "168/2/183/10",
-                "z": 9,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "66/2/87/26",
-                "z": 8,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-3ba997516ec789b425bd {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-3ba997516ec789b425bd .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-3ba997516ec789b425bd .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-3ba997516ec789b425bd .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-3ba997516ec789b425bd {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/map-out-rooms-with-cleans-7-07b6ccdb.webp",
-              "alt": "",
-              "dims": "1920x1080",
-              "lightbox": "dark"
-            },
-            {
-              "id": "f9769e4c4f3fdcc6e622",
+              "id": "52920525f8e935673b5d",
               "type": "text",
               "m": {
-                "area": "183/2/184/10",
-                "z": 4,
+                "area": "1/3/8/9",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "1/2/4/16",
+                "z": 9,
                 "justify": "flex-end",
                 "align": "flex-end"
               },
-              "d": {
-                "area": "79/2/81/10",
-                "z": 5,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-f9769e4c4f3fdcc6e622 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-f9769e4c4f3fdcc6e622 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-f9769e4c4f3fdcc6e622 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-f9769e4c4f3fdcc6e622 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-f9769e4c4f3fdcc6e622 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-f9769e4c4f3fdcc6e622 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-f9769e4c4f3fdcc6e622 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-f9769e4c4f3fdcc6e622 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "css": "#block-52920525f8e935673b5d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-52920525f8e935673b5d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-52920525f8e935673b5d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-52920525f8e935673b5d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-52920525f8e935673b5d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-52920525f8e935673b5d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-52920525f8e935673b5d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-52920525f8e935673b5d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--black\">The Spatialist</span></h3>"
+              "html": "<h1><span class=\"sqsrte-text-color--black\">Set Experience</span></h1>"
             },
             {
-              "id": "60464ec0c5d22ccedef1",
-              "type": "text",
+              "id": "yui_3_17_2_1_1764485881967_9841",
+              "type": "image",
               "m": {
-                "area": "184/2/193/10",
+                "area": "8/2/14/10",
+                "z": 6,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "5/11/9/17",
+                "z": 5,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-yui_3_17_2_1_1764485881967_9841 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/untitled-design-2-2ea7025c.webp",
+              "alt": "",
+              "dims": "1920x1080"
+            }
+          ],
+          "sid": "s15"
+        },
+        {
+          "theme": "black",
+          "padTop": "calc(0vmax / 10)",
+          "padBottom": "calc(0vmax / 10)",
+          "height": "custom",
+          "width": "full-bleed",
+          "rowsMobile": 44,
+          "rowsDesktop": 10,
+          "rowScale": 0.0215,
+          "gap": 11,
+          "blocks": [
+            {
+              "id": "cc1d1005ffd7c05a5ee9",
+              "type": "video",
+              "m": {
+                "area": "1/2/9/10",
+                "z": 7,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/2/11/10",
+                "z": 7,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-cc1d1005ffd7c05a5ee9 {\n  }\n  #block-cc1d1005ffd7c05a5ee9 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-cc1d1005ffd7c05a5ee9 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-cc1d1005ffd7c05a5ee9 {\n    }\n@media screen and (max-width: 767px) {\n#block-cc1d1005ffd7c05a5ee9 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-cc1d1005ffd7c05a5ee9 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-cc1d1005ffd7c05a5ee9 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-cc1d1005ffd7c05a5ee9 { background-color: transparent; }\n          #block-cc1d1005ffd7c05a5ee9 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "b9e46119-c99e-470e-ba10-16de0e00a3de",
+                "aspect": 1.7833333333333334,
+                "duration": 16.5
+              }
+            },
+            {
+              "id": "e9e521ecc3973aa099ae",
+              "type": "video",
+              "m": {
+                "area": "11/2/19/10",
+                "z": 8,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/10/11/18",
+                "z": 8,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-e9e521ecc3973aa099ae {\n  }\n  #block-e9e521ecc3973aa099ae .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-e9e521ecc3973aa099ae {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-e9e521ecc3973aa099ae {\n    }\n@media screen and (max-width: 767px) {\n#block-e9e521ecc3973aa099ae {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-e9e521ecc3973aa099ae .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-e9e521ecc3973aa099ae { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-e9e521ecc3973aa099ae { background-color: transparent; }\n          #block-e9e521ecc3973aa099ae .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "148240f1-7901-44d6-86aa-c55bd5569995",
+                "aspect": 1.7796296296296297,
+                "duration": 14.733333
+              }
+            },
+            {
+              "id": "f3e527e0401f6eae73e2",
+              "type": "video",
+              "m": {
+                "area": "19/2/27/10",
                 "z": 9,
                 "justify": "flex-start",
                 "align": "flex-start"
               },
               "d": {
-                "area": "1/2/3/26",
+                "area": "4/18/11/26",
                 "z": 9,
                 "justify": "flex-start",
                 "align": "flex-start"
               },
-              "css": "#block-60464ec0c5d22ccedef1 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-60464ec0c5d22ccedef1 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-60464ec0c5d22ccedef1 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-60464ec0c5d22ccedef1 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-60464ec0c5d22ccedef1 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-60464ec0c5d22ccedef1 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-60464ec0c5d22ccedef1 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-60464ec0c5d22ccedef1 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "css": "#block-f3e527e0401f6eae73e2 {\n  }\n  #block-f3e527e0401f6eae73e2 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-f3e527e0401f6eae73e2 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-f3e527e0401f6eae73e2 {\n    }\n@media screen and (max-width: 767px) {\n#block-f3e527e0401f6eae73e2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-f3e527e0401f6eae73e2 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-f3e527e0401f6eae73e2 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-f3e527e0401f6eae73e2 { background-color: transparent; }\n          #block-f3e527e0401f6eae73e2 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "d2dfc53a-57c0-47f7-8b93-74ac5b7423d7",
+                "aspect": 1.7814814814814814,
+                "duration": 15.833333
+              }
+            },
+            {
+              "id": "55eee1582bfeffae0937",
+              "type": "text",
+              "m": {
+                "area": "27/2/36/10",
+                "z": 11,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "2/2/4/26",
+                "z": 11,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-55eee1582bfeffae0937 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-55eee1582bfeffae0937 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-55eee1582bfeffae0937 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-55eee1582bfeffae0937 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-55eee1582bfeffae0937 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
               "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
-              "id": "73c775f8f2c774b7d3e9",
+              "id": "b83886b0de7427d03dcf",
               "type": "text",
               "m": {
-                "area": "193/2/202/10",
-                "z": 10,
+                "area": "36/2/45/10",
+                "z": 12,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "3/2/4/26",
+                "z": 12,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-b83886b0de7427d03dcf {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b83886b0de7427d03dcf .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b83886b0de7427d03dcf {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b83886b0de7427d03dcf {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b83886b0de7427d03dcf .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<p><span class=\"sqsrte-text-color--black\">Pre-Production Assistant and Storyboard Artist : Seoyoung (Elly) Kong | Director: Scott Rice</span></p>"
+            }
+          ],
+          "sid": "s16"
+        },
+        {
+          "theme": "black",
+          "padTop": "calc(0vmax / 10)",
+          "padBottom": "calc(0vmax / 10)",
+          "height": "custom",
+          "width": "full-bleed",
+          "rowsMobile": 6,
+          "rowsDesktop": 6,
+          "rowScale": 0.0215,
+          "gap": 11,
+          "blocks": [
+            {
+              "id": "yui_3_17_2_1_1764485881967_10453",
+              "type": "image",
+              "m": {
+                "area": "1/2/7/10",
+                "z": 1,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "2/11/6/17",
+                "z": 1,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-yui_3_17_2_1_1764485881967_10453 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1146/644;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-yui_3_17_2_1_1764485881967_10453 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
+              "src": "/media/screenshot-2025-11-30-at-1-30-42-am-1f3cd859.webp",
+              "alt": "",
+              "dims": "1146x644"
+            }
+          ],
+          "sid": "s18"
+        },
+        {
+          "theme": "black",
+          "padTop": "calc(0vmax / 10)",
+          "padBottom": "calc(0vmax / 10)",
+          "height": "custom",
+          "width": "full-bleed",
+          "rowsMobile": 44,
+          "rowsDesktop": 10,
+          "rowScale": 0.0215,
+          "gap": 11,
+          "blocks": [
+            {
+              "id": "8de3e709b13b2c3bccf2",
+              "type": "video",
+              "m": {
+                "area": "1/2/9/10",
+                "z": 7,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/2/11/10",
+                "z": 7,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-8de3e709b13b2c3bccf2 {\n  }\n  #block-8de3e709b13b2c3bccf2 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-8de3e709b13b2c3bccf2 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-8de3e709b13b2c3bccf2 {\n    }\n@media screen and (max-width: 767px) {\n#block-8de3e709b13b2c3bccf2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-8de3e709b13b2c3bccf2 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-8de3e709b13b2c3bccf2 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-8de3e709b13b2c3bccf2 { background-color: transparent; }\n          #block-8de3e709b13b2c3bccf2 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "5620e4bd-ecf5-4610-9fd9-29b87d946857",
+                "aspect": 1.7777777777777777,
+                "duration": 17.142125
+              }
+            },
+            {
+              "id": "6be392ec578b8ed57197",
+              "type": "video",
+              "m": {
+                "area": "11/2/19/10",
+                "z": 8,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/10/11/18",
+                "z": 8,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-6be392ec578b8ed57197 {\n  }\n  #block-6be392ec578b8ed57197 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-6be392ec578b8ed57197 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-6be392ec578b8ed57197 {\n    }\n@media screen and (max-width: 767px) {\n#block-6be392ec578b8ed57197 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-6be392ec578b8ed57197 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-6be392ec578b8ed57197 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-6be392ec578b8ed57197 { background-color: transparent; }\n          #block-6be392ec578b8ed57197 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "02a00ff1-d115-438a-ae86-23bb28e3bde5",
+                "aspect": 1.7777777777777777,
+                "duration": 17.142125
+              }
+            },
+            {
+              "id": "311fe5114bd75aac48bb",
+              "type": "video",
+              "m": {
+                "area": "19/2/27/10",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/18/11/26",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-311fe5114bd75aac48bb {\n  }\n  #block-311fe5114bd75aac48bb .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-311fe5114bd75aac48bb {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-311fe5114bd75aac48bb {\n    }\n@media screen and (max-width: 767px) {\n#block-311fe5114bd75aac48bb {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-311fe5114bd75aac48bb .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-311fe5114bd75aac48bb { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-311fe5114bd75aac48bb { background-color: transparent; }\n          #block-311fe5114bd75aac48bb .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "a2e09af6-1713-4304-ae36-2f6479b7d1d4",
+                "aspect": 1.7777777777777777,
+                "duration": 17.142125
+              }
+            },
+            {
+              "id": "af91619ea11701d26a62",
+              "type": "text",
+              "m": {
+                "area": "27/2/36/10",
+                "z": 12,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "1/2/4/26",
+                "z": 12,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-af91619ea11701d26a62 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-af91619ea11701d26a62 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-af91619ea11701d26a62 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-af91619ea11701d26a62 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-af91619ea11701d26a62 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-af91619ea11701d26a62 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
+            },
+            {
+              "id": "d0e68a049ae13e0e5809",
+              "type": "text",
+              "m": {
+                "area": "36/2/45/10",
+                "z": 13,
                 "justify": "flex-start",
                 "align": "flex-start"
               },
               "d": {
                 "area": "2/2/3/26",
-                "z": 10,
+                "z": 13,
                 "justify": "flex-start",
                 "align": "flex-start"
               },
-              "css": "#block-73c775f8f2c774b7d3e9 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-73c775f8f2c774b7d3e9 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-73c775f8f2c774b7d3e9 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-73c775f8f2c774b7d3e9 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-73c775f8f2c774b7d3e9 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-73c775f8f2c774b7d3e9 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-73c775f8f2c774b7d3e9 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-73c775f8f2c774b7d3e9 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "css": "#block-d0e68a049ae13e0e5809 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d0e68a049ae13e0e5809 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d0e68a049ae13e0e5809 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d0e68a049ae13e0e5809 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d0e68a049ae13e0e5809 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong and Hailey Flemons</p>"
-            },
-            {
-              "id": "5cd557237055c02fa0e6",
-              "type": "text",
-              "m": {
-                "area": "202/2/211/10",
-                "z": 10,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "3/2/8/26",
-                "z": 10,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-5cd557237055c02fa0e6 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-5cd557237055c02fa0e6 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-5cd557237055c02fa0e6 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-5cd557237055c02fa0e6 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-5cd557237055c02fa0e6 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-5cd557237055c02fa0e6 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-5cd557237055c02fa0e6 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-5cd557237055c02fa0e6 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>"
-            },
-            {
-              "id": "3481402fb45ad64fb1ff",
-              "type": "text",
-              "m": {
-                "area": "211/2/220/10",
-                "z": 11,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/2/7/26",
-                "z": 11,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-3481402fb45ad64fb1ff {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-3481402fb45ad64fb1ff .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-3481402fb45ad64fb1ff {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-3481402fb45ad64fb1ff {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-3481402fb45ad64fb1ff {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-3481402fb45ad64fb1ff {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-3481402fb45ad64fb1ff {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-3481402fb45ad64fb1ff .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">Growing families lead transitional and optimized lives, wanting to invest in their future. Lovesac’s Sactionals are rearrangeable, easily fixable, and long-lasting, and those considering buying one usually have a Roomba. By targeting these affluent families with big homes that need cleaning and rearranging, The Spatialist helps you reorganize your space with the optimal Feng Shui flow for whatever part of life fits their needs.</p>"
+              "html": "<p><span class=\"sqsrte-text-color--black\">Pre-Production and On-Set Production Assistant / Pitch Designer : Seoyoung (Elly) Kong | Director: Scott Rice</span></p>"
             }
-          ]
+          ],
+          "sid": "s19"
         },
         {
           "theme": "black",
@@ -2013,7 +1942,8 @@
               "alt": "",
               "dims": "2500x495"
             }
-          ]
+          ],
+          "sid": "s11"
         },
         {
           "theme": "black",
@@ -2165,665 +2095,8 @@
               "scaled": false,
               "html": "<p data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--white\">Sometimes, it feels like nothing ever goes your way. But with the Ninja Crispi, your meals never miss a beat. Food should be reliable, the certainty you can count on when nothing else seems to go as planned. Because some days, it’s not about getting everything right, but knowing at least one thing will be.</span></p>"
             }
-          ]
-        },
-        {
-          "theme": "white-bold",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 6,
-          "rowsDesktop": 7,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "yui_3_17_2_1_1764485881967_9286",
-              "type": "image",
-              "m": {
-                "area": "1/2/7/10",
-                "z": 1,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "2/11/7/17",
-                "z": 1,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-yui_3_17_2_1_1764485881967_9286 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1200/1200;\n      }\n      #block-yui_3_17_2_1_1764485881967_9286 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9286 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9286 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/222031-btdouble-4pk-lavender-bf0270c1.webp",
-              "alt": "",
-              "dims": "1200x1200"
-            }
-          ]
-        },
-        {
-          "theme": "white-bold",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 44,
-          "rowsDesktop": 26,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "yui_3_17_2_1_1763753672970_770928",
-              "type": "video",
-              "m": {
-                "area": "2/2/9/10",
-                "z": 14,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "6/2/27/26",
-                "z": 14,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-yui_3_17_2_1_1763753672970_770928 {\n  }\n  #block-yui_3_17_2_1_1763753672970_770928 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-yui_3_17_2_1_1763753672970_770928 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-yui_3_17_2_1_1763753672970_770928 {\n    }\n@media screen and (max-width: 767px) {\n#block-yui_3_17_2_1_1763753672970_770928 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-yui_3_17_2_1_1763753672970_770928 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-yui_3_17_2_1_1763753672970_770928 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-yui_3_17_2_1_1763753672970_770928 { background-color: transparent; }\n          #block-yui_3_17_2_1_1763753672970_770928 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "3f90cd68-e95e-49e5-9ea4-dcd3c5cb630f",
-                "aspect": 1.7777777777777777,
-                "duration": 30.03
-              }
-            },
-            {
-              "id": "c1415d1c1c366152aa1a",
-              "type": "text",
-              "m": {
-                "area": "9/2/18/10",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "1/2/3/26",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-c1415d1c1c366152aa1a {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-c1415d1c1c366152aa1a .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-c1415d1c1c366152aa1a {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-c1415d1c1c366152aa1a {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-c1415d1c1c366152aa1a {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-c1415d1c1c366152aa1a {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-c1415d1c1c366152aa1a {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-c1415d1c1c366152aa1a .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
-            },
-            {
-              "id": "916aa6a81b16de42678a",
-              "type": "text",
-              "m": {
-                "area": "18/2/27/10",
-                "z": 10,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "2/2/3/26",
-                "z": 10,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-916aa6a81b16de42678a {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-916aa6a81b16de42678a .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-916aa6a81b16de42678a {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-916aa6a81b16de42678a {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-916aa6a81b16de42678a {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-916aa6a81b16de42678a {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-916aa6a81b16de42678a {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-916aa6a81b16de42678a .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--black\">AD/CW: Seoyoung (Elly) Kong</span></p>"
-            },
-            {
-              "id": "b038339c851904d8765c",
-              "type": "text",
-              "m": {
-                "area": "27/2/36/10",
-                "z": 10,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "3/2/5/26",
-                "z": 10,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-b038339c851904d8765c {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b038339c851904d8765c .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b038339c851904d8765c {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b038339c851904d8765c {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b038339c851904d8765c {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b038339c851904d8765c {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b038339c851904d8765c {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b038339c851904d8765c .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>"
-            },
-            {
-              "id": "c04edcf8d2301f27775d",
-              "type": "text",
-              "m": {
-                "area": "36/2/45/10",
-                "z": 11,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/2/6/26",
-                "z": 11,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-c04edcf8d2301f27775d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-c04edcf8d2301f27775d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-c04edcf8d2301f27775d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-c04edcf8d2301f27775d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-c04edcf8d2301f27775d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-c04edcf8d2301f27775d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-c04edcf8d2301f27775d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-c04edcf8d2301f27775d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--black\">We feel like we don’t have time anymore to even respond to friends or learn something new. Just like how you have time to have thoughts under the shower, you can also have potty breaks. You can utilize the time you didn’t realize you always had.</span></p>"
-            }
-          ]
-        },
-        {
-          "theme": "black-bold",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 13,
-          "rowsDesktop": 8,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "52920525f8e935673b5d",
-              "type": "text",
-              "m": {
-                "area": "1/3/8/9",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "1/2/4/16",
-                "z": 9,
-                "justify": "flex-end",
-                "align": "flex-end"
-              },
-              "css": "#block-52920525f8e935673b5d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-52920525f8e935673b5d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-52920525f8e935673b5d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-52920525f8e935673b5d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-52920525f8e935673b5d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-52920525f8e935673b5d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-52920525f8e935673b5d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-52920525f8e935673b5d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h1><span class=\"sqsrte-text-color--black\">Set Experience</span></h1>"
-            },
-            {
-              "id": "yui_3_17_2_1_1764485881967_9841",
-              "type": "image",
-              "m": {
-                "area": "8/2/14/10",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "5/11/9/17",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-yui_3_17_2_1_1764485881967_9841 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/untitled-design-2-2ea7025c.webp",
-              "alt": "",
-              "dims": "1920x1080"
-            }
-          ]
-        },
-        {
-          "theme": "black",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 44,
-          "rowsDesktop": 10,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "cc1d1005ffd7c05a5ee9",
-              "type": "video",
-              "m": {
-                "area": "1/2/9/10",
-                "z": 7,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/2/11/10",
-                "z": 7,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-cc1d1005ffd7c05a5ee9 {\n  }\n  #block-cc1d1005ffd7c05a5ee9 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-cc1d1005ffd7c05a5ee9 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-cc1d1005ffd7c05a5ee9 {\n    }\n@media screen and (max-width: 767px) {\n#block-cc1d1005ffd7c05a5ee9 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-cc1d1005ffd7c05a5ee9 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-cc1d1005ffd7c05a5ee9 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-cc1d1005ffd7c05a5ee9 { background-color: transparent; }\n          #block-cc1d1005ffd7c05a5ee9 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "b9e46119-c99e-470e-ba10-16de0e00a3de",
-                "aspect": 1.7833333333333334,
-                "duration": 16.5
-              }
-            },
-            {
-              "id": "e9e521ecc3973aa099ae",
-              "type": "video",
-              "m": {
-                "area": "11/2/19/10",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/10/11/18",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-e9e521ecc3973aa099ae {\n  }\n  #block-e9e521ecc3973aa099ae .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-e9e521ecc3973aa099ae {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-e9e521ecc3973aa099ae {\n    }\n@media screen and (max-width: 767px) {\n#block-e9e521ecc3973aa099ae {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-e9e521ecc3973aa099ae .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-e9e521ecc3973aa099ae { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-e9e521ecc3973aa099ae { background-color: transparent; }\n          #block-e9e521ecc3973aa099ae .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "148240f1-7901-44d6-86aa-c55bd5569995",
-                "aspect": 1.7796296296296297,
-                "duration": 14.733333
-              }
-            },
-            {
-              "id": "f3e527e0401f6eae73e2",
-              "type": "video",
-              "m": {
-                "area": "19/2/27/10",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/18/11/26",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-f3e527e0401f6eae73e2 {\n  }\n  #block-f3e527e0401f6eae73e2 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-f3e527e0401f6eae73e2 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-f3e527e0401f6eae73e2 {\n    }\n@media screen and (max-width: 767px) {\n#block-f3e527e0401f6eae73e2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-f3e527e0401f6eae73e2 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-f3e527e0401f6eae73e2 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-f3e527e0401f6eae73e2 { background-color: transparent; }\n          #block-f3e527e0401f6eae73e2 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "d2dfc53a-57c0-47f7-8b93-74ac5b7423d7",
-                "aspect": 1.7814814814814814,
-                "duration": 15.833333
-              }
-            },
-            {
-              "id": "55eee1582bfeffae0937",
-              "type": "text",
-              "m": {
-                "area": "27/2/36/10",
-                "z": 11,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "2/2/4/26",
-                "z": 11,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-55eee1582bfeffae0937 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-55eee1582bfeffae0937 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-55eee1582bfeffae0937 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-55eee1582bfeffae0937 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-55eee1582bfeffae0937 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
-            },
-            {
-              "id": "b83886b0de7427d03dcf",
-              "type": "text",
-              "m": {
-                "area": "36/2/45/10",
-                "z": 12,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "3/2/4/26",
-                "z": 12,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-b83886b0de7427d03dcf {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b83886b0de7427d03dcf .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b83886b0de7427d03dcf {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b83886b0de7427d03dcf {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b83886b0de7427d03dcf .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<p><span class=\"sqsrte-text-color--black\">Pre-Production Assistant and Storyboard Artist : Seoyoung (Elly) Kong | Director: Scott Rice</span></p>"
-            }
-          ]
-        },
-        {
-          "theme": "black-bold",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 53,
-          "rowsDesktop": 14,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "yui_3_17_2_1_1764462991263_3509",
-              "type": "embed",
-              "m": {
-                "area": "3/2/12/10",
-                "z": 23,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "1/2/15/14",
-                "z": 3,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "url": "https://docs.google.com/presentation/embed?id=1ptNjmswUgwAygUKnH66bAezaYM5ubHGMJzcHkit_Mc4&size=l",
-              "ratio": 79.85714285714286
-            },
-            {
-              "id": "1f67771f9434995f1712",
-              "type": "image",
-              "m": {
-                "area": "12/2/19/10",
-                "z": 17,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "1/14/6/20",
-                "z": 4,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-1f67771f9434995f1712 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 5599/2696;\n      }\n      #block-1f67771f9434995f1712 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-1f67771f9434995f1712 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-1f67771f9434995f1712 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/big-foot-321c7c7c.webp",
-              "alt": "",
-              "dims": "5599x2696",
-              "lightbox": "dark"
-            },
-            {
-              "id": "5ea80f68faa324a6d879",
-              "type": "image",
-              "m": {
-                "area": "19/2/26/10",
-                "z": 18,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "5/14/11/20",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-5ea80f68faa324a6d879 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 5599/2696;\n      }\n      #block-5ea80f68faa324a6d879 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-5ea80f68faa324a6d879 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-5ea80f68faa324a6d879 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/big-shot-47f2f5a1.webp",
-              "alt": "",
-              "dims": "5599x2696",
-              "lightbox": "dark"
-            },
-            {
-              "id": "e50c71b53f5eee122386",
-              "type": "image",
-              "m": {
-                "area": "26/2/33/10",
-                "z": 18,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "1/20/6/26",
-                "z": 7,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-e50c71b53f5eee122386 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 5599/2696;\n      }\n      #block-e50c71b53f5eee122386 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-e50c71b53f5eee122386 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-e50c71b53f5eee122386 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/big-moments-2dd5c5c8.webp",
-              "alt": "",
-              "dims": "5599x2696",
-              "lightbox": "dark"
-            },
-            {
-              "id": "90d6f40bcc1fe72c23b7",
-              "type": "image",
-              "m": {
-                "area": "33/2/40/10",
-                "z": 19,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "5/20/11/26",
-                "z": 10,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-90d6f40bcc1fe72c23b7 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 5599/2696;\n      }\n      #block-90d6f40bcc1fe72c23b7 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-90d6f40bcc1fe72c23b7 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-90d6f40bcc1fe72c23b7 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/big-dog-bee7fc27.webp",
-              "alt": "",
-              "dims": "5599x2696",
-              "lightbox": "dark"
-            },
-            {
-              "id": "8454e4c47a3e1ad21a12",
-              "type": "image",
-              "m": {
-                "area": "40/2/47/10",
-                "z": 19,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "10/14/15/20",
-                "z": 11,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-8454e4c47a3e1ad21a12 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 5599/2696;\n      }\n      #block-8454e4c47a3e1ad21a12 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-8454e4c47a3e1ad21a12 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-8454e4c47a3e1ad21a12 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/big-camping-6c0009c6.webp",
-              "alt": "",
-              "dims": "5599x2696",
-              "lightbox": "dark"
-            },
-            {
-              "id": "ac0e0ae914ce95bd7dfe",
-              "type": "image",
-              "m": {
-                "area": "47/2/54/10",
-                "z": 20,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "10/20/15/26",
-                "z": 14,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-ac0e0ae914ce95bd7dfe {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1945/936;\n      }\n      #block-ac0e0ae914ce95bd7dfe .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-ac0e0ae914ce95bd7dfe .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-ac0e0ae914ce95bd7dfe .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/big-bacon-3fc2d35f.webp",
-              "alt": "",
-              "dims": "1945x936",
-              "lightbox": "dark"
-            }
-          ]
-        },
-        {
-          "theme": "black",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 6,
-          "rowsDesktop": 6,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "yui_3_17_2_1_1764485881967_10453",
-              "type": "image",
-              "m": {
-                "area": "1/2/7/10",
-                "z": 1,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "2/11/6/17",
-                "z": 1,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-yui_3_17_2_1_1764485881967_10453 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1146/644;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-yui_3_17_2_1_1764485881967_10453 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/screenshot-2025-11-30-at-1-30-42-am-1f3cd859.webp",
-              "alt": "",
-              "dims": "1146x644"
-            }
-          ]
-        },
-        {
-          "theme": "black",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 44,
-          "rowsDesktop": 10,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "8de3e709b13b2c3bccf2",
-              "type": "video",
-              "m": {
-                "area": "1/2/9/10",
-                "z": 7,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/2/11/10",
-                "z": 7,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-8de3e709b13b2c3bccf2 {\n  }\n  #block-8de3e709b13b2c3bccf2 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-8de3e709b13b2c3bccf2 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-8de3e709b13b2c3bccf2 {\n    }\n@media screen and (max-width: 767px) {\n#block-8de3e709b13b2c3bccf2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-8de3e709b13b2c3bccf2 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-8de3e709b13b2c3bccf2 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-8de3e709b13b2c3bccf2 { background-color: transparent; }\n          #block-8de3e709b13b2c3bccf2 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "5620e4bd-ecf5-4610-9fd9-29b87d946857",
-                "aspect": 1.7777777777777777,
-                "duration": 17.142125
-              }
-            },
-            {
-              "id": "6be392ec578b8ed57197",
-              "type": "video",
-              "m": {
-                "area": "11/2/19/10",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/10/11/18",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-6be392ec578b8ed57197 {\n  }\n  #block-6be392ec578b8ed57197 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-6be392ec578b8ed57197 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-6be392ec578b8ed57197 {\n    }\n@media screen and (max-width: 767px) {\n#block-6be392ec578b8ed57197 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-6be392ec578b8ed57197 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-6be392ec578b8ed57197 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-6be392ec578b8ed57197 { background-color: transparent; }\n          #block-6be392ec578b8ed57197 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "02a00ff1-d115-438a-ae86-23bb28e3bde5",
-                "aspect": 1.7777777777777777,
-                "duration": 17.142125
-              }
-            },
-            {
-              "id": "311fe5114bd75aac48bb",
-              "type": "video",
-              "m": {
-                "area": "19/2/27/10",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/18/11/26",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-311fe5114bd75aac48bb {\n  }\n  #block-311fe5114bd75aac48bb .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-311fe5114bd75aac48bb {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-311fe5114bd75aac48bb {\n    }\n@media screen and (max-width: 767px) {\n#block-311fe5114bd75aac48bb {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-311fe5114bd75aac48bb .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-311fe5114bd75aac48bb { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-311fe5114bd75aac48bb { background-color: transparent; }\n          #block-311fe5114bd75aac48bb .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "a2e09af6-1713-4304-ae36-2f6479b7d1d4",
-                "aspect": 1.7777777777777777,
-                "duration": 17.142125
-              }
-            },
-            {
-              "id": "af91619ea11701d26a62",
-              "type": "text",
-              "m": {
-                "area": "27/2/36/10",
-                "z": 12,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "1/2/4/26",
-                "z": 12,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-af91619ea11701d26a62 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-af91619ea11701d26a62 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-af91619ea11701d26a62 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-af91619ea11701d26a62 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-af91619ea11701d26a62 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-af91619ea11701d26a62 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
-            },
-            {
-              "id": "d0e68a049ae13e0e5809",
-              "type": "text",
-              "m": {
-                "area": "36/2/45/10",
-                "z": 13,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "2/2/3/26",
-                "z": 13,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-d0e68a049ae13e0e5809 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d0e68a049ae13e0e5809 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d0e68a049ae13e0e5809 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d0e68a049ae13e0e5809 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d0e68a049ae13e0e5809 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<p><span class=\"sqsrte-text-color--black\">Pre-Production and On-Set Production Assistant / Pitch Designer : Seoyoung (Elly) Kong | Director: Scott Rice</span></p>"
-            }
-          ]
-        },
-        {
-          "theme": "white-bold",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 18,
-          "rowsDesktop": 29,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "757b29525fddc7dacef7",
-              "type": "embed",
-              "m": {
-                "area": "3/2/18/10",
-                "z": 21,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "2/2/30/26",
-                "z": 3,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "url": "https://docs.google.com/presentation/embed?id=1skH0At2_y-zpnH7g4AF8xdUQuSmn-5ZBisClXyk78j8&size=l",
-              "ratio": 79.85714285714286
-            }
-          ]
+          ],
+          "sid": "s12"
         }
       ]
     },
@@ -2862,7 +2135,8 @@
               "scaled": true,
               "html": "<p class=\"sqsrte-large\">Art</p>"
             }
-          ]
+          ],
+          "sid": "s0"
         },
         {
           "theme": "white",
@@ -3172,41 +2446,123 @@
               "dims": "2250x3000",
               "lightbox": "dark"
             }
-          ]
+          ],
+          "sid": "s1"
         },
         {
           "theme": "white",
           "height": "medium",
           "width": "full-bleed",
-          "rowsMobile": 2,
-          "rowsDesktop": 4,
+          "rowsMobile": 48,
+          "rowsDesktop": 34,
           "rowScale": 0.0215,
           "gap": 11,
           "blocks": [
             {
-              "id": "yui_3_17_2_1_1764393969459_21723",
-              "type": "button",
+              "id": "044fb3bf1bc6987e2548",
+              "type": "image",
               "m": {
-                "area": "1/2/3/10",
+                "area": "7/1/15/11",
                 "z": 5,
                 "justify": "center",
                 "align": "center"
               },
               "d": {
-                "area": "1/10/5/18",
+                "area": "10/2/23/16",
                 "z": 5,
                 "justify": "center",
                 "align": "center"
               },
-              "css": "#block-yui_3_17_2_1_1764393969459_21723 {\n    --sqs-block-content-flex: 1;\n  }\n.fe-block-yui_3_17_2_1_1764393969459_21723 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "text": "Click for Gallery or Scroll for website",
-              "href": "https://visit.virtualartgallery.com/84dc9701-5e49-49ca-b303-1ae486af1c00/",
-              "target": "_blank",
-              "size": "large",
-              "style": "secondary",
-              "alignClass": "sqs-block-button-container--center sqs-stretched"
+              "css": "#block-044fb3bf1bc6987e2548 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3514/2324;\n      }\n      #block-044fb3bf1bc6987e2548 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-044fb3bf1bc6987e2548 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-044fb3bf1bc6987e2548 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/sy-series-4-2-9903b6c7.webp",
+              "alt": "",
+              "dims": "3514x2324",
+              "lightbox": "light"
+            },
+            {
+              "id": "a5db17c2c5ad2d6051d7",
+              "type": "text",
+              "m": {
+                "area": "1/2/8/10",
+                "z": 4,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "1/2/6/9",
+                "z": 4,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-a5db17c2c5ad2d6051d7 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-a5db17c2c5ad2d6051d7 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-a5db17c2c5ad2d6051d7 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-a5db17c2c5ad2d6051d7 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-a5db17c2c5ad2d6051d7 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-a5db17c2c5ad2d6051d7 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-a5db17c2c5ad2d6051d7 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-a5db17c2c5ad2d6051d7 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": true,
+              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Watercolor</span></p><p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Storybook </span></p>"
+            },
+            {
+              "id": "5d9275b23805fbc36cca",
+              "type": "image",
+              "m": {
+                "area": "15/1/33/11",
+                "z": 5,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "1/16/23/26",
+                "z": 5,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-5d9275b23805fbc36cca {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 2348/3592;\n      }\n      #block-5d9275b23805fbc36cca .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-5d9275b23805fbc36cca .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-5d9275b23805fbc36cca .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/sy-series-02-f37b30cc.webp",
+              "alt": "",
+              "dims": "2348x3592",
+              "lightbox": "light"
+            },
+            {
+              "id": "691bfb7468544e744024",
+              "type": "image",
+              "m": {
+                "area": "33/1/41/11",
+                "z": 6,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "23/2/35/14",
+                "z": 6,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-691bfb7468544e744024 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3424/2335;\n      }\n      #block-691bfb7468544e744024 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-691bfb7468544e744024 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-691bfb7468544e744024 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/sy-series-03-62af75a9.webp",
+              "alt": "",
+              "dims": "3424x2335",
+              "lightbox": "light"
+            },
+            {
+              "id": "898c7d553a47477ffe49",
+              "type": "image",
+              "m": {
+                "area": "41/1/49/11",
+                "z": 7,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "23/14/35/26",
+                "z": 7,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-898c7d553a47477ffe49 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3586/2387;\n      }\n      #block-898c7d553a47477ffe49 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-898c7d553a47477ffe49 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-898c7d553a47477ffe49 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/sy-series-04-506071bc.webp",
+              "alt": "",
+              "dims": "3586x2387",
+              "lightbox": "light"
             }
-          ]
+          ],
+          "sid": "s4"
         },
         {
           "theme": "white",
@@ -3539,121 +2895,8 @@
                 "aspect": 1.7699115044247788
               }
             }
-          ]
-        },
-        {
-          "theme": "white",
-          "height": "medium",
-          "width": "full-bleed",
-          "rowsMobile": 48,
-          "rowsDesktop": 34,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "044fb3bf1bc6987e2548",
-              "type": "image",
-              "m": {
-                "area": "7/1/15/11",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "10/2/23/16",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-044fb3bf1bc6987e2548 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3514/2324;\n      }\n      #block-044fb3bf1bc6987e2548 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-044fb3bf1bc6987e2548 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-044fb3bf1bc6987e2548 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/sy-series-4-2-9903b6c7.webp",
-              "alt": "",
-              "dims": "3514x2324",
-              "lightbox": "light"
-            },
-            {
-              "id": "a5db17c2c5ad2d6051d7",
-              "type": "text",
-              "m": {
-                "area": "1/2/8/10",
-                "z": 4,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "1/2/6/9",
-                "z": 4,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-a5db17c2c5ad2d6051d7 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-a5db17c2c5ad2d6051d7 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-a5db17c2c5ad2d6051d7 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-a5db17c2c5ad2d6051d7 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-a5db17c2c5ad2d6051d7 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-a5db17c2c5ad2d6051d7 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-a5db17c2c5ad2d6051d7 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-a5db17c2c5ad2d6051d7 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": true,
-              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Watercolor</span></p><p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Storybook </span></p>"
-            },
-            {
-              "id": "5d9275b23805fbc36cca",
-              "type": "image",
-              "m": {
-                "area": "15/1/33/11",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "1/16/23/26",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-5d9275b23805fbc36cca {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 2348/3592;\n      }\n      #block-5d9275b23805fbc36cca .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-5d9275b23805fbc36cca .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-5d9275b23805fbc36cca .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/sy-series-02-f37b30cc.webp",
-              "alt": "",
-              "dims": "2348x3592",
-              "lightbox": "light"
-            },
-            {
-              "id": "691bfb7468544e744024",
-              "type": "image",
-              "m": {
-                "area": "33/1/41/11",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "23/2/35/14",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-691bfb7468544e744024 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3424/2335;\n      }\n      #block-691bfb7468544e744024 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-691bfb7468544e744024 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-691bfb7468544e744024 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/sy-series-03-62af75a9.webp",
-              "alt": "",
-              "dims": "3424x2335",
-              "lightbox": "light"
-            },
-            {
-              "id": "898c7d553a47477ffe49",
-              "type": "image",
-              "m": {
-                "area": "41/1/49/11",
-                "z": 7,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "23/14/35/26",
-                "z": 7,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-898c7d553a47477ffe49 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3586/2387;\n      }\n      #block-898c7d553a47477ffe49 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-898c7d553a47477ffe49 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-898c7d553a47477ffe49 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/sy-series-04-506071bc.webp",
-              "alt": "",
-              "dims": "3586x2387",
-              "lightbox": "light"
-            }
-          ]
+          ],
+          "sid": "s3"
         }
       ]
     },
@@ -3816,7 +3059,8 @@
               "style": "primary",
               "alignClass": "sqs-block-button-container--center sqs-stretched"
             }
-          ]
+          ],
+          "sid": "s0"
         }
       ]
     },
@@ -3855,7 +3099,8 @@
               "scaled": true,
               "html": "<p class=\"sqsrte-large\">Fun!</p>"
             }
-          ]
+          ],
+          "sid": "s0"
         },
         {
           "theme": "bright-inverse",
@@ -4012,7 +3257,8 @@
               "dims": "13274x3000",
               "lightbox": "dark"
             }
-          ]
+          ],
+          "sid": "s1"
         },
         {
           "theme": "bright-inverse",
@@ -4275,7 +3521,8 @@
               "scaled": false,
               "html": "<p><span class=\"sqsrte-text-color--white\">You deserve only the best. Tuna dive kilometers like laps, cross continents before sunrise, and we can that protein with nothing to drain only to recycle in your body and to the world. No sludge, just standards. Wild Planet reframes fast food as fast, real food.</span></p>"
             }
-          ]
+          ],
+          "sid": "s2"
         },
         {
           "theme": "white",
@@ -4382,60 +3629,8 @@
               "url": "https://docs.google.com/document/d/1kSYI8Dhq1labk5fLpj-Ts3XoamX-VCfFwUADHtptALc/preview?embedded=true",
               "ratio": 75.71428571428571
             }
-          ]
-        },
-        {
-          "theme": "black-bold",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 9,
-          "rowsDesktop": 27,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "914e38d9bf6d87729afc",
-              "type": "text",
-              "m": {
-                "area": "1/3/4/9",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "2/2/5/9",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-914e38d9bf6d87729afc {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-914e38d9bf6d87729afc .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-914e38d9bf6d87729afc {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-914e38d9bf6d87729afc {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-914e38d9bf6d87729afc {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-914e38d9bf6d87729afc {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-914e38d9bf6d87729afc {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-914e38d9bf6d87729afc .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": true,
-              "html": "<p class=\"sqsrte-large\">Magazine</p>"
-            },
-            {
-              "id": "6630826b66b60cee7464",
-              "type": "image",
-              "m": {
-                "area": "4/2/10/10",
-                "z": 13,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "5/2/27/26",
-                "z": 13,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-6630826b66b60cee7464 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 2167/1401;\n      }\n      #block-6630826b66b60cee7464 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-6630826b66b60cee7464 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-6630826b66b60cee7464 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/screen-shot-2023-11-14-at-9-46-34-pm-42458170.webp",
-              "alt": "",
-              "dims": "2167x1401",
-              "lightbox": "dark"
-            }
-          ]
+          ],
+          "sid": "s3"
         },
         {
           "theme": "bright-inverse",
@@ -5152,7 +4347,8 @@
               "dims": "2100x3150",
               "lightbox": "light"
             }
-          ]
+          ],
+          "sid": "s5"
         },
         {
           "theme": "black",
@@ -5220,7 +4416,8 @@
               "url": "https://docs.google.com/document/d/1P1dYPoQ3LOt67V1FG65SnT8BXVAqP6ZgyKxNCU1a53g/preview?embedded=true",
               "ratio": 75.71428571428571
             }
-          ]
+          ],
+          "sid": "s6"
         }
       ]
     },
@@ -5279,7 +4476,8 @@
               "alt": "Colorful home office",
               "dims": "2499x1406"
             }
-          ]
+          ],
+          "sid": "s0"
         },
         {
           "theme": "white",
@@ -5387,7 +4585,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "sid": "s1"
         },
         {
           "theme": "white",
@@ -5436,7 +4635,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "sid": "s2"
         },
         {
           "theme": "white",
@@ -5494,7 +4694,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "sid": "s3"
         },
         {
           "theme": "white",
@@ -5602,7 +4803,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "sid": "s4"
         },
         {
           "theme": "white",
@@ -5641,7 +4843,8 @@
                 20
               ]
             }
-          ]
+          ],
+          "sid": "s5"
         },
         {
           "theme": "white",
@@ -5813,7 +5016,8 @@
               "scaled": false,
               "html": "<p class=\"sqsrte-small\"><span class=\"sqsrte-text-color--white\">Reach out about a project, collaboration or just to say hello!</span></p>"
             }
-          ]
+          ],
+          "sid": "s6"
         }
       ]
     },
@@ -5852,7 +5056,8 @@
               "scaled": true,
               "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Ads</span></p>"
             }
-          ]
+          ],
+          "sid": "s0"
         },
         {
           "theme": "white",
@@ -5966,7 +5171,8 @@
               "scaled": false,
               "html": "<p><span class=\"sqsrte-text-color--accent\">Insight+Idea= here was our thought and strategy (slide beginning) (presentable P3 stuf put it in) (color = just put white or black) (white and black?)</span></p>"
             }
-          ]
+          ],
+          "sid": "s1"
         },
         {
           "theme": "black",
@@ -6080,7 +5286,8 @@
               "scaled": false,
               "html": "<p><span class=\"sqsrte-text-color--white\">It all begins with an idea. Maybe you want to launch a business. Maybe you want to turn a hobby into something more. Whatever it is, the way you tell your story online can make all the difference.</span></p>"
             }
-          ]
+          ],
+          "sid": "s2"
         },
         {
           "theme": "white-bold",
@@ -6154,7 +5361,8 @@
               "scaled": false,
               "html": "<p>It all begins with an idea. Maybe you want to launch a business. Maybe you want to turn a hobby into something more. Whatever it is, the way you tell your story online can make all the difference.</p>"
             }
-          ]
+          ],
+          "sid": "s3"
         },
         {
           "theme": "black-bold",
@@ -6331,7 +5539,8 @@
               "scaled": false,
               "html": "<p>IRoles, what I did (add video and slideshow) (final video or parts of the video)</p>"
             }
-          ]
+          ],
+          "sid": "s4"
         },
         {
           "theme": "white-bold",
@@ -6421,7 +5630,8 @@
               "scaled": false,
               "html": "<p>It Screen grabs of pitch decks</p>"
             }
-          ]
+          ],
+          "sid": "s5"
         },
         {
           "theme": "black",
@@ -6535,7 +5745,8 @@
               "scaled": false,
               "html": "<p>It all begins with an idea. Maybe you want to launch a business. Maybe you want to turn a hobby into something more. Whatever it is, the way you tell your story online can make all the difference.</p>"
             }
-          ]
+          ],
+          "sid": "s6"
         }
       ]
     }
