@@ -162,22 +162,51 @@ for (const pf of pageFrames) {
     if (!sec) continue;
     const padTop = +pd(sf).padTop || 0;
     const present = new Set();
+    const seenIds = new Set();   // block ids already used by an earlier layer in this section
+    let cloneShift = null;       // mobile rows to push copies below the existing layout
 
     for (const n of sf.children || []) {
       const d = pd(n);
       const box = relBox(n, sf);
-      if (d.kind !== 'block') {
+      // A copy/paste or duplicate of a layer in Figma carries the original's id. The first layer with an id is the
+      // original (Figma lists a duplicate above its source); the rest are new blocks cloned from it.
+      const isCopy = d.kind === 'block' && seenIds.has(d.id);
+      if (d.kind === 'block') seenIds.add(d.id);
+      if (d.kind !== 'block' || isCopy) {
         // New layer drawn in Figma
         if (n.visible === false) continue;
         const img = imageFillOf(n);
         const id = 'fig' + n.id.replace(/[^0-9a-z]/gi, '');
         if (sec.blocks.some(b => b.id === id)) { present.add(id); continue; }
+        const src = isCopy ? sec.blocks.find(b => b.id === d.id) : null;
         const maxRow = Math.max(1, ...sec.blocks.map(b => parseArea(b.m.area)[2]));
         const area = areaFromBox(box, padTop);
         const [r1, , r2, ] = parseArea(area);
         const mSpan = Math.max(2, Math.round((r2 - r1) * 1.4));
-        const m = { area: `${maxRow}/2/${maxRow + mSpan}/10`, z: 20, justify: 'flex-start', align: 'flex-start' };
-        if (n.type === 'TEXT') {
+        let m = { area: `${maxRow}/2/${maxRow + mSpan}/10`, z: 20, justify: 'flex-start', align: 'flex-start' };
+        if (src) {
+          // keep the copy's mobile layout the same shape as its source, pushed below everything else
+          const [sr1, sc1, sr2, sc2] = parseArea(src.m.area);
+          if (cloneShift === null) cloneShift = maxRow + 2 - sr1;
+          m = { ...src.m, area: `${sr1 + cloneShift}/${sc1}/${sr2 + cloneShift}/${sc2}` };
+          pending.push(async () => { sec.rowsMobile = Math.max(sec.rowsMobile, sr2 + cloneShift + 2); });
+        }
+        const cloneCss = (dims) => { let c = (src.css || '').split(src.id).join(id); if (dims) c = c.replace(/--image-component-native-aspect-ratio:[^;]*;/, `--image-component-native-aspect-ratio: ${dims.replace('x', '/')};`); return c; };
+        if (src && n.type === 'TEXT' && src.type === 'text') {
+          const paras = textToParas(n, sec.theme, RichText.htmlToParas(src.html || ''), src.scaled);
+          const block = { ...src, id, m, d: { ...src.d, area }, css: cloneCss(), html: RichText.parasToHtml(paras) };
+          pending.push(async () => { sec.blocks.push(block); sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1); out(`${page.title}: copied text “${(n.characters || '').slice(0, 40)}”`); });
+        } else if (src && src.type === 'shape') {
+          const block = { ...JSON.parse(JSON.stringify(src)), id, m, d: { ...src.d, area }, css: cloneCss() };
+          pending.push(async () => { sec.blocks.push(block); sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1); out(`${page.title}: copied shape ${src.shape || ''}`.trim()); });
+        } else if (src && src.type === 'image' && img) {
+          pending.push(async () => {
+            const saved = await saveImage(img.imageRef, n.name.replace(/^Image:\s*/, '') || 'image');
+            sec.blocks.push({ ...src, id, m, d: { ...src.d, area }, css: cloneCss(saved.dims), src: saved.src, dims: saved.dims });
+            sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1);
+            out(`${page.title}: copied image “${n.name}”`);
+          });
+        } else if (n.type === 'TEXT') {
           const paras = textToParas(n, sec.theme, [], false);
           const block = { id, type: 'text', m, d: { area, z: 20, justify: 'flex-start', align: 'flex-start' }, scaled: false, html: RichText.parasToHtml(paras) };
           pending.push(async () => { sec.blocks.push(block); sec.rowsMobile = Math.max(sec.rowsMobile, maxRow + mSpan); sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1); out(`${page.title}: new text “${(n.characters || '').slice(0, 40)}”`); });

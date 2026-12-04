@@ -199,7 +199,7 @@
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
           "width": "full-bleed",
-          "rowsMobile": 53,
+          "rowsMobile": 66,
           "rowsDesktop": 16,
           "rowScale": 0.0215,
           "gap": 11,
@@ -254,7 +254,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "11/22/17/26",
+                "area": "8/2/14/6",
                 "z": 7,
                 "justify": "center",
                 "align": "center"
@@ -401,7 +401,7 @@
               },
               "css": "#block-6308c4e7a530c0ac3f20 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-6308c4e7a530c0ac3f20 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-6308c4e7a530c0ac3f20 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-6308c4e7a530c0ac3f20 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-6308c4e7a530c0ac3f20 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-6308c4e7a530c0ac3f20 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-6308c4e7a530c0ac3f20 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-6308c4e7a530c0ac3f20 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h4 style=\"text-align: center\"><a href=\"/fun-things-and-hobbies\">Fun!</a></h4>"
+              "html": "<h4 style=\"text-align:center\"><span class=\"sqsrte-text-highlight\"><a href=\"/fun-things-and-hobbies\"><span class=\"sqsrte-text-color--accent\">Fun!</span></a></span></h4>"
             },
             {
               "id": "54ca2fc931056c304aa9",
@@ -413,15 +413,15 @@
                 "align": "center"
               },
               "d": {
-                "area": "10/21/17/26",
+                "area": "9/16/16/21",
                 "z": 4,
                 "justify": "center",
                 "align": "center"
               },
-              "css": "#block-54ca2fc931056c304aa9 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: cover;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3024/1644;\n      }\n      #block-54ca2fc931056c304aa9 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;border-top-left-radius: 20px;border-top-right-radius: 20px;border-bottom-left-radius: 20px;border-bottom-right-radius: 20px;\n      }\n      #block-54ca2fc931056c304aa9 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-54ca2fc931056c304aa9 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/unsplash-image-vyu3znm6fxy-a7971e4e.webp",
+              "css": "#block-54ca2fc931056c304aa9 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: cover;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1667/2500;\n      }\n      #block-54ca2fc931056c304aa9 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;border-top-left-radius: 20px;border-top-right-radius: 20px;border-bottom-left-radius: 20px;border-bottom-right-radius: 20px;\n      }\n      #block-54ca2fc931056c304aa9 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-54ca2fc931056c304aa9 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/unsplash-image-vyu3znm6fxy-17644804.webp",
               "alt": "",
-              "dims": "3024x1644",
+              "dims": "1667x2500",
               "href": "/fun-things-and-hobbies"
             },
             {
@@ -462,6 +462,66 @@
               "css": "#block-4538d442996cf9ecf783 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-4538d442996cf9ecf783 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-4538d442996cf9ecf783 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-4538d442996cf9ecf783 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-4538d442996cf9ecf783 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-4538d442996cf9ecf783 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-4538d442996cf9ecf783 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-4538d442996cf9ecf783 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
               "html": "<h4 style=\"text-align:center\"><span class=\"sqsrte-text-highlight\"><a href=\"/about-me\"><span class=\"sqsrte-text-color--black\">About</span></a></span></h4>"
+            },
+            {
+              "id": "fig17161",
+              "type": "image",
+              "m": {
+                "area": "55/2/64/10",
+                "z": 4,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "9/21/16/26",
+                "z": 4,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig17161 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: cover;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3024/1644;\n      }\n      #block-fig17161 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;border-top-left-radius: 20px;border-top-right-radius: 20px;border-bottom-left-radius: 20px;border-bottom-right-radius: 20px;\n      }\n      #block-fig17161 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-fig17161 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/unsplash-image-vyu3znm6fxy-a7971e4e.webp",
+              "alt": "Interactive 3D portfolio",
+              "dims": "3024x1644",
+              "href": "https://3d.seoyoungkong.art"
+            },
+            {
+              "id": "fig22184",
+              "type": "shape",
+              "m": {
+                "area": "54/4/59/8",
+                "z": 5,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "9/22/15/26",
+                "z": 7,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig22184 .sqs-shape-block-container-system_desktop {\n      display: flex;\n    }\n    #block-fig22184 .sqs-block-alignment-wrapper {\n      justify-content: center;\n    }\n      #block-fig22184 .sqs-shape > * {\n          stroke: none;\n      }\n        #block-fig22184 {\n          --shape-block-background-color: \n      hsla(var(--accent-hsl), 1)\n;\n        }\n#block-fig22184 .sqs-shape-block-container-system_desktop {\n    \tdisplay: flex;\n    }\n  @media screen and (max-width: 767px) {\n      #block-fig22184 .sqs-block-alignment-wrapper {\n          justify-content: center;\n      }\n      #block-fig22184 {\n            --shape-block-background-color: \n      hsla(var(--accent-hsl), 1)\n;\n      }\n    }",
+              "shape": "flower",
+              "viewBox": "0 0 100 100",
+              "svg": "<path d=\"M61.2 84.8c6.3 19.6-28.7 19.6-22.4 0-26.7 19.6-43.2 3-23.6-23.6-19.6 6.3-19.6-28.7 0-22.4-19.6-26.7-3-43.2 23.6-23.6-6.3-19.6 28.7-19.6 22.4 0 26.7-19.6 43.2-3 23.6 23.6 19.6-6.3 19.6 28.7 0 22.4 19.6 26.7 3 43.2-23.6 23.6z\"></path>"
+            },
+            {
+              "id": "fig17164",
+              "type": "text",
+              "m": {
+                "area": "54/4/59/8",
+                "z": 12,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "9/22/15/26",
+                "z": 12,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig17164 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-fig17164 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-fig17164 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-fig17164 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-fig17164 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-fig17164 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-fig17164 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-fig17164 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<p class=\"sqsrte-large\" style=\"text-align: center\"><strong><span class=\"sqsrte-text-color--white\">Have Time? Click Here to see my interactive Portfolio</span></strong></p>"
             }
           ]
         }

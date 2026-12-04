@@ -135,6 +135,26 @@ shape.absoluteBoundingBox = { ...shape.absoluteBoundingBox, x: shape.absoluteBou
 run(write('f3b.json', doc));
 check('moving a layer back restores its original area', load().pages[0].sections[0].blocks.find(b => b.id === pd(shape).id).d.area === shOld.d.area);
 
+// 3c) Copy/paste of a layer in Figma (same block id on a second layer) becomes a new block, not a clash
+{
+  const homeSec = pages[0].children[0];
+  const srcLayer = homeSec.children.find(c => pd(c).kind === 'block' && pd(c).type === 'text');
+  const srcId = pd(srcLayer).id;
+  const homeBlocks = () => load().pages[0].sections[0].blocks;
+  const nBefore = homeBlocks().length, htmlBefore = homeBlocks().find(b => b.id === srcId).html;
+  const abs = srcLayer.absoluteBoundingBox;
+  const copy = JSON.parse(JSON.stringify(srcLayer));
+  copy.id = '900:1'; copy.absoluteBoundingBox = { ...abs, y: abs.y + 400 };
+  copy.characters = 'Copied layer'; copy.characterStyleOverrides = Array(copy.characters.length).fill(0);
+  homeSec.children.push(copy); doc.version = 'v3c';
+  run(write('f3c.json', doc));
+  const after = homeBlocks();
+  const clone = after.find(b => b.id === 'fig9001');
+  check('a copied layer becomes a new block', after.length === nBefore + 1 && !!clone && /Copied layer/.test(clone.html), `${nBefore} -> ${after.length}`);
+  check('the original block of a copied layer is untouched', after.find(b => b.id === srcId).html === htmlBefore);
+  homeSec.children.pop();
+}
+
 // 4) Safety: wiping a page in Figma does not wipe the site
 const adw = pages.find(p => pd(p).slug === '/ad-work'); adw.children.forEach(s => (s.children = [])); doc.version = 'v4';
 o = run(write('f4.json', doc));
