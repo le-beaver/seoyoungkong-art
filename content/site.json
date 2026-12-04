@@ -254,7 +254,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "9/22/15/26",
+                "area": "11/22/17/26",
                 "z": 7,
                 "justify": "center",
                 "align": "center"
@@ -394,14 +394,14 @@
                 "align": "center"
               },
               "d": {
-                "area": "8/22/14/25",
+                "area": "8/18/14/21",
                 "z": 6,
                 "justify": "center",
                 "align": "center"
               },
               "css": "#block-6308c4e7a530c0ac3f20 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-6308c4e7a530c0ac3f20 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-6308c4e7a530c0ac3f20 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-6308c4e7a530c0ac3f20 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-6308c4e7a530c0ac3f20 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-6308c4e7a530c0ac3f20 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-6308c4e7a530c0ac3f20 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-6308c4e7a530c0ac3f20 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h4 style=\"text-align: center\"><span class=\"sqsrte-text-color--white\">Have Time? Click Here to see my interactive Portfolio</span></h4>"
+              "html": "<h4 style=\"text-align: center\"><a href=\"/fun-things-and-hobbies\">Fun!</a></h4>"
             },
             {
               "id": "54ca2fc931056c304aa9",
@@ -413,7 +413,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "9/21/16/26",
+                "area": "10/21/17/26",
                 "z": 4,
                 "justify": "center",
                 "align": "center"
