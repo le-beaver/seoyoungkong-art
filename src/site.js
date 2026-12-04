@@ -8,6 +8,16 @@ burger?.addEventListener('click', () => {
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') body.classList.remove('menu-open'); });
 
+// Header section dropdowns open on hover/focus (CSS). Picking a section or pressing Escape closes the
+// panel until the pointer leaves that nav item, so it doesn't sit over the section you just jumped to.
+document.querySelectorAll('.nav-item').forEach(item => {
+  const close = () => { item.classList.add('nav-closed'); document.activeElement?.blur(); };
+  item.querySelector('.nav-drop')?.addEventListener('click', e => { if (e.target.closest('a')) close(); });
+  item.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  item.addEventListener('mouseleave', () => item.classList.remove('nav-closed'));
+  item.addEventListener('focusin', () => { if (!item.matches(':hover')) item.classList.remove('nav-closed'); });
+});
+
 // "Scaled" text blocks: like Squarespace's auto-fit text, every paragraph is grown on its own to the
 // block width (no gaps between them); on desktop the stack is then shrunk if it is taller than the block.
 function fit() {

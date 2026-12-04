@@ -11,11 +11,85 @@
   "nav": [
     {
       "label": "AD Work",
-      "href": "/ad-work"
+      "href": "/ad-work",
+      "menu": [
+        {
+          "label": "Game Face: The New York Times Games × FaceTime",
+          "at": "a8df8517390ba0bba192",
+          "img": "a8df8517390ba0bba192",
+          "logo": true
+        },
+        {
+          "label": "Strava",
+          "at": "88a7cd6228a4365e90d2",
+          "img": "88a7cd6228a4365e90d2",
+          "logo": true
+        },
+        {
+          "label": "Whiskas",
+          "at": "5d99f4feb728f71688a1",
+          "img": "5d99f4feb728f71688a1"
+        },
+        {
+          "label": "Great Basin National Park",
+          "at": "yui_3_17_2_1_1764485881967_7547",
+          "img": "yui_3_17_2_1_1764485881967_7547",
+          "logo": true
+        },
+        {
+          "label": "The Spatialist",
+          "at": "2ac64c540942a9850700",
+          "img": "2ac64c540942a9850700",
+          "logo": true
+        },
+        {
+          "label": "Ninja Crispi",
+          "at": "0852acf73cebed2b13d8",
+          "img": "0852acf73cebed2b13d8",
+          "logo": true
+        },
+        {
+          "label": "Fiora",
+          "at": "yui_3_17_2_1_1764485881967_9286",
+          "img": "yui_3_17_2_1_1764485881967_9286"
+        },
+        {
+          "heading": "Set Experience"
+        },
+        {
+          "label": "Parents Empowered",
+          "at": "yui_3_17_2_1_1764485881967_9841",
+          "img": "yui_3_17_2_1_1764485881967_9841",
+          "logo": true
+        },
+        {
+          "label": "Way to Quit",
+          "at": "yui_3_17_2_1_1764485881967_10453",
+          "img": "yui_3_17_2_1_1764485881967_10453",
+          "logo": true
+        }
+      ]
     },
     {
       "label": "Art",
-      "href": "/art"
+      "href": "/art",
+      "menu": [
+        {
+          "label": "Photography",
+          "at": "78b765b37129390ef4f8",
+          "img": "219827925781ae720c45"
+        },
+        {
+          "label": "Studio Art",
+          "at": "046dbc093c0972758762",
+          "img": "36d9a938888cc544281d"
+        },
+        {
+          "label": "Watercolor Storybook",
+          "at": "a5db17c2c5ad2d6051d7",
+          "img": "044fb3bf1bc6987e2548"
+        }
+      ]
     },
     {
       "label": "About",
@@ -23,7 +97,39 @@
     },
     {
       "label": "Fun!",
-      "href": "/fun-things-and-hobbies"
+      "href": "/fun-things-and-hobbies",
+      "menu": [
+        {
+          "label": "Two Shot West Film Projects",
+          "at": "f2a0c05ebf4b15a44d3b",
+          "img": "yui_3_17_2_1_1764398309562_24351"
+        },
+        {
+          "label": "Student Films",
+          "at": "99ae544a3be67d0ea47d",
+          "img": "2b8f21cc19a1813d0abd"
+        },
+        {
+          "label": "World-Building",
+          "at": "4336723d162daf717499",
+          "img": "8903e21edec351fcc946"
+        },
+        {
+          "label": "Magazine",
+          "at": "914e38d9bf6d87729afc",
+          "img": "6630826b66b60cee7464"
+        },
+        {
+          "label": "Comic",
+          "at": "120d2eecc2582e3dac5f",
+          "img": "400d341baa25b8640313"
+        },
+        {
+          "label": "Creative Writing",
+          "at": "9068d81ed21fcf19079c",
+          "img": null
+        }
+      ]
     }
   ],
   "footer": {

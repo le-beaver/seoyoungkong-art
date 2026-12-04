@@ -151,7 +151,9 @@ function renderPage(page) {
   const url = '/' + page.slug;
   const title = page.slug ? `${page.title} — ${site.title}` : site.title;
   const desc = page.description || site.description;
-  const navLinks = site.nav.map(n => `<a href="${n.href}"${n.href === url ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`).join('');
+  const navLink = n => `<a href="${n.href}"${n.href === url ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`;
+  const navLinks = site.nav.map(navLink).join('');
+  const navItems = site.nav.map(n => `<div class="nav-item">${navLink(n)}${navDrop(n)}</div>`).join('');
   const footer = site.footer ? site.footer.sections.map((s, i) => renderSection(s, 'f' + i)).join('') : '';
   const hasVideo = page.sections.some(s => s.blocks.some(b => b.video?.kind === 'native'));
   return `<!doctype html>
@@ -177,7 +179,7 @@ ${page.hidden || NOINDEX ? '<meta name="robots" content="noindex">' : ''}
   <a class="skip" href="#main">Skip to Content</a>
   <div class="hdr-in">
     <a class="hdr-title" href="/">${esc(site.title)}</a>
-    <nav class="hdr-nav" aria-label="Main">${navLinks}</nav>
+    <nav class="hdr-nav" aria-label="Main">${navItems}</nav>
     <button class="hdr-burger" aria-label="Open menu" aria-expanded="false"><span class="burger-box"><span class="burger-inner"><span class="top-bun"></span><span class="bottom-bun"></span></span></span></button>
   </div>
 </header>
@@ -192,6 +194,43 @@ ${page.sections.map(renderSection).join('\n')}
 }
 
 const BUILD_ID = Date.now().toString(36);
+
+// ---------- nav dropdowns ----------
+// site.nav[].menu: [{ label, at: block id to jump to, img: image block id (null = none), logo: true for brand logos } | { heading }]
+// Each menu image gets a small webp made here so the dropdown doesn't load full-size photos.
+const NAV_TILE = { w: 320, h: 200 }; // 2x the 160x100 tile
+const blockById = new Map();
+for (const pg of site.pages) for (const sec of pg.sections) for (const b of sec.blocks) blockById.set(b.id, { block: b, page: pg });
+const navThumbs = new Map();
+{
+  const { default: sharp } = await import('sharp');
+  fs.mkdirSync(path.join(DIST, 'media/nav'), { recursive: true });
+  for (const n of site.nav) for (const it of n.menu || []) {
+    const src = it.img && blockById.get(it.img)?.block.src;
+    if (!src || navThumbs.has(it.img + it.logo)) continue;
+    const name = path.basename(src).replace(/\.\w+$/, '') + (it.logo ? '-logo' : '-thumb') + '.webp';
+    const img = sharp(path.join('public', src)).rotate();
+    // Logos often sit in a wide plain margin; trim it so the mark fills the tile.
+    await (it.logo
+      ? sharp(await img.trim({ threshold: 24 }).toBuffer()).resize({ width: NAV_TILE.w - 32, height: NAV_TILE.h - 32, fit: 'inside', withoutEnlargement: true })
+      : img.resize({ width: NAV_TILE.w, height: NAV_TILE.h, fit: 'cover', position: 'attention' })
+    ).webp({ quality: 80 }).toFile(path.join(DIST, 'media/nav', name));
+    navThumbs.set(it.img + it.logo, '/media/nav/' + name);
+  }
+}
+const navDrop = n => {
+  const pageSlug = n.href.replace(/^\//, '');
+  const items = (n.menu || []).map(it => {
+    if (it.heading) return `<li class="nav-head">${esc(it.heading)}</li>`;
+    const target = blockById.get(it.at);
+    if (!target || target.page.slug !== pageSlug) { console.warn(`nav menu: "${it.label}" points at missing block ${it.at} — skipped`); return ''; }
+    const thumb = navThumbs.get(it.img + it.logo);
+    const href = `${n.href}#block-${it.at}`;
+    if (it.logo && thumb) return `<li><a class="nav-tile is-logo" href="${href}"><img src="${thumb}" alt="${esc(it.label)}" loading="lazy" decoding="async"></a></li>`;
+    return `<li><a class="nav-tile${thumb ? '' : ' no-img'}" href="${href}">${thumb ? `<img src="${thumb}" alt="" loading="lazy" decoding="async">` : '<i aria-hidden="true">Aa</i>'}<span>${esc(it.label)}</span></a></li>`;
+  }).join('');
+  return items ? `<div class="nav-drop"><ul class="nav-grid" aria-label="${esc(n.label)} sections">${items}</ul></div>` : '';
+};
 // content.json: lets the Figma plugin read the current site
 
 
