@@ -226,8 +226,12 @@ const key = it => JSON.stringify([it.img, !!it.logo, !!it.trim, it.crop || null]
 const navDrop = (n, id, cls = 'nav-drop') => {
   const pageSlug = n.href.replace(/^\//, '');
   const items = (n.menu || []).map(it => {
-    if (it.heading) return `<li class="nav-head">${esc(it.heading)}</li>`;
+    // Labels and headings follow the page: when the menu item points at a text block, its current text is used,
+    // so renaming a heading in Figma renames the dropdown entry too.
+    const liveText = id => { const b = blockById.get(id)?.block; return b && b.type === 'text' ? b.html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim() : ''; };
+    if (it.heading) return `<li class="nav-head">${esc((it.at && liveText(it.at)) || it.heading)}</li>`;
     const target = blockById.get(it.at);
+    if (target) it = { ...it, label: liveText(it.at) || it.label };
     if (!target || target.page.slug !== pageSlug) { console.warn(`nav menu: "${it.label}" points at missing block ${it.at} — skipped`); return ''; }
     const thumb = navThumbs.get(key(it));
     const href = `${n.href}#block-${it.at}`;
