@@ -233,7 +233,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "8/2/16/8",
+                "area": "9/2/16/7",
                 "z": 1,
                 "justify": "center",
                 "align": "center"
@@ -254,7 +254,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "7/2/14/7",
+                "area": "9/22/15/26",
                 "z": 7,
                 "justify": "center",
                 "align": "center"
@@ -274,7 +274,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "8/2/13/7",
+                "area": "8/2/13/6",
                 "z": 8,
                 "justify": "center",
                 "align": "center"
@@ -293,7 +293,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "8/8/16/14",
+                "area": "9/7/16/12",
                 "z": 2,
                 "justify": "center",
                 "align": "center"
@@ -314,7 +314,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "11/9/17/13",
+                "area": "11/8/16/11",
                 "z": 11,
                 "justify": "center",
                 "align": "center"
@@ -334,7 +334,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "11/9/17/13",
+                "area": "10/8/16/11",
                 "z": 12,
                 "justify": "center",
                 "align": "center"
@@ -353,7 +353,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "8/14/16/20",
+                "area": "9/12/16/16",
                 "z": 3,
                 "justify": "center",
                 "align": "center"
@@ -374,7 +374,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "8/22/14/26",
+                "area": "8/18/13/21",
                 "z": 5,
                 "justify": "center",
                 "align": "center"
@@ -394,14 +394,14 @@
                 "align": "center"
               },
               "d": {
-                "area": "8/22/14/26",
+                "area": "8/22/14/25",
                 "z": 6,
                 "justify": "center",
                 "align": "center"
               },
               "css": "#block-6308c4e7a530c0ac3f20 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-6308c4e7a530c0ac3f20 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-6308c4e7a530c0ac3f20 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-6308c4e7a530c0ac3f20 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-6308c4e7a530c0ac3f20 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-6308c4e7a530c0ac3f20 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-6308c4e7a530c0ac3f20 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-6308c4e7a530c0ac3f20 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h4 style=\"text-align:center\"><span class=\"sqsrte-text-highlight\"><a href=\"/fun-things-and-hobbies\"><span class=\"sqsrte-text-color--accent\">Fun!</span></a></span></h4>"
+              "html": "<h4 style=\"text-align: center\"><span class=\"sqsrte-text-color--white\">Have Time? Click Here to see my interactive Portfolio</span></h4>"
             },
             {
               "id": "54ca2fc931056c304aa9",
@@ -413,15 +413,15 @@
                 "align": "center"
               },
               "d": {
-                "area": "8/20/16/26",
+                "area": "9/21/16/26",
                 "z": 4,
                 "justify": "center",
                 "align": "center"
               },
-              "css": "#block-54ca2fc931056c304aa9 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: cover;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1667/2500;\n      }\n      #block-54ca2fc931056c304aa9 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;border-top-left-radius: 20px;border-top-right-radius: 20px;border-bottom-left-radius: 20px;border-bottom-right-radius: 20px;\n      }\n      #block-54ca2fc931056c304aa9 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-54ca2fc931056c304aa9 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/unsplash-image-vyu3znm6fxy-17644804.webp",
+              "css": "#block-54ca2fc931056c304aa9 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: cover;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3024/1644;\n      }\n      #block-54ca2fc931056c304aa9 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;border-top-left-radius: 20px;border-top-right-radius: 20px;border-bottom-left-radius: 20px;border-bottom-right-radius: 20px;\n      }\n      #block-54ca2fc931056c304aa9 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-54ca2fc931056c304aa9 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/unsplash-image-vyu3znm6fxy-a7971e4e.webp",
               "alt": "",
-              "dims": "1667x2500",
+              "dims": "3024x1644",
               "href": "/fun-things-and-hobbies"
             },
             {
@@ -434,7 +434,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "9/15/15/19",
+                "area": "9/12/14/16",
                 "z": 9,
                 "justify": "center",
                 "align": "center"
@@ -454,7 +454,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "9/15/15/19",
+                "area": "9/12/15/16",
                 "z": 10,
                 "justify": "center",
                 "align": "center"
