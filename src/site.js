@@ -8,14 +8,30 @@ burger?.addEventListener('click', () => {
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') body.classList.remove('menu-open'); });
 
-// Header section dropdowns open on hover/focus (CSS). Picking a section or pressing Escape closes the
-// panel until the pointer leaves that nav item, so it doesn't sit over the section you just jumped to.
-document.querySelectorAll('.nav-item').forEach(item => {
-  const close = () => { item.classList.add('nav-closed'); document.activeElement?.blur(); };
-  item.querySelector('.nav-drop')?.addEventListener('click', e => { if (e.target.closest('a')) close(); });
+// Section dropdowns: open on hover/focus (CSS) or by clicking the caret (touch, trackpad). Picking a section,
+// pressing Escape or clicking elsewhere closes the panel; it stays shut until the pointer leaves that item.
+const navItems = [...document.querySelectorAll('.nav-item.has-drop')];
+const mItems = [...document.querySelectorAll('.m-item.has-drop')];
+const setOpen = (item, open) => {
+  item.classList.toggle('is-open', open);
+  item.querySelector('.nav-caret')?.setAttribute('aria-expanded', String(open));
+  if (open) item.classList.remove('nav-closed');
+};
+navItems.forEach(item => {
+  const caret = item.querySelector('.nav-caret');
+  const close = () => { setOpen(item, false); item.classList.add('nav-closed'); document.activeElement?.blur(); };
+  caret.addEventListener('click', () => {
+    navItems.forEach(o => o !== item && setOpen(o, false));
+    if (item.classList.contains('is-open')) close(); else setOpen(item, true);
+  });
+  item.querySelector('.nav-drop').addEventListener('click', e => { if (e.target.closest('a')) close(); });
   item.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   item.addEventListener('mouseleave', () => item.classList.remove('nav-closed'));
-  item.addEventListener('focusin', () => { if (!item.matches(':hover')) item.classList.remove('nav-closed'); });
+});
+document.addEventListener('click', e => { if (!e.target.closest('.nav-item')) navItems.forEach(i => setOpen(i, false)); });
+mItems.forEach(item => {
+  item.querySelector('.nav-caret').addEventListener('click', () => setOpen(item, !item.classList.contains('is-open')));
+  item.querySelector('.m-drop').addEventListener('click', e => { if (e.target.closest('a')) body.classList.remove('menu-open'); });
 });
 
 // "Scaled" text blocks: like Squarespace's auto-fit text, every paragraph is grown on its own to the

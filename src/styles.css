@@ -106,8 +106,23 @@ body.menu-open .hdr { transform: none; }
 .nav-item > a:hover, .nav-item > a[aria-current], .nav-item:focus-within > a { background-size: 100% 1px; }
 /* Section dropdown: hangs off the header's bottom edge, tiles of brand logos or section thumbnails */
 .nav-drop { position: absolute; top: 100%; left: 50%; z-index: 1; padding: 12px; background: var(--bg); border-radius: 0 0 12px 12px; box-shadow: 0 12px 24px rgba(0,0,0,.15); opacity: 0; visibility: hidden; transform: translate(-50%, -4px); transition: opacity .16s ease, transform .16s ease, visibility 0s linear .16s; }
-.nav-item:hover .nav-drop, .nav-item:focus-within .nav-drop { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition-delay: 0s; }
+.nav-caret { display: grid; place-items: center; width: 22px; height: 22px; margin-left: 2px; padding: 0; background: none; border: 0; border-radius: 50%; color: var(--nav); cursor: pointer; }
+.nav-caret svg { transition: transform .16s ease; }
+.nav-caret:focus-visible { outline: 2px solid var(--nav); outline-offset: 1px; }
+.nav-item:hover .nav-drop, .nav-item:focus-within .nav-drop, .nav-item.is-open .nav-drop { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition-delay: 0s; }
+.nav-item:hover .nav-caret svg, .nav-item.is-open .nav-caret svg { transform: rotate(180deg); }
 .nav-item.nav-closed .nav-drop { opacity: 0; visibility: hidden; }
+/* Mobile menu: each page link with an expandable list of its sections */
+.menu { overflow-y: auto; justify-content: flex-start; padding: 4vw 0 12vw; }
+.m-item { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; width: 100%; }
+.m-item .nav-caret { width: 36px; height: 36px; margin-left: -2vw; }
+.m-drop { display: none; flex-basis: 100%; padding: 0 16px 8px; box-sizing: border-box; }
+.m-item.is-open .m-drop { display: block; }
+.m-item.is-open .nav-caret svg { transform: rotate(180deg); }
+.m-drop .nav-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 480px; margin: 0 auto; }
+.m-drop .nav-tile { height: 84px; }
+.m-drop .nav-tile a, .m-drop a.nav-tile { margin: 0; font-size: 13px; font-weight: 500; }
+.m-drop .nav-head { color: var(--nav); }
 .nav-grid { display: grid; grid-template-columns: repeat(3, 160px); gap: 8px; margin: 0; padding: 0; list-style: none; }
 .nav-head { grid-column: 1 / -1; padding: 8px 4px 0; font-size: 13px; font-weight: 500; color: var(--nav); }
 .nav-tile { position: relative; display: block; height: 100px; overflow: hidden; border-radius: 8px; background: #fff; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); text-decoration: none; }

@@ -153,7 +153,9 @@ function renderPage(page) {
   const desc = page.description || site.description;
   const navLink = n => `<a href="${n.href}"${n.href === url ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`;
   const navLinks = site.nav.map(navLink).join('');
-  const navItems = site.nav.map(n => `<div class="nav-item">${navLink(n)}${navDrop(n)}</div>`).join('');
+  const caret = (n, ctl) => `<button type="button" class="nav-caret" aria-expanded="false" aria-controls="${ctl}" aria-label="${esc(n.label)} sections"><svg viewBox="0 0 10 6" width="10" height="6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
+  const navItems = site.nav.map((n, i) => { const d = navDrop(n, `nd-${i}`); return `<div class="nav-item${d ? ' has-drop' : ''}">${navLink(n)}${d ? caret(n, `nd-${i}`) : ''}${d}</div>`; }).join('');
+  const mobileItems = site.nav.map((n, i) => { const d = navDrop(n, `md-${i}`, 'm-drop'); return `<div class="m-item${d ? ' has-drop' : ''}">${navLink(n)}${d ? caret(n, `md-${i}`) : ''}${d}</div>`; }).join('');
   const footer = site.footer ? site.footer.sections.map((s, i) => renderSection(s, 'f' + i)).join('') : '';
   const hasVideo = page.sections.some(s => s.blocks.some(b => b.video?.kind === 'native'));
   return `<!doctype html>
@@ -183,7 +185,7 @@ ${page.hidden || NOINDEX ? '<meta name="robots" content="noindex">' : ''}
     <button class="hdr-burger" aria-label="Open menu" aria-expanded="false"><span class="burger-box"><span class="burger-inner"><span class="top-bun"></span><span class="bottom-bun"></span></span></span></button>
   </div>
 </header>
-<nav class="menu" data-theme="${first}" aria-label="Mobile">${navLinks}</nav>
+<nav class="menu" data-theme="${first}" aria-label="Mobile">${mobileItems}</nav>
 <main id="main">
 ${page.sections.map(renderSection).join('\n')}
 </main>
@@ -218,7 +220,7 @@ const navThumbs = new Map();
     navThumbs.set(it.img + it.logo, '/media/nav/' + name);
   }
 }
-const navDrop = n => {
+const navDrop = (n, id, cls = 'nav-drop') => {
   const pageSlug = n.href.replace(/^\//, '');
   const items = (n.menu || []).map(it => {
     if (it.heading) return `<li class="nav-head">${esc(it.heading)}</li>`;
@@ -229,7 +231,7 @@ const navDrop = n => {
     if (it.logo && thumb) return `<li><a class="nav-tile is-logo" href="${href}"><img src="${thumb}" alt="${esc(it.label)}" loading="lazy" decoding="async"></a></li>`;
     return `<li><a class="nav-tile${thumb ? '' : ' no-img'}" href="${href}">${thumb ? `<img src="${thumb}" alt="" loading="lazy" decoding="async">` : '<i aria-hidden="true">Aa</i>'}<span>${esc(it.label)}</span></a></li>`;
   }).join('');
-  return items ? `<div class="nav-drop"><ul class="nav-grid" aria-label="${esc(n.label)} sections">${items}</ul></div>` : '';
+  return items ? `<div class="${cls}" id="${id}"><ul class="nav-grid" aria-label="${esc(n.label)} sections">${items}</ul></div>` : '';
 };
 // content.json: lets the Figma plugin read the current site
 
