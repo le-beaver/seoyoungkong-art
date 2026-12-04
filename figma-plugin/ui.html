@@ -158,8 +158,13 @@ onmessage = e => {
     $('repo').value = m.settings.repo || 'le-beaver/seoyoungkong-art';
     $('token').value = m.settings.token || '';
     $('auto').checked = m.settings.auto !== false;
+    if (m.backup) {
+      backupFile = true;
+      $('publish').disabled = true; $('auto').disabled = true;
+      $('log').innerHTML = '<span class="err">This is the “back up page” file.</span> Publishing is turned off here so it can never change the live site. Edit the “Seoyoung Site” file instead.\n' + $('log').innerHTML;
+    }
   }
-  if (m.type === 'edits-settled' && $('auto').checked) { if (busy) pendingAuto = true; else publish(true); }
+  if (m.type === 'edits-settled' && $('auto').checked && !backupFile) { if (busy) pendingAuto = true; else publish(true); }
   if (m.type === 'exported' && exportWaiter) { exportWaiter(m); exportWaiter = null; }
   if (m.type === 'page-done' && waiters[m.slug]) { waiters[m.slug](); delete waiters[m.slug]; }
   if (m.type === 'error') { log('Error: ' + m.message); if (m.slug !== undefined && waiters[m.slug]) { waiters[m.slug](); delete waiters[m.slug]; } }
@@ -167,7 +172,7 @@ onmessage = e => {
 post({ type: 'load-settings' });
 const save = () => post({ type: 'save-settings', settings: { site: $('site').value.trim(), repo: $('repo').value.trim(), token: $('token').value.trim(), auto: $('auto').checked } });
 ['site', 'repo', 'token', 'auto'].forEach(id => $(id).addEventListener('change', save));
-let busy = false, exportWaiter = null, pendingAuto = false;
+let busy = false, exportWaiter = null, pendingAuto = false, backupFile = false;
 
 async function toPng(url) {
   const r = await fetch(url);
@@ -224,11 +229,14 @@ async function gh(token, method, path, body) {
 async function publish(auto) {
   save();
   const token = $('token').value.trim(), repo = $('repo').value.trim();
+  if (backupFile) { if (!auto) log('Publishing is off in the back up page file.'); return; }
   if (!token) { if (!auto) log('Add your GitHub publish key first (see EDITING.md).'); return; }
   busy = true; $('publish').disabled = true;
   try {
     log(auto ? 'Edits settled — publishing…' : 'Publishing…');
-    const { file, images } = await new Promise(res => { exportWaiter = res; post({ type: 'export' }); });
+    const exp = await new Promise(res => { exportWaiter = res; post({ type: 'export' }); });
+    if (exp.blocked) { log('Publishing is off in the back up page file.'); busy = false; $('publish').disabled = true; return; }
+    const { file, images } = exp;
     for (let attempt = 0; attempt < 3; attempt++) {
       const ref = await gh(token, 'GET', `/repos/${repo}/git/ref/heads/main`);
       const head = await gh(token, 'GET', `/repos/${repo}/git/commits/${ref.object.sha}`);
@@ -253,7 +261,7 @@ async function publish(auto) {
       post({ type: 'notify', text: 'GitHub publish key expired — paste a new one in the plugin', error: true });
     } else log('Error: ' + e.message);
   }
-  busy = false; $('publish').disabled = false;
+  busy = false; $('publish').disabled = backupFile;
   // edits made while we were publishing go out in a follow-up publish
   if (pendingAuto) { pendingAuto = false; setTimeout(() => publish(true), 1000); }
 }

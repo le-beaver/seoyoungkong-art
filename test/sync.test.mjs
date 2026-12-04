@@ -112,6 +112,19 @@ if (galLayer) {
   galLayer.absoluteBoundingBox = { ...galLayer.absoluteBoundingBox, x: galLayer.absoluteBoundingBox.x - 200, y: galLayer.absoluteBoundingBox.y - 300 };
 } else check('art-1 gallery layer present in fixture', false);
 
+// 2c) A Figma file built before galleries existed has no gallery layers: syncing it keeps the galleries
+if (galPage) {
+  const galParents = galPage.children.filter(s => s.children.some(c => pd(c).type === 'gallery'));
+  const saved = galParents.map(s => s.children);
+  galParents.forEach(s => { s.children = s.children.filter(c => pd(c).type !== 'gallery'); });
+  const before2c = fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8');
+  doc.version = 'v2c'; run(write('f2c.json', doc));
+  const gals = j => JSON.parse(j).pages.find(p => p.slug === 'art-1').sections.flatMap(s => s.blocks).filter(b => b.type === 'gallery').length;
+  const after2c = fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8');
+  check('missing gallery layers do not delete galleries', gals(after2c) === gals(before2c) && gals(before2c) > 0, `${gals(before2c)} -> ${gals(after2c)}`);
+  galParents.forEach((s, i) => { s.children = saved[i]; });
+}
+
 // 3) Re-running with no further edits is a no-op
 const after2 = fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8');
 doc.version = 'v3'; run(write('f3.json', doc));

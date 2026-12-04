@@ -379,12 +379,15 @@ async function exportSite() {
   return { file: { version: String(Date.now()), document: { id: '0:0', type: 'DOCUMENT', children: [{ id: '0:1', type: 'CANVAS', children: frames }] } }, images };
 }
 
+// The "back up page" Figma file is a frozen copy of the old site: it must never publish to the live site.
+const isBackupFile = () => /back\s*-?\s*up/i.test(figma.root.name || '');
+
 // Auto-publish: after edits on the Site pages settle for a while, ask the UI to publish.
 let editTimer = null;
 figma.loadAllPagesAsync().then(() => figma.on('documentchange', e => {
   // only edits on the Site · pages count
   const onSite = e.documentChanges.some(c => { let n = c.node; while (n && n.type !== 'PAGE') n = n.parent; return !n || n.getSharedPluginData(NS, 'kind') === 'canvas'; });
-  if (!onSite) return;
+  if (!onSite || isBackupFile()) return;
   clearTimeout(editTimer);
   editTimer = setTimeout(() => figma.ui.postMessage({ type: 'edits-settled' }), 20000);
 }));
@@ -392,7 +395,7 @@ figma.loadAllPagesAsync().then(() => figma.on('documentchange', e => {
 figma.ui.onmessage = async msg => {
   try {
     if (msg.type === 'load-settings') {
-      figma.ui.postMessage({ type: 'settings', settings: (await figma.clientStorage.getAsync('settings')) || {} });
+      figma.ui.postMessage({ type: 'settings', settings: (await figma.clientStorage.getAsync('settings')) || {}, backup: isBackupFile() });
     } else if (msg.type === 'save-settings') {
       await figma.clientStorage.setAsync('settings', msg.settings);
     } else if (msg.type === 'begin') {
@@ -402,6 +405,7 @@ figma.ui.onmessage = async msg => {
       figma.ui.postMessage({ type: 'page-done', slug: msg.page.slug });
       if (msg.last) { await figma.setCurrentPageAsync(figma.root.children.find(p => p.getSharedPluginData(NS, 'slug') === '/') || fp); figma.notify('Website pages are ready to edit.'); }
     } else if (msg.type === 'export') {
+      if (isBackupFile()) { figma.ui.postMessage({ type: 'exported', blocked: true }); return; }
       const { file, images } = await exportSite();
       figma.ui.postMessage({ type: 'exported', file, images });
     } else if (msg.type === 'notify') {

@@ -152,7 +152,8 @@ for (const pf of pageFrames) {
   const page = slug === '__footer' ? { title: 'Footer', sections: site.footer.sections } : site.pages.find(p => p.slug === slug);
   if (!page) { console.log('Skipping unknown page', slug); continue; }
   const sectionFrames = (pf.children || []).filter(c => pd(c).kind === 'section');
-  let seen = 0, total = page.sections.reduce((n, s) => n + s.blocks.length, 0);
+  // Galleries are read-only in Figma (and older Figma files don't draw them at all), so they never count or get deleted.
+  let seen = 0, total = page.sections.reduce((n, s) => n + s.blocks.filter(b => b.type !== 'gallery').length, 0);
   const pending = [];
 
   for (const sf of sectionFrames) {
@@ -193,10 +194,11 @@ for (const pf of pageFrames) {
       }
 
       const block = sec.blocks.find(b => b.id === d.id);
-      present.add(d.id); seen++;
+      present.add(d.id);
       if (!block) continue;
       // Galleries are drawn read-only (locked) in Figma; they are edited in content/site.json only.
       if (block.type === 'gallery') continue;
+      seen++;
       const key = `${slug}/${d.id}`;
       const prev = newState.nodes[key];
       const fresh = !prev || prev.seed !== d.seed;
@@ -271,7 +273,7 @@ for (const pf of pageFrames) {
 
     // deletions
     for (const b of sec.blocks) {
-      if (!present.has(b.id)) pending.push(async () => { sec.blocks = sec.blocks.filter(x => x.id !== b.id); out(`${page.title}: removed ${b.type} ${b.id}`); });
+      if (!present.has(b.id) && b.type !== 'gallery') pending.push(async () => { sec.blocks = sec.blocks.filter(x => x.id !== b.id); out(`${page.title}: removed ${b.type} ${b.id}`); });
     }
   }
 

@@ -5,6 +5,8 @@ import path from 'path';
 const site = JSON.parse(fs.readFileSync('content/site.json', 'utf8'));
 const DIST = path.resolve(process.env.OUT_DIR || 'dist');
 const BASE_URL = process.env.SITE_URL || site.url || '';
+// NOINDEX=1 builds a copy search engines should skip (e.g. the back-up-page snapshot).
+const NOINDEX = !!process.env.NOINDEX;
 // Where videos are served from (folder holding <id>/video.mp4). Overridable for external hosting.
 const VIDEO_BASE = process.env.VIDEO_BASE || site.videoBase || '/video';
 // Sub-path the site is served from (e.g. /seoyoungkong-art on github.io). Empty for a custom domain.
@@ -163,7 +165,7 @@ function renderPage(page) {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="website">
 ${BASE_URL ? `<link rel="canonical" href="${BASE_URL}${url}">` : ''}
-${page.hidden ? '<meta name="robots" content="noindex">' : ''}
+${page.hidden || NOINDEX ? '<meta name="robots" content="noindex">' : ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/archivo-black-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/space-grotesk-600.woff2" as="font" type="font/woff2" crossorigin>
@@ -230,6 +232,6 @@ if (site.domain) fs.writeFileSync(path.join(DIST, 'CNAME'), site.domain + '\n');
 if (BASE_URL) {
   const urls = site.pages.filter(p => !p.hidden).map(p => `<url><loc>${BASE_URL}/${p.slug}</loc></url>`).join('');
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
-  fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${BASE_URL}/sitemap.xml\n`);
+  fs.writeFileSync(path.join(DIST, 'robots.txt'), NOINDEX ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${BASE_URL}/sitemap.xml\n`);
 }
 console.log('built', site.pages.length + 2, 'pages →', DIST);
