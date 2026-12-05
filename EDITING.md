@@ -4,7 +4,7 @@ Your site: **https://www.seoyoungkong.art** (seoyoungkong.art and the old le-bea
 Your Figma file: **https://www.figma.com/design/jTcylE29HWPZX0raAYuQmM** (“Seoyoung Site”).
 It costs nothing to run. The only bill is your domain.
 
-How it works: Figma holds an editable copy of every page. Keep the **Seoyoung Site Sync** plugin window open while you edit. About 20 seconds after you stop editing, it sends your changes to GitHub, and the site updates about 2 minutes later. With the plugin closed, nothing is sent; open it and press **Publish my edits now**.
+How it works: Figma holds an editable copy of every page. Keep the **Seoyoung Site Sync** plugin window open while you edit. About 20 seconds after you stop editing, it sends your changes to GitHub, and the site updates about 2 minutes later. The plugin then says **Live ✓** with the list of changes, or lists anything it could not publish. With the plugin closed, nothing is sent; open it and press **Publish my edits now**.
 
 ---
 
@@ -37,13 +37,15 @@ Make all changes inside the **Site · …** pages, directly inside a **Section**
 | Add text | Use the Text tool inside a Section frame. |
 | Move or resize something | Drag it. Positions snap to the site's 24-column grid. |
 | Delete something | Delete the layer. |
+| Copy a layer or a whole section, even to another page | Copy and paste it into a Section frame (or paste the section frame onto the page). It goes live as new content; the original stays. Its heading joins that page's menu. |
+| Change a section's background | Change the Section frame's fill to one of the site colors (white, black, pink #E42278, light pink #F5D3DD, rose #ED7BAB). |
 | Change a button | Edit its label, and its link on the label text. |
 | Replace a video or embed | Edit the **Link** text inside it to a new YouTube / Canva / Google link. |
 | See it live | Keep the plugin open (auto-publish), or press **Publish my edits now**. Live in ~2 minutes. |
 
 ### Good to know
 - **Phone layout.** Figma shows the desktop layout. Phones keep their own arrangement. New items you add are stacked at the bottom of their section on phones.
-- **Not editable from Figma.** The header and menu, section background colors, new pages, and the auto-fit size of big words like “Hello!”. Ask Claude (or edit `content/site.json`) for these.
+- **Not editable from Figma.** The header bar itself, new pages (a copied Figma page is not published), and the auto-fit size of big words like “Hello!”. The header menus follow the pages: renamed, moved or new section headings update them. Ask Claude (or edit `content/site.json`) for these.
 - **Safety net.** If a page suddenly loses most of its layers in Figma, for example from a bad paste, the robot refuses to apply it and the live page stays as it was.
 - **Rebuild** replaces the Site · pages with what's live now. Publish your edits before you press it.
 - **History.** Every change is saved as a commit on GitHub, so anything can be undone.

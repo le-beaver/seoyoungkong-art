@@ -114,9 +114,15 @@ async function imageUrl(ref) {
   if (!imageUrls) imageUrls = (await figma(`files/${FIGMA_FILE_KEY}/images`)).meta.images;
   return imageUrls[ref];
 }
+// Figma image hash -> site file, remembered in figma-state.json so a layer whose photo is already on the site
+// (an undone delete, a copy) never needs Figma to upload it again.
+const media = { ...(state.media || {}) };
 async function saveImage(ref, label) {
+  const known = media[ref];
+  if (known && fs.existsSync(path.join('public', known.src))) return known;
   const url = await imageUrl(ref);
   if (!url) throw new Error('No download URL for image ' + ref);
+  if (url.startsWith('file://') && !fs.existsSync(url.slice(7))) throw new Error(`photo “${label}” was not sent by Figma — press Publish again`);
   const buf = url.startsWith('file://') ? fs.readFileSync(url.slice(7)) : Buffer.from(await (await fetch(url)).arrayBuffer());
   const name = `${slugify(label)}-${ref.slice(0, 8)}`;
   const meta = await sharp(buf).metadata();
@@ -125,7 +131,7 @@ async function saveImage(ref, label) {
     await sharp(buf).rotate().resize({ width: 2000, withoutEnlargement: true }).webp({ quality: 82 }).toFile(`${MEDIA}/${name}.webp`);
     await sharp(buf).rotate().resize({ width: 800, withoutEnlargement: true }).webp({ quality: 78 }).toFile(`${MEDIA}/${name}-800.webp`);
   }
-  return { src: `/media/${name}.webp`, dims: `${meta.width}x${meta.height}` };
+  return (media[ref] = { src: `/media/${name}.webp`, dims: `${meta.width}x${meta.height}` });
 }
 
 // ---------- main ----------
@@ -145,20 +151,37 @@ const pageFrames = [];
 })(file.document);
 if (!pageFrames.length) { console.log('No "Site · …" pages in this Figma file yet. Run the plugin once.'); process.exit(0); }
 
-const newState = { version: file.version, nodes: { ...state.nodes }, seeds: { ...(state.seeds || {}) } };
+const newState = { version: file.version, nodes: { ...state.nodes }, seeds: { ...(state.seeds || {}) }, media };
 let sidsAdded = false;
+
+// Lookups across the whole site, so layers and sections copied between pages/sections can be cloned.
+const allSections = () => [...site.pages.flatMap(p => p.sections), ...site.footer.sections];
+const findBlockAnywhere = id => { for (const s of allSections()) { const b = s.blocks.find(x => x.id === id); if (b) return { block: b, section: s }; } return null; };
+function findSectionBySeed(slugPath, index) {
+  const slug = (slugPath || '').replace(/^\//, '');
+  const page = slug === '__footer' ? { sections: site.footer.sections } : site.pages.find(p => p.slug === slug);
+  const snap = state.seeds && state.seeds[slug];
+  const order = snap ? snap.order : page && page.sections.map(s => s.sid);
+  return page && order ? page.sections.find(s => s.sid === order[+index]) : null;
+}
+const figId = n => 'fig' + n.id.replace(/[^0-9a-z]/gi, '');
+const clone = o => JSON.parse(JSON.stringify(o));
+const skipped = [];
+const newSections = [];   // sections added from Figma; their headings join the page's header dropdown   // things in Figma the sync could not apply; listed in the summary so nothing is lost silently
 
 for (const pf of pageFrames) {
   const slug = (pd(pf).slug || '').replace(/^\//, '');
   const page = slug === '__footer' ? { title: 'Footer', sections: site.footer.sections } : site.pages.find(p => p.slug === slug);
-  if (!page) { console.log('Skipping unknown page', slug); continue; }
-  const sectionFrames = (pf.children || []).filter(c => pd(c).kind === 'section');
+  if (!page) { console.log('Skipping unknown page', slug); skipped.push(`Figma page “${pf.name}” is not a site page (new pages are added by Claude/site.json)`); continue; }
   const isFooter = slug === '__footer';
+  // Section frames: the plugin's own, plus plain frames the user drew straight on the page (new sections).
+  const sectionFrames = (pf.children || []).filter(c => pd(c).kind === 'section' || (!isFooter && c.type === 'FRAME' && !pd(c).kind && c.visible !== false));
   // Sections carry a stable sid. Figma frames carry the index they were drawn with; the order list for that
   // drawing (its seed) is remembered so reordering sections here never scrambles later syncs.
   let sidN = Math.max(-1, ...page.sections.map(s => +String(s.sid || '').replace(/\D/g, '') || -1));
   for (const s of page.sections) if (!s.sid) { s.sid = 's' + (++sidN); sidsAdded = true; }
-  const seed = sectionFrames.length ? pd(sectionFrames[0]).seed : '';
+  const own = sectionFrames.filter(sf => pd(sf).kind === 'section' && pd(sf).slug === pd(pf).slug);
+  const seed = own.length ? pd(own[0]).seed : '';
   const snap = state.seeds && state.seeds[slug];
   const drawOrder = snap && snap.seed === seed ? snap.order : page.sections.map(s => s.sid);
   newState.seeds[slug] = { seed, order: drawOrder };
@@ -168,76 +191,141 @@ for (const pf of pageFrames) {
   const pending = [];
 
   for (const sf of sectionFrames) {
-    const si = +pd(sf).index;
-    const sec = page.sections.find(x => x.sid === drawOrder[si]);
-    if (!sec) continue;
+    const sd = pd(sf);
+    // 1) a section added in Figma earlier (copied from another page, duplicated, or drawn new) keeps its frame id
+    let sec = page.sections.find(x => x.sid === figId(sf));
+    // 2) the plugin's own frame for this page
+    if (!sec && sd.kind === 'section' && sd.slug === pd(pf).slug) {
+      const cand = page.sections.find(x => x.sid === drawOrder[+sd.index]);
+      if (cand && !kept.has(cand.sid)) sec = cand;
+    }
+    // 3) otherwise it is new here: a copy of a section from this or another page, or a frame drawn from scratch
+    if (!sec) {
+      const src = sd.kind === 'section' ? findSectionBySeed(sd.slug, sd.index) : null;
+      sec = src ? { ...clone(src), blocks: [] } : { theme: 'white', padTop: 'calc(0vmax / 10)', padBottom: 'calc(0vmax / 10)', height: 'custom', width: 'full-bleed', rowsMobile: 2, rowsDesktop: 2, rowScale: g.rowScale || 0.0215, gap: 11, blocks: [] };
+      sec.sid = figId(sf);
+      sec.rowsMobile = 2;
+      sec.rowsDesktop = Math.max(1, Math.round(sf.absoluteBoundingBox.height / (rowH + g.gap)));
+      const newSec = sec;
+      pending.push(async () => { page.sections.push(newSec); newSections.push({ page, sec: newSec }); out(`${page.title}: new section “${sf.name}”${src ? ' (copied)' : ''}`); });
+    }
+    // Background color changed in Figma: switch to the site theme with that background, picking the one whose
+    // text colors match the section's text layers. Text in the section is then re-read against the new theme.
+    let themeChanged = false;
+    const frameFill = (sf.fills || []).find(f => f.type === 'SOLID' && f.visible !== false);
+    const bgNow = frameFill && toHex(frameFill.color);
+    if (bgNow && !isFooter && (theme.themes[sec.theme] || {}).bg !== bgNow) {
+      const textColors = (sf.children || []).filter(c => c.type === 'TEXT').map(c => { const f = (c.fills || []).find(x => x.type === 'SOLID'); return f && toHex(f.color); }).filter(Boolean);
+      const cands = Object.entries(theme.themes).filter(([, t]) => t.bg === bgNow);
+      if (cands.length) {
+        const score = ([, t]) => textColors.filter(c => c === t.h || c === t.p).length;
+        const best = cands.reduce((a, b) => score(b) > score(a) ? b : a)[0];
+        const was = sec.theme; sec.theme = best; themeChanged = true;
+        if (page.sections.includes(sec)) out(`${page.title}: section “${sf.name}” background → ${bgNow} (${was} → ${best})`);
+      } else skipped.push(`${page.title} / ${sf.name}: background ${bgNow} is not one of the site's section colors`);
+    }
     kept.set(sec.sid, sf.absoluteBoundingBox ? sf.absoluteBoundingBox.y : 0);
     total += sec.blocks.filter(b => b.type !== 'gallery').length;
-    const padTop = +pd(sf).padTop || 0;
+    const padTop = +sd.padTop || 0;
     const present = new Set();
     const seenIds = new Set();   // block ids already used by an earlier layer in this section
     let cloneShift = null;       // mobile rows to push copies below the existing layout
+    let nextMobileRow = Math.max(1, ...sec.blocks.map(b => parseArea(b.m.area)[2]));
 
     for (const n of sf.children || []) {
       const d = pd(n);
       const box = relBox(n, sf);
-      // A copy/paste or duplicate of a layer in Figma carries the original's id. The first layer with an id is the
-      // original (Figma lists a duplicate above its source); the rest are new blocks cloned from it.
-      const isCopy = d.kind === 'block' && seenIds.has(d.id);
+      // A layer is this section's own block only the first time its id shows up here. Copies/duplicates of it,
+      // and layers copied in from another section or page, become new blocks cloned from their source.
+      const isOwn = d.kind === 'block' && !seenIds.has(d.id) && sec.blocks.some(b => b.id === d.id);
       if (d.kind === 'block') seenIds.add(d.id);
-      if (d.kind !== 'block' || isCopy) {
-        // New layer drawn in Figma
+      if (!isOwn) {
         if (n.visible === false) continue;
         const img = imageFillOf(n);
-        const id = 'fig' + n.id.replace(/[^0-9a-z]/gi, '');
-        if (sec.blocks.some(b => b.id === id)) { present.add(id); continue; }
-        const src = isCopy ? sec.blocks.find(b => b.id === d.id) : null;
-        const maxRow = Math.max(1, ...sec.blocks.map(b => parseArea(b.m.area)[2]));
+        const id = figId(n);
+        const existing = sec.blocks.find(b => b.id === id);
+        present.add(id);
+        if (existing) {
+          // A block that was added in Figma: keep following its edits.
+          if (existing.type === 'text' && n.type === 'TEXT') {
+            const html = RichText.parasToHtml(textToParas(n, sec.theme, RichText.htmlToParas(existing.html || ''), existing.scaled));
+            if (html !== existing.html) pending.push(async () => { existing.html = html; out(`${page.title}: text → “${(n.characters || '').slice(0, 50).replace(/\n/g, ' / ')}”`); });
+          } else if (existing.type === 'image' && img && img.imageRef !== existing.figImg) {
+            if (!existing.figImg) { existing.figImg = img.imageRef; sidsAdded = true; }   // blocks added before this was tracked
+            else pending.push(async () => {
+              const saved = await saveImage(img.imageRef, n.name.replace(/^Image:\s*/, '') || 'image');
+              existing.src = saved.src; existing.dims = saved.dims; existing.figImg = img.imageRef;
+              existing.css = (existing.css || '').replace(/--image-component-native-aspect-ratio:[^;]*;/, `--image-component-native-aspect-ratio: ${saved.dims.replace('x', '/')};`);
+              out(`${page.title}: image replaced (${n.name})`);
+            });
+          }
+          // Position: follow the layer only when it moved since the last publish (a hand-tuned area stays otherwise).
+          const nb = [box.x, box.y, box.width, box.height].map(v => Math.round(v * 10) / 10);
+          if (!existing.figBox) { existing.figBox = nb; sidsAdded = true; }
+          else if (moved(box, existing.figBox, n.type === 'TEXT')) {
+            const [x0, y0] = existing.figBox;
+            const [or1, oc1, or2, oc2] = parseArea(existing.d.area);
+            const sameCols = Math.abs(box.x - x0) <= 3 && Math.abs(box.width - existing.figBox[2]) <= 3;
+            const fresh = parseArea(areaFromBox(box, padTop));
+            const r1 = Math.max(1, or1 + Math.round((box.y - y0) / (rowH + g.gap)));
+            const span = n.type === 'TEXT' || Math.abs(box.height - existing.figBox[3]) <= 3 ? or2 - or1 : fresh[2] - fresh[0];
+            const area = `${r1}/${sameCols ? oc1 : fresh[1]}/${r1 + span}/${sameCols ? oc2 : fresh[3]}`;
+            pending.push(async () => { existing.figBox = nb; if (area !== existing.d.area) { existing.d.area = area; sec.rowsDesktop = Math.max(sec.rowsDesktop, r1 + span - 1); out(`${page.title}: moved/resized ${existing.type} ${id}`); } });
+          }
+          continue;
+        }
+        // New layer: a copy of an existing block (from anywhere on the site) or drawn from scratch.
+        const found = d.kind === 'block' ? findBlockAnywhere(d.id) : null;
+        const src = found && found.block;
         const area = areaFromBox(box, padTop);
         const [r1, , r2, ] = parseArea(area);
         const mSpan = Math.max(2, Math.round((r2 - r1) * 1.4));
-        let m = { area: `${maxRow}/2/${maxRow + mSpan}/10`, z: 20, justify: 'flex-start', align: 'flex-start' };
-        if (src) {
+        let m = { area: `${nextMobileRow}/2/${nextMobileRow + mSpan}/10`, z: 20, justify: 'flex-start', align: 'flex-start' };
+        if (src && found.section === sec) {
           // keep the copy's mobile layout the same shape as its source, pushed below everything else
           const [sr1, sc1, sr2, sc2] = parseArea(src.m.area);
-          if (cloneShift === null) cloneShift = maxRow + 2 - sr1;
+          if (cloneShift === null) cloneShift = nextMobileRow + 2 - sr1;
           m = { ...src.m, area: `${sr1 + cloneShift}/${sc1}/${sr2 + cloneShift}/${sc2}` };
-          pending.push(async () => { sec.rowsMobile = Math.max(sec.rowsMobile, sr2 + cloneShift + 2); });
-        }
+          nextMobileRow = Math.max(nextMobileRow, sr2 + cloneShift);
+        } else nextMobileRow += mSpan;
+        const rowsM = nextMobileRow + 1;
+        const figBox = [box.x, box.y, box.width, box.height].map(v => Math.round(v * 10) / 10);
+        const grow = () => { sec.rowsMobile = Math.max(sec.rowsMobile, rowsM); sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1); };
         const cloneCss = (dims) => { let c = (src.css || '').split(src.id).join(id); if (dims) c = c.replace(/--image-component-native-aspect-ratio:[^;]*;/, `--image-component-native-aspect-ratio: ${dims.replace('x', '/')};`); return c; };
         if (src && n.type === 'TEXT' && src.type === 'text') {
           const paras = textToParas(n, sec.theme, RichText.htmlToParas(src.html || ''), src.scaled);
-          const block = { ...src, id, m, d: { ...src.d, area }, css: cloneCss(), html: RichText.parasToHtml(paras) };
-          pending.push(async () => { sec.blocks.push(block); sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1); out(`${page.title}: copied text “${(n.characters || '').slice(0, 40)}”`); });
-        } else if (src && src.type === 'shape') {
-          const block = { ...JSON.parse(JSON.stringify(src)), id, m, d: { ...src.d, area }, css: cloneCss() };
-          pending.push(async () => { sec.blocks.push(block); sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1); out(`${page.title}: copied shape ${src.shape || ''}`.trim()); });
+          const block = { ...clone(src), id, m, d: { ...src.d, area }, css: cloneCss(), html: RichText.parasToHtml(paras), figBox };
+          pending.push(async () => { sec.blocks.push(block); grow(); out(`${page.title}: copied text “${(n.characters || '').slice(0, 40)}”`); });
         } else if (src && src.type === 'image' && img) {
           pending.push(async () => {
-            const saved = await saveImage(img.imageRef, n.name.replace(/^Image:\s*/, '') || 'image');
-            sec.blocks.push({ ...src, id, m, d: { ...src.d, area }, css: cloneCss(saved.dims), src: saved.src, dims: saved.dims });
-            sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1);
-            out(`${page.title}: copied image “${n.name}”`);
+            const same = img.imageRef === d.img;
+            const saved = same ? { src: src.src, dims: src.dims } : await saveImage(img.imageRef, n.name.replace(/^Image:\s*/, '') || 'image');
+            sec.blocks.push({ ...clone(src), id, m, d: { ...src.d, area }, css: cloneCss(saved.dims), src: saved.src, dims: saved.dims, figImg: img.imageRef, figBox });
+            grow(); out(`${page.title}: copied image “${n.name}”`);
           });
+        } else if (src && src.type !== 'text' && src.type !== 'image' && src.type !== 'gallery') {
+          // shapes, buttons, videos, embeds, …: same content, new place
+          const block = { ...clone(src), id, m, d: { ...src.d, area }, css: cloneCss(), figBox };
+          pending.push(async () => { sec.blocks.push(block); grow(); out(`${page.title}: copied ${src.type}`); });
         } else if (n.type === 'TEXT') {
           const paras = textToParas(n, sec.theme, [], false);
-          const block = { id, type: 'text', m, d: { area, z: 20, justify: 'flex-start', align: 'flex-start' }, scaled: false, html: RichText.parasToHtml(paras) };
-          pending.push(async () => { sec.blocks.push(block); sec.rowsMobile = Math.max(sec.rowsMobile, maxRow + mSpan); sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1); out(`${page.title}: new text “${(n.characters || '').slice(0, 40)}”`); });
+          const block = { id, type: 'text', m, d: { area, z: 20, justify: 'flex-start', align: 'flex-start' }, scaled: false, html: RichText.parasToHtml(paras), figBox };
+          pending.push(async () => { sec.blocks.push(block); grow(); out(`${page.title}: new text “${(n.characters || '').slice(0, 40)}”`); });
         } else if (img) {
           pending.push(async () => {
             const saved = await saveImage(img.imageRef, n.name || 'image');
-            sec.blocks.push({ id, type: 'image', m, d: { area, z: 20, justify: 'center', align: 'center' }, css: `#block-${id} { --image-component-object-fit: cover; }`, src: saved.src, alt: '', dims: saved.dims, lightbox: 'dark' });
-            sec.rowsMobile = Math.max(sec.rowsMobile, maxRow + mSpan); sec.rowsDesktop = Math.max(sec.rowsDesktop, parseArea(area)[2] - 1);
-            out(`${page.title}: new image “${n.name}”`);
+            sec.blocks.push({ id, type: 'image', m, d: { area, z: 20, justify: 'center', align: 'center' }, css: `#block-${id} { --image-component-object-fit: cover; }`, src: saved.src, alt: '', dims: saved.dims, lightbox: 'dark', figImg: img.imageRef, figBox });
+            grow(); out(`${page.title}: new image “${n.name}”`);
           });
+        } else {
+          present.delete(id);
+          skipped.push(`${page.title} / ${sf.name}: “${n.name}” (${n.type.toLowerCase()}) — only text, images and copies of site blocks can be published`);
         }
-        present.add(id);
         continue;
       }
 
       const block = sec.blocks.find(b => b.id === d.id);
       present.add(d.id);
-      if (!block) continue;
       // Galleries are drawn read-only (locked) in Figma; they are edited in content/site.json only.
       if (block.type === 'gallery') continue;
       seen++;
@@ -273,7 +361,7 @@ for (const pf of pageFrames) {
         entry.sig = s;
         const charsChanged = n.characters !== d.chars;
         const styleChanged = !fresh && prev.sig && prev.sig !== s;
-        if ((fresh && charsChanged) || (!fresh && prev.sig !== s && (charsChanged || styleChanged))) {
+        if (themeChanged || (fresh && charsChanged) || (!fresh && prev.sig !== s && (charsChanged || styleChanged))) {
           const html = RichText.parasToHtml(textToParas(n, sec.theme, origParas, block.scaled));
           if (RichText.plain(RichText.htmlToParas(html)) !== RichText.plain(origParas) || html !== RichText.parasToHtml(origParas)) {
             pending.push(async () => { block.html = html; out(`${page.title}: text → “${n.characters.slice(0, 50).replace(/\n/g, ' / ')}”`); });
@@ -282,6 +370,7 @@ for (const pf of pageFrames) {
       } else if (block.type === 'image') {
         const img = imageFillOf(n);
         entry.img = img && img.imageRef;
+        if (img && img.imageRef === d.img && block.src) media[img.imageRef] = media[img.imageRef] || { src: block.src, dims: block.dims };
         if (img && img.imageRef !== d.img && (!prev || prev.img !== img.imageRef || fresh)) {
           pending.push(async () => {
             const saved = await saveImage(img.imageRef, n.name.replace(/^Image:\s*/, '') || 'image');
@@ -323,9 +412,12 @@ for (const pf of pageFrames) {
   const deletions = total - seen;
   if (total > 4 && deletions / total > 0.4) {
     console.log(`⚠ ${page.title}: ${deletions} of ${total} layers missing in Figma — skipping this page to be safe.`);
+    skipped.push(`${page.title}: NOT published — ${deletions} of ${total} layers are missing in Figma (looks like an accident). Undo in Figma, or ask Claude to force it.`);
     continue;
   }
-  for (const fn of pending) await fn();
+  for (const fn of pending) {
+    try { await fn(); } catch (e) { skipped.push(`${page.title}: ${e.message}`); }
+  }
 
   // Sections deleted or moved in Figma. Needs at least one section frame, never touches the footer.
   if (!isFooter && kept.size) {
@@ -338,11 +430,29 @@ for (const pf of pageFrames) {
   }
 }
 
+// Header dropdown: a new section with a heading gets its own entry (build.mjs sorts entries into page order).
+for (const { page, sec } of newSections) {
+  const nav = site.nav.find(n => n.href === '/' + page.slug);
+  if (!nav || !nav.menu || !page.sections.includes(sec)) continue;
+  const byPos = bl => bl.slice().sort((a, b) => parseArea(a.d.area)[0] - parseArea(b.d.area)[0] || parseArea(a.d.area)[1] - parseArea(b.d.area)[1]);
+  const head = byPos(sec.blocks.filter(b => b.type === 'text' && /^<h[1-3]/.test(b.html || '')))[0];
+  if (!head || nav.menu.some(it => it.at === head.id)) continue;
+  const img = byPos(sec.blocks.filter(b => b.type === 'image'))[0];
+  const label = RichText.plain(RichText.htmlToParas(head.html)).trim();
+  nav.menu.push({ label, at: head.id, img: img ? img.id : null });
+  out(`${nav.label} menu: added “${label}”`);
+}
+
+// What this publish did, served at /publish-status.json so the Figma plugin can say when it is live.
+if (!DRY && FIGMA_FIXTURE) fs.writeFileSync('content/publish-status.json', JSON.stringify({ version: String(file.version), at: new Date().toISOString(), changes, skipped }, null, 2) + '\n');
+
 if (!DRY) {
   fs.writeFileSync(STATE_PATH, JSON.stringify(newState, null, 2) + '\n');
   if (changes.length || sidsAdded) fs.writeFileSync(SITE_PATH, JSON.stringify(site, null, 2));
 }
-const summary = changes.length ? `Figma edits: ${changes.length} change(s)\n\n- ${changes.join('\n- ')}` : 'No content changes.';
+let summary = changes.length ? `Figma edits: ${changes.length} change(s)\n\n- ${changes.join('\n- ')}` : 'No content changes.';
+if (skipped.length) { summary += `\n\nNot published (${skipped.length}):\n- ${skipped.join('\n- ')}`; console.log('⚠ ' + skipped.join('\n⚠ ')); }
+if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `skipped=${skipped.length}\n`);
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `changed=${changes.length ? 'true' : 'false'}\n`);
 fs.writeFileSync(process.env.SYNC_SUMMARY || '/dev/null', summary);
 console.log(summary);

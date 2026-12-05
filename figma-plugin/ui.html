@@ -226,6 +226,35 @@ async function gh(token, method, path, body) {
   if (!r.ok) throw Object.assign(new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 160)}`), { code: r.status });
   return r.json();
 }
+// After sending, watch the live site's /publish-status.json until it shows this publish, then say what went live.
+let watching = null;
+function watchLive(version) {
+  const site = $('site').value.trim().replace(/\/$/, '');
+  const started = Date.now();
+  const me = watching = {};
+  const tick = async () => {
+    if (watching !== me) return;   // a newer publish took over
+    try {
+      const st = await (await fetch(site + '/publish-status.json?t=' + Date.now(), { cache: 'no-store' })).json();
+      if (+st.version >= +version) {
+        const n = (st.changes || []).length, sk = st.skipped || [];
+        log(`Live ✓ ${n ? n + ' change' + (n === 1 ? '' : 's') : 'no new changes'} on ${site}` + (n ? '\n  - ' + st.changes.slice(0, 12).join('\n  - ') + (n > 12 ? `\n  … and ${n - 12} more` : '') : ''));
+        if (sk.length) {
+          $('log').innerHTML = `<span class="err">Not published (${sk.length}):</span>\n  - ` + sk.map(x => x.replace(/[<&]/g, c => c === '<' ? '&lt;' : '&amp;')).join('\n  - ') + '\n' + $('log').innerHTML;
+          post({ type: 'notify', text: `Live, but ${sk.length} thing${sk.length === 1 ? '' : 's'} could not be published — see the plugin`, error: true });
+        } else post({ type: 'notify', text: 'Your edits are live ✓' });
+        return;
+      }
+    } catch (e) { /* not deployed yet, or offline: keep waiting */ }
+    if (Date.now() - started > 6 * 60 * 1000) {
+      $('log').innerHTML = '<span class="err">The site has not updated after 6 minutes.</span> Press Publish again; if it still fails, check github.com/' + $('repo').value.trim() + '/actions.\n' + $('log').innerHTML;
+      post({ type: 'notify', text: 'Publish did not go live — see the plugin', error: true });
+      return;
+    }
+    setTimeout(tick, 10000);
+  };
+  setTimeout(tick, 30000);
+}
 async function publish(auto) {
   save();
   const token = $('token').value.trim(), repo = $('repo').value.trim();
@@ -251,8 +280,9 @@ async function publish(auto) {
       const c = await gh(token, 'POST', `/repos/${repo}/git/commits`, { message: 'Figma: publish edits', tree: t.sha, parents: [ref.object.sha] });
       try { await gh(token, 'PATCH', `/repos/${repo}/git/refs/heads/main`, { sha: c.sha }); }
       catch (e) { if (e.code === 422 && attempt < 2) continue; throw e; }
-      log(`Sent ✓ (${Object.keys(images).length} new image${Object.keys(images).length === 1 ? '' : 's'}). Live in about 2 minutes.`);
+      log(`Sent ✓ (${Object.keys(images).length} new image${Object.keys(images).length === 1 ? '' : 's'}). Waiting for the site to update (about 2 minutes)…`);
       if (!auto) post({ type: 'notify', text: 'Publishing — live in ~2 minutes' });
+      watchLive(file.version);
       break;
     }
   } catch (e) {

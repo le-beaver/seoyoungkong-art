@@ -123,6 +123,11 @@
           "label": "Creative Writing",
           "at": "9068d81ed21fcf19079c",
           "img": null
+        },
+        {
+          "label": "Artist Redesign",
+          "at": "fig12152",
+          "img": "fig12155"
         }
       ]
     }
@@ -478,7 +483,14 @@
               "src": "/media/unsplash-image-vyu3znm6fxy-a7971e4e.webp",
               "alt": "Interactive 3D portfolio",
               "dims": "3024x1644",
-              "href": "https://3d.seoyoungkong.art"
+              "href": "https://3d.seoyoungkong.art",
+              "figImg": "a7971e4ea81de9ce6d5f9f299c9e0e1af4fe605f",
+              "figBox": [
+                1137,
+                301,
+                266,
+                250
+              ]
             },
             {
               "id": "fig22184",
@@ -498,7 +510,13 @@
               "css": "#block-fig22184 .sqs-shape-block-container-system_desktop {\n      display: flex;\n    }\n    #block-fig22184 .sqs-block-alignment-wrapper {\n      justify-content: center;\n    }\n      #block-fig22184 .sqs-shape > * {\n          stroke: none;\n      }\n        #block-fig22184 {\n          --shape-block-background-color: \n      hsla(var(--accent-hsl), 1)\n;\n        }\n#block-fig22184 .sqs-shape-block-container-system_desktop {\n    \tdisplay: flex;\n    }\n  @media screen and (max-width: 767px) {\n      #block-fig22184 .sqs-block-alignment-wrapper {\n          justify-content: center;\n      }\n      #block-fig22184 {\n            --shape-block-background-color: \n      hsla(var(--accent-hsl), 1)\n;\n      }\n    }",
               "shape": "flower",
               "viewBox": "0 0 100 100",
-              "svg": "<path d=\"M61.2 84.8c6.3 19.6-28.7 19.6-22.4 0-26.7 19.6-43.2 3-23.6-23.6-19.6 6.3-19.6-28.7 0-22.4-19.6-26.7-3-43.2 23.6-23.6-6.3-19.6 28.7-19.6 22.4 0 26.7-19.6 43.2-3 23.6 23.6 19.6-6.3 19.6 28.7 0 22.4 19.6 26.7 3 43.2-23.6 23.6z\"></path>"
+              "svg": "<path d=\"M61.2 84.8c6.3 19.6-28.7 19.6-22.4 0-26.7 19.6-43.2 3-23.6-23.6-19.6 6.3-19.6-28.7 0-22.4-19.6-26.7-3-43.2 23.6-23.6-6.3-19.6 28.7-19.6 22.4 0 26.7-19.6 43.2-3 23.6 23.6 19.6-6.3 19.6 28.7 0 22.4 19.6 26.7 3 43.2-23.6 23.6z\"></path>",
+              "figBox": [
+                1161,
+                317,
+                217,
+                217
+              ]
             },
             {
               "id": "fig17164",
@@ -517,7 +535,13 @@
               },
               "css": "#block-fig17164 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-fig17164 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-fig17164 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-fig17164 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-fig17164 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-fig17164 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-fig17164 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-fig17164 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n@media screen and (max-width: 767px) {\n  #block-fig17164 p { font-size: 0.8rem; line-height: 1.15; }\n}",
               "scaled": false,
-              "html": "<p class=\"sqsrte-large\" style=\"text-align: center\"><strong><span class=\"sqsrte-text-color--white\">Have Time? Click Here to see my interactive Portfolio</span></strong></p>"
+              "html": "<h4 style=\"text-align: center\"><span class=\"sqsrte-text-color--white\">Have Time? Click Here to see my interactive Portfolio</span></h4>",
+              "figBox": [
+                1196,
+                378,
+                148,
+                18
+              ]
             }
           ],
           "sid": "s0"
@@ -1563,7 +1587,7 @@
           "sid": "s8"
         },
         {
-          "theme": "black-bold",
+          "theme": "white",
           "padTop": "calc(0vmax / 10)",
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
@@ -1590,7 +1614,7 @@
               },
               "css": "#block-52920525f8e935673b5d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-52920525f8e935673b5d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-52920525f8e935673b5d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-52920525f8e935673b5d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-52920525f8e935673b5d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-52920525f8e935673b5d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-52920525f8e935673b5d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-52920525f8e935673b5d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h1><span class=\"sqsrte-text-color--black\">Set Experience</span></h1>"
+              "html": "<h1>Set Experience</h1>"
             },
             {
               "id": "yui_3_17_2_1_1764485881967_9841",
@@ -1616,7 +1640,7 @@
           "sid": "s15"
         },
         {
-          "theme": "black",
+          "theme": "white",
           "padTop": "calc(0vmax / 10)",
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
@@ -1731,13 +1755,13 @@
               },
               "css": "#block-b83886b0de7427d03dcf {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b83886b0de7427d03dcf .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b83886b0de7427d03dcf {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b83886b0de7427d03dcf {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b83886b0de7427d03dcf .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p><span class=\"sqsrte-text-color--black\">Pre-Production Assistant and Storyboard Artist : Seoyoung (Elly) Kong | Director: Scott Rice</span></p>"
+              "html": "<p>Pre-Production Assistant and Storyboard Artist : Seoyoung (Elly) Kong | Director: Scott Rice</p>"
             }
           ],
           "sid": "s16"
         },
         {
-          "theme": "black",
+          "theme": "white",
           "padTop": "calc(0vmax / 10)",
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
@@ -1771,7 +1795,7 @@
           "sid": "s18"
         },
         {
-          "theme": "black",
+          "theme": "white",
           "padTop": "calc(0vmax / 10)",
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
@@ -1886,7 +1910,7 @@
               },
               "css": "#block-d0e68a049ae13e0e5809 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d0e68a049ae13e0e5809 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d0e68a049ae13e0e5809 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d0e68a049ae13e0e5809 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d0e68a049ae13e0e5809 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p><span class=\"sqsrte-text-color--black\">Pre-Production and On-Set Production Assistant / Pitch Designer : Seoyoung (Elly) Kong | Director: Scott Rice</span></p>"
+              "html": "<p>Pre-Production and On-Set Production Assistant / Pitch Designer : Seoyoung (Elly) Kong | Director: Scott Rice</p>"
             }
           ],
           "sid": "s19"
@@ -3261,7 +3285,7 @@
           "sid": "s1"
         },
         {
-          "theme": "bright-inverse",
+          "theme": "black",
           "padTop": "calc(0vmax / 10)",
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
@@ -3288,7 +3312,7 @@
               },
               "css": "#block-99ae544a3be67d0ea47d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-99ae544a3be67d0ea47d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-99ae544a3be67d0ea47d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-99ae544a3be67d0ea47d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-99ae544a3be67d0ea47d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-99ae544a3be67d0ea47d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-99ae544a3be67d0ea47d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-99ae544a3be67d0ea47d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\">Student Films</p>"
+              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Student Films</span></p>"
             },
             {
               "id": "6ff81c34be21793014b9",
@@ -3481,7 +3505,7 @@
               },
               "css": "#block-efae946a5d9303e37280 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-efae946a5d9303e37280 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-efae946a5d9303e37280 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-efae946a5d9303e37280 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-efae946a5d9303e37280 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-efae946a5d9303e37280 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-efae946a5d9303e37280 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-efae946a5d9303e37280 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p><span class=\"sqsrte-text-color--white\">AD/Editor: Seoyoung (Elly) Kong | CW: Johnny Moreno-Cedillo</span></p>"
+              "html": "<p>AD/Editor: Seoyoung (Elly) Kong | CW: Johnny Moreno-Cedillo</p>"
             },
             {
               "id": "8035e246233b69a7547f",
@@ -3519,7 +3543,7 @@
               },
               "css": "#block-b2671899a469f1408a49 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b2671899a469f1408a49 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b2671899a469f1408a49 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b2671899a469f1408a49 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b2671899a469f1408a49 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b2671899a469f1408a49 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b2671899a469f1408a49 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b2671899a469f1408a49 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p><span class=\"sqsrte-text-color--white\">You deserve only the best. Tuna dive kilometers like laps, cross continents before sunrise, and we can that protein with nothing to drain only to recycle in your body and to the world. No sludge, just standards. Wild Planet reframes fast food as fast, real food.</span></p>"
+              "html": "<p>You deserve only the best. Tuna dive kilometers like laps, cross continents before sunrise, and we can that protein with nothing to drain only to recycle in your body and to the world. No sludge, just standards. Wild Planet reframes fast food as fast, real food.</p>"
             }
           ],
           "sid": "s2"
@@ -3530,7 +3554,242 @@
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
           "width": "full-bleed",
-          "rowsMobile": 49,
+          "rowsMobile": 194,
+          "rowsDesktop": 143,
+          "rowScale": 0.0215,
+          "gap": 11,
+          "blocks": [
+            {
+              "id": "fig12152",
+              "type": "text",
+              "m": {
+                "area": "1/2/4/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "2/2/4/16",
+                "z": 9,
+                "justify": "flex-end",
+                "align": "flex-end"
+              },
+              "css": "#block-fig12152 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-fig12152 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-fig12152 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-fig12152 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-fig12152 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-fig12152 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-fig12152 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-fig12152 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<h1>Artist Redesign</h1>",
+              "figBox": [
+                43.2,
+                35.3,
+                785,
+                74
+              ]
+            },
+            {
+              "id": "fig12153",
+              "type": "image",
+              "m": {
+                "area": "4/2/31/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "44/2/63/26",
+                "z": 20,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig12153 { --image-component-object-fit: cover; }",
+              "src": "/media/3-1-7366142e.webp",
+              "alt": "",
+              "dims": "1920x1080",
+              "lightbox": "dark",
+              "figImg": "7366142e524da9c001faa66f80db0ace449d01a6",
+              "figBox": [
+                43,
+                1737.2,
+                1354,
+                762
+              ]
+            },
+            {
+              "id": "fig12154",
+              "type": "image",
+              "m": {
+                "area": "31/2/58/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "24/2/43/26",
+                "z": 20,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig12154 { --image-component-object-fit: cover; }",
+              "src": "/media/2-1-4b402941.webp",
+              "alt": "",
+              "dims": "1920x1080",
+              "lightbox": "dark",
+              "figImg": "4b4029419c21d805729e24ad50bab9545fd99fec",
+              "figBox": [
+                43,
+                941.2,
+                1354,
+                761
+              ]
+            },
+            {
+              "id": "fig12155",
+              "type": "image",
+              "m": {
+                "area": "58/2/85/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "5/2/24/26",
+                "z": 20,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig12155 { --image-component-object-fit: cover; }",
+              "src": "/media/1-1-c7b81260.webp",
+              "alt": "",
+              "dims": "1920x1080",
+              "lightbox": "dark",
+              "figImg": "c7b812600c2e8c9d6f044630ca01cc0cd7b4f9c5",
+              "figBox": [
+                43,
+                144.2,
+                1354,
+                762
+              ]
+            },
+            {
+              "id": "fig12156",
+              "type": "image",
+              "m": {
+                "area": "85/2/112/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "84/2/103/26",
+                "z": 20,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig12156 { --image-component-object-fit: cover; }",
+              "src": "/media/5-1-7dcf87ec.webp",
+              "alt": "",
+              "dims": "1920x1080",
+              "lightbox": "dark",
+              "figImg": "7dcf87ec2af67f444cf020b7280c9dc14b06b2b7",
+              "figBox": [
+                43,
+                3330.2,
+                1354,
+                762
+              ]
+            },
+            {
+              "id": "fig12157",
+              "type": "image",
+              "m": {
+                "area": "112/2/139/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "64/2/83/26",
+                "z": 20,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig12157 { --image-component-object-fit: cover; }",
+              "src": "/media/4-1-1d1a187a.webp",
+              "alt": "",
+              "dims": "1920x1080",
+              "lightbox": "dark",
+              "figImg": "1d1a187ae9bf75b54ba880b82a0304abb654c818",
+              "figBox": [
+                43,
+                2534.2,
+                1354,
+                761
+              ]
+            },
+            {
+              "id": "fig12158",
+              "type": "image",
+              "m": {
+                "area": "139/2/166/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "104/2/123/26",
+                "z": 20,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig12158 { --image-component-object-fit: cover; }",
+              "src": "/media/6-1-f6bfc26a.webp",
+              "alt": "",
+              "dims": "1920x1080",
+              "lightbox": "dark",
+              "figImg": "f6bfc26a583caf3ddce1a93d8879baa142f2b8bc",
+              "figBox": [
+                43,
+                4127.2,
+                1354,
+                762
+              ]
+            },
+            {
+              "id": "fig12159",
+              "type": "image",
+              "m": {
+                "area": "166/2/193/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "124/2/143/26",
+                "z": 20,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-fig12159 { --image-component-object-fit: cover; }",
+              "src": "/media/7-1-f4e8a701.webp",
+              "alt": "",
+              "dims": "1920x1080",
+              "lightbox": "dark",
+              "figImg": "f4e8a701f738f4d157b2e0f0ac419f5e9676434f",
+              "figBox": [
+                43,
+                4924.2,
+                1354,
+                761
+              ]
+            }
+          ],
+          "sid": "fig12151"
+        },
+        {
+          "theme": "black",
+          "padTop": "calc(0vmax / 10)",
+          "padBottom": "calc(0vmax / 10)",
+          "height": "custom",
+          "width": "full-bleed",
+          "rowsMobile": 53,
           "rowsDesktop": 33,
           "rowScale": 0.0215,
           "gap": 11,
@@ -3628,6 +3887,31 @@
               },
               "url": "https://docs.google.com/document/d/1kSYI8Dhq1labk5fLpj-Ts3XoamX-VCfFwUADHtptALc/preview?embedded=true",
               "ratio": 75.71428571428571
+            },
+            {
+              "id": "fig1253",
+              "type": "text",
+              "m": {
+                "area": "50/2/52/10",
+                "z": 20,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/2/5/26",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-fig1253 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-fig1253 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-fig1253 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-fig1253 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-fig1253 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-fig1253 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-fig1253 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-fig1253 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<p>Explore our open source Narrative Design project, where we created a new fantasy world branched into different interactive spaces.</p>",
+              "figBox": [
+                43,
+                106.7,
+                1353.6,
+                27
+              ]
             }
           ],
           "sid": "s3"

@@ -225,7 +225,14 @@ const key = it => JSON.stringify([it.img, !!it.logo, !!it.trim, it.crop || null]
 }
 const navDrop = (n, id, cls = 'nav-drop') => {
   const pageSlug = n.href.replace(/^\//, '');
-  const items = (n.menu || []).map(it => {
+  // Dropdown entries follow the page order: sorted by where their target sits (section, then row, then column),
+  // so moving or reordering sections in Figma reorders the menu too. Entries without a target stay after the one before.
+  const where = new Map();
+  for (const pg of site.pages) pg.sections.forEach((sec, si) => sec.blocks.forEach(b => { const [r, c] = String(b.d.area).split('/').map(Number); where.set(b.id, [si, r, c]); }));
+  let last = [-1, 0, 0];
+  const ordered = (n.menu || []).map((it, i) => { const p = where.get(it.at) || [...last.slice(0, 2), last[2] + 0.001]; last = p; return { it, p, i }; })
+    .sort((a, b) => a.p[0] - b.p[0] || a.p[1] - b.p[1] || a.p[2] - b.p[2] || a.i - b.i).map(x => x.it);
+  const items = ordered.map(it => {
     // Labels and headings follow the page: when the menu item points at a text block, its current text is used,
     // so renaming a heading in Figma renames the dropdown entry too.
     const liveText = id => { const b = blockById.get(id)?.block; return b && b.type === 'text' ? b.html.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim() : ''; };
@@ -273,6 +280,7 @@ fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
 // Figma plugin needs the gallery row grouping the site uses (desktop, 1440px frame)
 const withRowSizes = secs => secs.map(s => ({ ...s, blocks: s.blocks.map(b => b.type !== 'gallery' ? b : { ...b, rowSizes: b.rows || stripRows(b.items, b).map(r => r.length) }) }));
 const pagesOut = site.pages.map(p => ({ ...p, sections: withRowSizes(p.sections) }));
+if (fs.existsSync('content/publish-status.json')) fs.copyFileSync('content/publish-status.json', path.join(DIST, 'publish-status.json'));
 fs.writeFileSync(path.join(DIST, 'content.json'), JSON.stringify({ ...site, pages: pagesOut, basePath: BASE_PATH, theme: JSON.parse(fs.readFileSync('src/theme.json', 'utf8')) }));
 if (site.domain) fs.writeFileSync(path.join(DIST, 'CNAME'), site.domain + '\n');
 

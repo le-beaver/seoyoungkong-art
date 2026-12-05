@@ -20,7 +20,10 @@ jobs:
     outputs:
       changed: ${{ steps.sync.outputs.changed }}
     steps:
+      # Always the newest main: a quick second publish must build on the first one's commit, not the older push.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -44,12 +47,17 @@ jobs:
           else
             git commit -q -m "chore(figma): record Figma state"
           fi
-          git push
+          # another publish may have landed meanwhile: rebase onto it and retry
+          for i in 1 2 3 4; do
+            if git push; then pushed=1; break; fi
+            git pull -q --rebase origin main
+          done
+          [ -n "$pushed" ] || { echo "::error::Could not push the Figma edits"; exit 1; }
           cat "${{ runner.temp }}/summary.md" >> "$GITHUB_STEP_SUMMARY"
 
+  # Deploys every publish (even with no content changes) so /publish-status.json tells the plugin it is live.
   deploy:
     needs: sync
-    if: needs.sync.outputs.changed == 'true'
     permissions:
       contents: read
       pages: write

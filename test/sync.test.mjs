@@ -174,6 +174,53 @@ check('moving a layer back restores its original area', load().pages[0].sections
   art.children = saved; doc.version = 'v3d3';
 }
 
+// 3e) A section copied to another page, and a layer copied from another section, both go live; later edits follow
+{
+  const pgs = () => load().pages;
+  const adPage = pages.find(p => pd(p).slug === '/ad-work');
+  const funPage = pages.find(p => pd(p).slug === '/fun-things-and-hobbies');
+  const adBlocks = new Map(site.pages.find(p => p.slug === 'ad-work').sections.flatMap(s => s.blocks).map(b => [b.id, b]));
+  const isHead = c => c.type === 'TEXT' && /^<h[1-3]/.test((adBlocks.get(pd(c).id) || {}).html || '');
+  const srcSec = adPage.children.find(s => s.children.some(isHead));
+  const copySec = JSON.parse(JSON.stringify(srcSec));
+  copySec.id = '777:1';
+  const lastY = Math.max(...funPage.children.map(s => s.absoluteBoundingBox.y + s.absoluteBoundingBox.height));
+  const dy = lastY - copySec.absoluteBoundingBox.y;
+  copySec.absoluteBoundingBox = { ...copySec.absoluteBoundingBox, y: lastY };
+  copySec.children.forEach((c, i) => { c.id = `777:${i + 10}`; c.absoluteBoundingBox = { ...c.absoluteBoundingBox, y: c.absoluteBoundingBox.y + dy }; });
+  const heading = copySec.children.find(isHead);
+  heading.characters = 'Brand New Heading'; heading.characterStyleOverrides = Array(heading.characters.length).fill(0);
+  heading.style = { ...heading.style, fontFamily: 'Archivo Black', fontSize: 64 };
+  funPage.children.push(copySec);
+  // a text layer copied from Fun's first section into its second
+  const fromSec = funPage.children.find(s => s.children.some(c => c.type === 'TEXT'));
+  const toSec = funPage.children.find(s => s !== fromSec && s !== copySec);
+  const crossCopy = JSON.parse(JSON.stringify(fromSec.children.find(c => c.type === 'TEXT')));
+  crossCopy.id = '778:1'; crossCopy.characters = 'Cross copy'; crossCopy.characterStyleOverrides = Array(10).fill(0);
+  crossCopy.absoluteBoundingBox = { ...crossCopy.absoluteBoundingBox, y: toSec.absoluteBoundingBox.y + 20 };
+  toSec.children.push(crossCopy);
+  doc.version = 'v3e'; run(write('f3e.json', doc));
+  const fun = () => pgs().find(p => p.slug === 'fun-things-and-hobbies');
+  const newSec = () => fun().sections.find(s => s.sid === 'fig7771');
+  check('section copied from another page goes live there', !!newSec() && newSec().blocks.length === copySec.children.length && fun().sections[fun().sections.length - 1] === undefined || fun().sections.at(-1).sid === 'fig7771');
+  check('copied section keeps its edited text', newSec() && newSec().blocks.some(b => /Brand New Heading/.test(b.html)));
+  check('layer copied from another section goes live', fun().sections.some(s => s.blocks.some(b => b.id === 'fig7781' && /Cross copy/.test(b.html))));
+  check('source page keeps its section', JSON.stringify(pgs().find(p => p.slug === 'ad-work')) === JSON.stringify(load().pages.find(p => p.slug === 'ad-work')));
+  const funNav = load().nav.find(n => n.href === '/fun-things-and-hobbies');
+  if (funNav && funNav.menu) check('new section heading joins the header dropdown', funNav.menu.some(m => /Brand New Heading/.test(m.label)));
+  const snap = fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8');
+  doc.version = 'v3e2'; run(write('f3e2.json', doc));
+  check('re-publishing the copies changes nothing', fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8') === snap);
+  crossCopy.characters = 'Cross edit'; doc.version = 'v3e3'; run(write('f3e3.json', doc));
+  check('later edits on a Figma-added layer go live', fun().sections.some(s => s.blocks.some(b => b.id === 'fig7781' && /Cross edit/.test(b.html))));
+  crossCopy.absoluteBoundingBox = { ...crossCopy.absoluteBoundingBox, x: crossCopy.absoluteBoundingBox.x + 300 }; doc.version = 'v3e4';
+  const areaBefore = fun().sections.flatMap(s => s.blocks).find(b => b.id === 'fig7781').d.area;
+  run(write('f3e4.json', doc));
+  check('moving a Figma-added layer moves it on the site', fun().sections.flatMap(s => s.blocks).find(b => b.id === 'fig7781').d.area !== areaBefore);
+  funPage.children.pop(); toSec.children.pop(); doc.version = 'v3e5'; run(write('f3e5.json', doc));
+  check('deleting the copies in Figma removes them', !fun().sections.some(s => s.sid === 'fig7771') && !fun().sections.some(s => s.blocks.some(b => b.id === 'fig7781')));
+}
+
 // 4) Safety: wiping a page in Figma does not wipe the site
 const adw = pages.find(p => pd(p).slug === '/ad-work'); adw.children.forEach(s => (s.children = [])); doc.version = 'v4';
 o = run(write('f4.json', doc));
