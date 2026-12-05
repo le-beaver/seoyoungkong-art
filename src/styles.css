@@ -40,7 +40,7 @@
 
 /* ---------- base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+html { background: #fff; color-scheme: light; font-size: 16px; -webkit-text-size-adjust: 100%; }
 @media (min-width: 768px) { html { font-size: 18px; } }
 body { margin: 0; font-family: var(--body-font); font-weight: 600; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 img, video, svg, iframe { display: block; max-width: 100%; }

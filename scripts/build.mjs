@@ -197,7 +197,24 @@ function mobilePlan(s) {
       let ar = +(w / h).toFixed(4);
       const b = c.m[0].b, [iw, ih] = String(b.dims || '').split('x').map(Number);
       if (c.m.length === 1 && b.type === 'image' && iw && ih && /object-fit:\s*contain/.test(b.css || '')) ar = +(iw / ih).toFixed(4);
-      return { ...c, text, ar, width, align: logo ? 'center' : 'stretch', span, cols: c.c2 - c.c1, rows: c.r2 - c.r1 };
+      // a photo with shapes and labels on it: place them by their own phone positions (relative to the phone box they
+      // share), so a label sits where it was set on the phone, not where the desktop's wider grid put it
+      let mob = null;
+      if (c.m.length > 1) {
+        const ma = c.m.map(x => ({ x, a: area4(x.b.m?.area) }));
+        const pic = ma.filter(y => y.x.b.type === 'image').sort((p, q) => (q.a[2] - q.a[0]) * (q.a[3] - q.a[1]) - (p.a[2] - p.a[0]) * (p.a[3] - p.a[1]))[0];
+        const onPic = y => { const a = y.a, q = pic.a, ov = Math.max(0, Math.min(a[2], q[2]) - Math.max(a[0], q[0])) * Math.max(0, Math.min(a[3], q[3]) - Math.max(a[1], q[1])); return y === pic || ov / Math.min((a[2] - a[0]) * (a[3] - a[1]), (q[2] - q[0]) * (q[3] - q[1])) >= 0.3; };
+        // only when the phone positions agree with the desktop pairing (every label still sits on its photo)
+        if (pic && ma.every(y => y.a.length === 4 && y.a.every(Number.isFinite) && onPic(y))) {
+          const R1 = Math.min(...ma.map(y => y.a[0])), R2 = Math.max(...ma.map(y => y.a[2]));
+          const C1 = Math.min(...ma.map(y => y.a[1])), C2 = Math.max(...ma.map(y => y.a[3]));
+          const [pr1, pc1, pr2, pc2] = pic.a;
+          const imgAr = (pic.x.c2 - pic.x.c1 > 0) ? pxW(pic.x.c1, pic.x.c2) / pxH(pic.x.r1, pic.x.r2) : 1;
+          const unit = imgAr * (pr2 - pr1) / (pc2 - pc1);   // phone column width / row height
+          mob = { cols: C2 - C1, rows: R2 - R1, ar: +(((C2 - C1) * unit) / (R2 - R1)).toFixed(4), area: x => { const a = ma.find(y => y.x === x).a; return `${a[0] - R1 + 1}/${a[1] - C1 + 1}/${a[2] - R1 + 1}/${a[3] - C1 + 1}`; } };
+        }
+      }
+      return { ...c, text, ar: mob ? mob.ar : ar, width, align: logo ? 'center' : 'stretch', span, cols: mob ? mob.cols : c.c2 - c.c1, rows: mob ? mob.rows : c.r2 - c.r1, mob };
     }) };
   });
 }
@@ -213,7 +230,7 @@ function renderBlocksMobileOrdered(s) {
       }
       // overlapping blocks: a small grid in the cluster's own desktop coordinates
       st.push(`--mar:${c.ar}`, `--mcols:${c.cols}`, `--mrows:${c.rows}`);
-      const inner = c.m.map(x => renderBlock(x.b, `${x.r1 - c.r1 + 1}/${x.c1 - c.c1 + 1}/${x.r2 - c.r1 + 1}/${x.c2 - c.c1 + 1}`)).join('');
+      const inner = c.m.map(x => renderBlock(x.b, c.mob ? c.mob.area(x) : `${x.r1 - c.r1 + 1}/${x.c1 - c.c1 + 1}/${x.r2 - c.r1 + 1}/${x.c2 - c.c1 + 1}`)).join('');
       return `<div class="mcl many" style="${st.join(';')}">${inner}</div>`;
     }).join('');
     return line.row ? `<div class="mrow${line.clusters.length === 4 ? ' n4' : line.clusters.length > 4 ? ' n3' : ''}">${html}</div>` : html;
