@@ -188,6 +188,24 @@ main { padding-top: var(--hdr-h); }
     grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(24, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr);
   }
 }
+/* Phone layout wrappers (see mobilePlan in build.mjs): invisible on desktop, a stacked flow on phones. */
+.mcl, .mrow { display: contents; }
+@media (max-width: 767px) {
+  .fe { display: flex; flex-direction: column; gap: 20px; padding: 0 var(--sqs-mobile-site-gutter); }
+  .sec-in { padding-top: max(28px, min(var(--pt, 0px), 64px)); padding-bottom: max(28px, min(var(--pb, 0px), 64px)); }
+  .sec.h-medium .sec-in, .sec.h-large .sec-in, .sec.h-small .sec-in { min-height: 0; padding-top: 40px; padding-bottom: 40px; }
+  .mcl { display: flex; position: relative; width: var(--mw, 100%); align-self: var(--mal, stretch); }
+  .mcl.one > .fe-block { width: 100%; grid-area: auto; }
+  .mcl.one[style*="--mar"] > .fe-block { aspect-ratio: var(--mar); }
+  .mcl.txt + .mcl.txt { margin-top: -8px; }   /* a label and the text under it read as one */
+  .mcl.many { display: grid; aspect-ratio: var(--mar); grid-template-columns: repeat(var(--mcols), minmax(0, 1fr)); grid-template-rows: repeat(var(--mrows), minmax(0, 1fr)); column-gap: 1.4%; row-gap: 0; }
+  .mcl.many > .fe-block { min-height: 0; }
+  .mrow { display: flex; gap: 12px; align-items: flex-start; }
+  .mrow > .mcl { flex: var(--mspan) 1 0; width: auto; }
+  .mrow.n4, .mrow.n3 { flex-wrap: wrap; }
+  .mrow.n4 > .mcl { flex: 0 0 calc(50% - 6px); }
+  .mrow.n3 > .mcl { flex: 0 0 calc((100% - 24px) / 3); }
+}
 .fe-block { position: relative; min-width: 0; grid-area: var(--am); z-index: var(--zm); display: flex; }
 @media (min-width: 768px) { .fe-block { grid-area: var(--ad); z-index: var(--zd); } }
 .fe-block > .sqs-block { width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: var(--jm, flex-start); }

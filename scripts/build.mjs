@@ -29,9 +29,9 @@ function youtubeId(u) {
   return m && m[1];
 }
 
-function renderBlock(b) {
+function renderBlock(b, clusterArea) {
   const vars = [
-    `--am:${b.m.area}`, `--ad:${b.d.area}`, `--zm:${b.m.z}`, `--zd:${b.d.z}`,
+    `--am:${clusterArea || b.m.area}`, `--ad:${b.d.area}`, `--zm:${b.m.z}`, `--zd:${b.d.z}`,
     `--jm:${b.m.justify || "flex-start"}`, `--jd:${b.d.justify || "flex-start"}`,
   ].join(';');
   let cls = 'sqs-block', inner = '';
@@ -134,13 +134,89 @@ function renderGallery(s, b, i) {
   return `<section class="sec sec-gallery" data-theme="${s.theme || 'white'}" data-section="${i}"${secStyle}><div class="gal gal-strips fe-block-${b.id}" id="block-${b.id}" style="--gal-gap:${b.gutter ?? 20}px">${rows.map(r => `<div class="gal-row">${r.map(fig).join('')}</div>`).join('')}</div></section>`;
 }
 
+// ---------- phone layout, generated from the desktop layout ----------
+// Phones show the blocks in desktop reading order (top to bottom, then left to right) with even spacing.
+// Blocks that overlap on desktop (a photo with a shape and a label on it) stay together as one unit that keeps
+// its desktop arrangement. Small pictures that sit side by side on desktop (logos, sketches) stay side by side.
+// Desktop is untouched: the wrappers are display: contents there.
+const GRID = JSON.parse(fs.readFileSync('src/theme.json', 'utf8')).grid;
+const area4 = a => String(a).split('/').map(Number);
+function mobilePlan(s) {
+  const container = Math.min(GRID.maxWidth, GRID.frameWidth - 2 * GRID.gutter);
+  const colW = (container - GRID.gap * 23) / 24, rowH = container * (s.rowScale || GRID.rowScale);
+  const pxW = (c1, c2) => (c2 - c1) * (colW + GRID.gap) - GRID.gap;
+  const pxH = (r1, r2) => (r2 - r1) * (rowH + GRID.gap) - GRID.gap;
+  const items = s.blocks.map((b, i) => { const [r1, c1, r2, c2] = area4(b.d.area); return { b, i, r1, c1, r2, c2 }; });
+  // clusters: blocks whose desktop areas overlap
+  const parent = items.map((_, i) => i);
+  const find = i => parent[i] === i ? i : (parent[i] = find(parent[i]));
+  // Real overlays only: at least 30% of the smaller block covered. Two text boxes that touch are just loose
+  // boxes, never one unit.
+  const hit = (a, b) => {
+    if (a.b.type === 'text' && b.b.type === 'text') return false;
+    const ov = Math.max(0, Math.min(a.r2, b.r2) - Math.max(a.r1, b.r1)) * Math.max(0, Math.min(a.c2, b.c2) - Math.max(a.c1, b.c1));
+    const small = Math.min((a.r2 - a.r1) * (a.c2 - a.c1), (b.r2 - b.r1) * (b.c2 - b.c1));
+    return ov > 0 && ov / small >= 0.3;
+  };
+  for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) if (hit(items[i], items[j])) parent[find(i)] = find(j);
+  const groups = new Map();
+  items.forEach((it, i) => { const k = find(i); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(it); });
+  const clusters = [...groups.values()].map(m => ({
+    m: m.sort((a, b) => a.i - b.i),
+    r1: Math.min(...m.map(x => x.r1)), r2: Math.max(...m.map(x => x.r2)),
+    c1: Math.min(...m.map(x => x.c1)), c2: Math.max(...m.map(x => x.c2)),
+  })).sort((a, b) => a.r1 - b.r1 || a.c1 - b.c1);
+  // bands: clusters side by side (their rows overlap)
+  const bands = [];
+  for (const c of clusters) {
+    // text never shares a band with pictures: a wide label beside a photo grid reads before it, not inside it
+    const isText = x => x.m.length === 1 && x.m[0].b.type === 'text';
+    const last = bands[bands.length - 1];
+    const band = last && isText(c) === isText(last[0]) && last.some(x => x.r1 < c.r2 && c.r1 < x.r2) ? last : null;
+    if (band) band.push(c); else bands.push([c]);
+  }
+  for (const bd of bands) bd.sort((a, b) => a.c1 - b.c1 || a.r1 - b.r1);
+  const isPic = c => c.m.every(x => ['image', 'shape'].includes(x.b.type));
+  return bands.map(bd => {
+    // small pictures side by side stay in a row (up to 3), everything else stacks
+    const row = bd.length > 1 && bd.length <= 9 && bd.every(c => isPic(c) && c.c2 - c.c1 <= 8);
+    return { row, clusters: bd.map(c => {
+      const w = pxW(c.c1, c.c2), h = pxH(c.r1, c.r2), span = c.c2 - c.c1;
+      const text = c.m.length === 1 && ['text', 'button'].includes(c.m[0].b.type);
+      const media = c.m.some(x => ['video', 'embed'].includes(x.b.type));
+      // width on a phone: full for text, video and anything wider than a third of the page, else twice its desktop share
+      const width = text || row || media || c.m.length > 1 || span >= 9 ? 100 : Math.max(40, Math.round(span / 24 * 200));
+      const align = text || width === 100 ? 'stretch' : c.c1 <= 4 ? 'flex-start' : c.c2 >= 24 && c.c1 > 12 ? 'flex-end' : 'center';
+      return { ...c, text, ar: +(w / h).toFixed(4), width, align, span, cols: c.c2 - c.c1, rows: c.r2 - c.r1 };
+    }) };
+  });
+}
+function renderBlocksMobileOrdered(s) {
+  const plan = mobilePlan(s);
+  return plan.map(band => {
+    const html = band.clusters.map(c => {
+      const st = [`--mw:${c.width}%`, `--mal:${c.align}`, `--mspan:${c.span}`];
+      if (c.m.length === 1) {
+        const b = c.m[0].b;
+        const ar = c.text || ['button'].includes(b.type) ? null : c.ar;
+        return `<div class="mcl one${c.text ? ' txt' : ''}" style="${st.join(';')}${ar ? `;--mar:${ar}` : ''}">${renderBlock(b)}</div>`;
+      }
+      // overlapping blocks: a small grid in the cluster's own desktop coordinates
+      st.push(`--mar:${c.ar}`, `--mcols:${c.cols}`, `--mrows:${c.rows}`);
+      const inner = c.m.map(x => renderBlock(x.b, `${x.r1 - c.r1 + 1}/${x.c1 - c.c1 + 1}/${x.r2 - c.r1 + 1}/${x.c2 - c.c1 + 1}`)).join('');
+      return `<div class="mcl many" style="${st.join(';')}">${inner}</div>`;
+    }).join('');
+    return band.row ? `<div class="mrow${band.clusters.length === 4 ? ' n4' : band.clusters.length > 4 ? ' n3' : ''}">${html}</div>` : html;
+  }).join('');
+}
+
 function renderSection(s, i) {
   const gal = s.blocks.length === 1 && s.blocks[0].type === 'gallery' && s.blocks[0];
   if (gal) return renderGallery(s, gal, i);
   const vars = [`--rows-m:${s.rowsMobile}`, `--rows-d:${s.rowsDesktop}`, `--row-scale:${s.rowScale}`];
   const pad = [s.padTop && `--pt:${s.padTop}`, s.padBottom && `--pb:${s.padBottom}`].filter(Boolean);
   const bg = s.bgImage ? `<div class="sec-bg"><img src="${s.bgImage}" alt="" loading="lazy"></div>` : '';
-  return `<section class="sec h-${s.height || 'custom'}" data-theme="${s.theme || 'white'}" data-section="${i}">${bg}<div class="sec-in" style="${pad.join(';')}"><div class="fe" style="${vars.join(';')}">${s.blocks.map(renderBlock).join('')}</div></div></section>`;
+  return `<section class="sec h-${s.height || 'custom'}" data-theme="${s.theme || 'white'}" data-section="${i}">${bg}<div class="sec-in" style="${pad.join(';')}"><div class="fe" style="${vars.join(';')}">${renderBlocksMobileOrdered(s)}</div></div></section>`;
 }
 
 const blockCss = sections => sections.flatMap(s => s.blocks.map(b => b.css || '')).join('\n')

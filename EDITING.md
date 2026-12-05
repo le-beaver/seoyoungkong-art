@@ -44,7 +44,7 @@ Make all changes inside the **Site · …** pages, directly inside a **Section**
 | See it live | Keep the plugin open (auto-publish), or press **Publish my edits now**. Live in ~2 minutes. |
 
 ### Good to know
-- **Phone layout.** Figma shows the desktop layout. Phones keep their own arrangement. New items you add are stacked at the bottom of their section on phones.
+- **Phone layout.** Made automatically from the desktop layout: same order as desktop (top to bottom, left to right), evenly spaced. Layers that overlap (a photo with a shape and a label on it) stay together; small pictures side by side stay side by side.
 - **Not editable from Figma.** The header bar itself, new pages (a copied Figma page is not published), and the auto-fit size of big words like “Hello!”. The header menus follow the pages: renamed, moved or new section headings update them. Ask Claude (or edit `content/site.json`) for these.
 - **Safety net.** If a page suddenly loses most of its layers in Figma, for example from a bad paste, the robot refuses to apply it and the live page stays as it was.
 - **Rebuild** replaces the Site · pages with what's live now. Publish your edits before you press it.
