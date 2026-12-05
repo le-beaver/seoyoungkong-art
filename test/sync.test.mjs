@@ -51,23 +51,29 @@ for (const page of site.pages) {
     sections.push({ id: `s${nid++}`, type: 'FRAME', absoluteBoundingBox: { x: 0, y, width: 1440, height: h }, sharedPluginData: { sqsite: { kind: 'section', index: String(si), padTop: '0', slug: '/' + page.slug } }, children });
     y += h;
   });
-  pages.push({ id: `p${nid++}`, type: 'FRAME', sharedPluginData: { sqsite: { kind: 'page', slug: '/' + page.slug } }, children: sections });
+  // the plugin's locked header: site title + menu labels (older drawings store no title/nav data)
+  const header = { id: `h${nid++}`, type: 'FRAME', name: 'Header (automatic — not editable here)', sharedPluginData: { sqsite: { kind: 'chrome' } }, absoluteBoundingBox: { x: 0, y: -61, width: 1440, height: 61 },
+    children: [{ id: `h${nid++}`, type: 'TEXT', name: site.title, characters: site.title.toUpperCase() }, { id: `h${nid++}`, type: 'TEXT', name: 'nav', characters: site.nav.map(n => n.label).join('     ') }] };
+  pages.push({ id: `p${nid++}`, type: 'FRAME', name: page.title, sharedPluginData: { sqsite: { kind: 'page', slug: '/' + page.slug } }, children: [header, ...sections] });
 }
 const doc = { version: 'v1', document: { id: '0:0', type: 'DOCUMENT', children: [{ id: '0:1', type: 'CANVAS', children: pages }] } };
 const write = (name, d) => { fs.writeFileSync(path.join(tmp, name), JSON.stringify(d)); return path.join(tmp, name); };
 const run = (fixture, extra = {}) => execFileSync('node', ['scripts/figma-sync.mjs'], { cwd: tmp, env: { ...process.env, FIGMA_FIXTURE: fixture, FIGMA_IMAGES_FIXTURE: path.join(tmp, 'imgs'), ...extra }, encoding: 'utf8' });
 const load = () => JSON.parse(fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8'));
+const skippedNow = () => JSON.parse(fs.readFileSync(path.join(tmp, 'content/publish-status.json'), 'utf8')).skipped;
+const sections = p => p.children.filter(c => pd(c).kind !== 'chrome');
 const results = []; const check = (name, ok, info = '') => { results.push(ok); console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${info ? ' — ' + info : ''}`); };
 
 // 1) Untouched file -> no changes
 const before = fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8');
 let o = run(write('f1.json', doc));
 check('untouched Figma file makes no content changes', fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8') === before, o.trim().split('\n').pop());
+check('untouched Figma file (header included) lists nothing as not published', skippedNow().length === 0, skippedNow().join(' | '));
 
 // 2) Edits
 const about = pages.find(p => pd(p).slug === '/about-me');
 function pd(n) { return n.sharedPluginData.sqsite; }
-const aboutSec = about.children[0];
+const aboutSec = sections(about)[0];
 const bio = aboutSec.children.find(c => c.type === 'TEXT' && c.characters.startsWith('My name is'));
 bio.characters = bio.characters.replace('I love anything art.', 'I love anything art and design.');
 bio.characterStyleOverrides = Array(bio.characters.length).fill(bio.characterStyleOverrides[0]);
@@ -76,10 +82,10 @@ photo.fills = [{ type: 'IMAGE', imageRef: 'newphoto123' }];
 fs.mkdirSync(path.join(tmp, 'imgs'), { recursive: true });
 await sharp({ create: { width: 1200, height: 900, channels: 3, background: '#3366ff' } }).png().toFile(path.join(tmp, 'imgs/newphoto123.png'));
 await sharp({ create: { width: 600, height: 600, channels: 3, background: '#ff6633' } }).png().toFile(path.join(tmp, 'imgs/brandnew456.png'));
-const home = pages.find(p => pd(p).slug === '/').children[0];
+const home = sections(pages.find(p => pd(p).slug === '/'))[0];
 const shape = home.children.find(c => pd(c).type === 'shape');
 shape.absoluteBoundingBox = { ...shape.absoluteBoundingBox, x: shape.absoluteBoundingBox.x + 150 };
-const art = pages.find(p => pd(p).slug === '/art').children[1];
+const art = sections(pages.find(p => pd(p).slug === '/art'))[1];
 const removed = art.children.splice(art.children.findIndex(c => c.type === 'RECTANGLE'), 1)[0];
 art.children.push({ id: '999:9', name: 'my new painting', type: 'RECTANGLE', fills: [{ type: 'IMAGE', imageRef: 'brandnew456' }], absoluteBoundingBox: { x: 100, y: art.absoluteBoundingBox.y + 400, width: 500, height: 500 } });
 art.children.push({ id: '999:10', name: 'caption', ...textNode({ html: '<p>Hello from Figma</p>' }, 'white'), absoluteBoundingBox: { x: 700, y: art.absoluteBoundingBox.y + 400, width: 400, height: 30 } });
@@ -103,7 +109,7 @@ check('other pages untouched', JSON.stringify(untouched) === JSON.stringify(site
 
 // 2b) Galleries are read-only in Figma: dragging the locked gallery frame changes nothing
 const galPage = pages.find(p => pd(p).slug === '/art-1');
-const galLayer = galPage && galPage.children.flatMap(s => s.children).find(c => pd(c).type === 'gallery');
+const galLayer = galPage && sections(galPage).flatMap(s => s.children).find(c => pd(c).type === 'gallery');
 if (galLayer) {
   const before2b = fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8');
   galLayer.absoluteBoundingBox = { ...galLayer.absoluteBoundingBox, x: galLayer.absoluteBoundingBox.x + 200, y: galLayer.absoluteBoundingBox.y + 300 };
@@ -114,7 +120,7 @@ if (galLayer) {
 
 // 2c) A Figma file built before galleries existed has no gallery layers: syncing it keeps the galleries
 if (galLayer) {
-  const galParents = galPage.children.filter(s => s.children.some(c => pd(c).type === 'gallery'));
+  const galParents = sections(galPage).filter(s => s.children.some(c => pd(c).type === 'gallery'));
   const saved = galParents.map(s => s.children);
   galParents.forEach(s => { s.children = s.children.filter(c => pd(c).type !== 'gallery'); });
   const before2c = fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8');
@@ -137,7 +143,7 @@ check('moving a layer back restores its original area', load().pages[0].sections
 
 // 3c) Copy/paste of a layer in Figma (same block id on a second layer) becomes a new block, not a clash
 {
-  const homeSec = pages[0].children[0];
+  const homeSec = sections(pages[0])[0];
   const srcLayer = homeSec.children.find(c => pd(c).kind === 'block' && pd(c).type === 'text');
   const srcId = pd(srcLayer).id;
   const homeBlocks = () => load().pages[0].sections[0].blocks;
@@ -161,10 +167,10 @@ check('moving a layer back restores its original area', load().pages[0].sections
   const ids = () => load().pages.find(p => p.slug === 'art').sections.map(s => s.sid);
   run(write('f3d0.json', doc));   // snapshot sids
   const all = ids(), n = all.length;
-  const fr = art.children.slice();
+  const fr = sections(art), hdr = art.children.filter(c => !fr.includes(c));
   const a = fr[n - 2], b = fr[n - 1], ya = a.absoluteBoundingBox.y, yb = b.absoluteBoundingBox.y;
   a.absoluteBoundingBox = { ...a.absoluteBoundingBox, y: yb }; b.absoluteBoundingBox = { ...b.absoluteBoundingBox, y: ya };
-  const saved = art.children; art.children = fr.filter((_, i) => i !== 1); doc.version = 'v3d';
+  const saved = art.children; art.children = [...hdr, ...fr.filter((_, i) => i !== 1)]; doc.version = 'v3d';
   const want = all.filter((_, i) => i !== 1); want.push(want.splice(want.length - 2, 1)[0]);
   run(write('f3d.json', doc));
   check('deleted section frame removes the section', ids().length === n - 1 && !ids().includes(all[1]), `${n} -> ${ids().length}`);
@@ -181,10 +187,10 @@ check('moving a layer back restores its original area', load().pages[0].sections
   const funPage = pages.find(p => pd(p).slug === '/fun-things-and-hobbies');
   const adBlocks = new Map(site.pages.find(p => p.slug === 'ad-work').sections.flatMap(s => s.blocks).map(b => [b.id, b]));
   const isHead = c => c.type === 'TEXT' && /^<h[1-3]/.test((adBlocks.get(pd(c).id) || {}).html || '');
-  const srcSec = adPage.children.find(s => s.children.some(isHead));
+  const srcSec = sections(adPage).find(s => s.children.some(isHead));
   const copySec = JSON.parse(JSON.stringify(srcSec));
   copySec.id = '777:1';
-  const lastY = Math.max(...funPage.children.map(s => s.absoluteBoundingBox.y + s.absoluteBoundingBox.height));
+  const lastY = Math.max(...sections(funPage).map(s => s.absoluteBoundingBox.y + s.absoluteBoundingBox.height));
   const dy = lastY - copySec.absoluteBoundingBox.y;
   copySec.absoluteBoundingBox = { ...copySec.absoluteBoundingBox, y: lastY };
   copySec.children.forEach((c, i) => { c.id = `777:${i + 10}`; c.absoluteBoundingBox = { ...c.absoluteBoundingBox, y: c.absoluteBoundingBox.y + dy }; });
@@ -193,8 +199,8 @@ check('moving a layer back restores its original area', load().pages[0].sections
   heading.style = { ...heading.style, fontFamily: 'Archivo Black', fontSize: 64 };
   funPage.children.push(copySec);
   // a text layer copied from Fun's first section into its second
-  const fromSec = funPage.children.find(s => s.children.some(c => c.type === 'TEXT'));
-  const toSec = funPage.children.find(s => s !== fromSec && s !== copySec);
+  const fromSec = sections(funPage).find(s => s.children.some(c => c.type === 'TEXT'));
+  const toSec = sections(funPage).find(s => s !== fromSec && s !== copySec);
   const crossCopy = JSON.parse(JSON.stringify(fromSec.children.find(c => c.type === 'TEXT')));
   crossCopy.id = '778:1'; crossCopy.characters = 'Cross copy'; crossCopy.characterStyleOverrides = Array(10).fill(0);
   crossCopy.absoluteBoundingBox = { ...crossCopy.absoluteBoundingBox, y: toSec.absoluteBoundingBox.y + 20 };
@@ -202,7 +208,7 @@ check('moving a layer back restores its original area', load().pages[0].sections
   doc.version = 'v3e'; run(write('f3e.json', doc));
   const fun = () => pgs().find(p => p.slug === 'fun-things-and-hobbies');
   const newSec = () => fun().sections.find(s => s.sid === 'fig7771');
-  check('section copied from another page goes live there', !!newSec() && newSec().blocks.length === copySec.children.length && fun().sections[fun().sections.length - 1] === undefined || fun().sections.at(-1).sid === 'fig7771');
+  check('section copied from another page goes live there', !!newSec() && newSec().blocks.length === copySec.children.length && fun().sections.at(-1).sid === 'fig7771', `${newSec() && newSec().blocks.length}/${copySec.children.length} blocks, last ${fun().sections.at(-1).sid}`);
   check('copied section keeps its edited text', newSec() && newSec().blocks.some(b => /Brand New Heading/.test(b.html)));
   check('layer copied from another section goes live', fun().sections.some(s => s.blocks.some(b => b.id === 'fig7781' && /Cross copy/.test(b.html))));
   check('source page keeps its section', JSON.stringify(pgs().find(p => p.slug === 'ad-work')) === JSON.stringify(load().pages.find(p => p.slug === 'ad-work')));
@@ -221,8 +227,55 @@ check('moving a layer back restores its original area', load().pages[0].sections
   check('deleting the copies in Figma removes them', !fun().sections.some(s => s.sid === 'fig7771') && !fun().sections.some(s => s.blocks.some(b => b.id === 'fig7781')));
 }
 
+// 3f) Things the sync cannot apply are listed, never dropped silently
+{
+  const snap = () => fs.readFileSync(path.join(tmp, 'content/site.json'), 'utf8');
+  const aboutPage = pages.find(p => pd(p).slug === '/about-me');
+  // earlier steps leave some items listed (photos the fixture never sends); only count what each edit adds
+  doc.version = 'v3f0'; run(write('f3f0.json', doc));
+  const base = new Set(skippedNow());
+  const added = () => skippedNow().filter(x => !base.has(x));
+  // a layer placed straight on the page frame, outside every section
+  aboutPage.children.push({ id: '880:1', name: 'Stray note', ...textNode({ html: '<p>Loose text</p>' }, 'white'), absoluteBoundingBox: { x: 50, y: 10, width: 300, height: 30 } });
+  aboutPage.children.push({ id: '880:2', name: 'Hidden rect', type: 'RECTANGLE', visible: false, fills: [], absoluteBoundingBox: { x: 0, y: 0, width: 10, height: 10 } });
+  let s0 = snap(); doc.version = 'v3f'; run(write('f3f.json', doc));
+  check('a layer outside every section is listed as not published', added().some(x => /About.*“Stray note” is outside every section/.test(x)) && !added().some(x => /Hidden rect/.test(x)), added().join(' | '));
+  check('a layer outside every section changes nothing', snap() === s0);
+  aboutPage.children.splice(-2, 2);
+  // a frame on the canvas outside every page frame (REST shape) and the plugin's strays list
+  const canvas = doc.document.children[0];
+  canvas.children.push({ id: '881:1', type: 'FRAME', name: 'Draft section', children: [], absoluteBoundingBox: { x: 3000, y: 0, width: 1440, height: 400 } });
+  doc.document.strays = [{ page: 'Site · Art', name: 'Loose frame' }];
+  doc.version = 'v3f2'; run(write('f3f2.json', doc));
+  check('frames outside every page frame are listed as not published', added().some(x => /“Draft section” is outside the page frame/.test(x)) && added().some(x => /Site · Art: “Loose frame”/.test(x)), added().join(' | '));
+  canvas.children.pop(); delete doc.document.strays;
+  // text typed into the locked header
+  const navText = pages[0].children.find(c => pd(c).kind === 'chrome').children[1];
+  const navWas = navText.characters; navText.characters = navWas + '     Shop';
+  s0 = snap(); doc.version = 'v3f3'; run(write('f3f3.json', doc));
+  check('a header edit is listed as not published', added().some(x => /^Header \(Home\): edits to the header aren't published/.test(x)) && snap() === s0, added().join(' | '));
+  navText.characters = navWas; doc.version = 'v3f4'; run(write('f3f4.json', doc));
+  check('an unedited file lists nothing new as not published', added().length === 0, added().join(' | '));
+  // shape colour: a site colour goes live, an off-palette one is listed
+  const shapeColor = () => load().pages[0].sections[0].blocks.find(b => b.id === pd(shape).id).css.match(/--shape-block-background-color:\s*hsla\(var\(--(\w+)-hsl/g).map(m => m.match(/--(\w+)-hsl/)[1]);
+  const origName = shapeColor()[0];
+  const newName = Object.keys(theme.palette).find(k => k !== origName && theme.palette[k] !== theme.palette[origName]);
+  shape.fills = [{ type: 'SOLID', color: hexToRgb(theme.palette[newName]), visible: true }];
+  doc.version = 'v3f5'; o = run(write('f3f5.json', doc));
+  check('a shape colour change goes live', shapeColor().length === 2 && shapeColor().every(c => c === newName) && /colour → /.test(o), `${origName} -> ${shapeColor().join(',')}`);
+  s0 = snap(); doc.version = 'v3f6'; run(write('f3f6.json', doc));
+  check('re-publishing the same shape colour changes nothing', snap() === s0 && added().length === 0, added().join(' | '));
+  shape.fills = [{ type: 'SOLID', color: hexToRgb('#123456'), visible: true }];
+  doc.version = 'v3f7'; run(write('f3f7.json', doc));
+  check('an off-palette shape colour is listed as not published', added().some(x => /shape colour #123456 is not one of the site's colours/.test(x)) && snap() === s0, added().join(' | '));
+  shape.fills = [{ type: 'SOLID', color: hexToRgb(theme.palette[origName]), visible: true }];
+  doc.version = 'v3f8'; run(write('f3f8.json', doc));
+  check('setting the shape colour back restores it', shapeColor().every(c => c === origName));
+  delete shape.fills;
+}
+
 // 4) Safety: wiping a page in Figma does not wipe the site
-const adw = pages.find(p => pd(p).slug === '/ad-work'); adw.children.forEach(s => (s.children = [])); doc.version = 'v4';
+const adw = pages.find(p => pd(p).slug === '/ad-work'); sections(adw).forEach(s => (s.children = [])); doc.version = 'v4';
 o = run(write('f4.json', doc));
 check('mass deletion is refused', load().pages.find(p => p.slug === 'ad-work').sections.reduce((n, s) => n + s.blocks.length, 0) > 50, o.match(/⚠.*/)?.[0] || '');
 

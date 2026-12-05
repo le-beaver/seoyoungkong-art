@@ -145,10 +145,17 @@ else {
 }
 
 const pageFrames = [];
+const strays = [];   // top-level layers on a Site canvas outside every page frame: never published
 (function walk(n) {
   if (pd(n).kind === 'page') { pageFrames.push(n); return; }
-  for (const c of n.children || []) walk(c);
+  const kids = n.children || [];
+  if (n.type === 'CANVAS' && kids.some(c => pd(c).kind === 'page')) {
+    for (const c of kids) if (pd(c).kind !== 'page' && c.visible !== false) strays.push({ page: n.name || 'Site page', name: c.name });
+  }
+  for (const c of kids) walk(c);
 })(file.document);
+// The plugin's export only carries page frames, so it lists the other top-level layers of Site canvases separately.
+for (const s of file.document.strays || []) strays.push(s);
 if (!pageFrames.length) { console.log('No "Site · …" pages in this Figma file yet. Run the plugin once.'); process.exit(0); }
 
 const newState = { version: file.version, nodes: { ...state.nodes }, seeds: { ...(state.seeds || {}) }, media };
@@ -167,8 +174,31 @@ function findSectionBySeed(slugPath, index) {
 const figId = n => 'fig' + n.id.replace(/[^0-9a-z]/gi, '');
 const clone = o => JSON.parse(JSON.stringify(o));
 const notes = [];     // harmless things worth mentioning (scratch Figma pages)
-const skipped = [];
-const newSections = [];   // sections added from Figma; their headings join the page's header dropdown   // things in Figma the sync could not apply; listed in the summary so nothing is lost silently
+const skipped = [];   // things in Figma the sync could not apply; listed in the summary so nothing is lost silently
+const newSections = [];   // sections added from Figma; their headings join the page's header dropdown
+for (const s of strays) skipped.push(`${s.page}: “${s.name}” is outside the page frame — move it inside a Section frame`);
+// Header chrome is drawn by the plugin and locked; edits to it are not published (the menu lives in content/site.json).
+const norm = t => String(t || '').replace(/\s+/g, ' ').trim().toLowerCase();
+const headerEdited = [];
+function checkHeader(pageTitle, hdr) {
+  const d = pd(hdr);
+  const want = [d.title != null ? d.title : site.title, d.nav != null ? d.nav : site.nav.map(n => n.label).join('     ')].map(norm).sort();
+  const texts = [];
+  (function walk(n) { for (const c of n.children || []) { if (c.visible === false) continue; if (c.type === 'TEXT') texts.push(norm(c.characters)); walk(c); } })(hdr);
+  if (texts.sort().join('\n') !== want.join('\n')) headerEdited.push(pageTitle);
+}
+// Shape colours: Figma fill hex -> palette name, written into the block's --shape-block-background-color.
+const shapeColorOf = b => { const m = (b.css || '').match(/--shape-block-background-color:\s*hsla\(var\(--([A-Za-z]+)-hsl\)/); return m ? theme.palette[m[1]] : null; };
+function figmaShapeColor(n) {
+  let hit = null;
+  (function walk(x) {
+    if (hit) return;
+    const f = (x.fills || []).find(p => p.type === 'SOLID' && p.visible !== false);
+    if (f) { hit = toHex(f.color); return; }
+    for (const c of x.children || []) if (c.visible !== false) walk(c);
+  })(n);
+  return hit;
+}
 
 for (const pf of pageFrames) {
   const slug = (pd(pf).slug || '').replace(/^\//, '');
@@ -177,6 +207,12 @@ for (const pf of pageFrames) {
   const isFooter = slug === '__footer';
   // Section frames: the plugin's own, plus plain frames the user drew straight on the page (new sections).
   const sectionFrames = (pf.children || []).filter(c => pd(c).kind === 'section' || (!isFooter && c.type === 'FRAME' && !pd(c).kind && c.visible !== false));
+  // Anything else placed straight on the page frame belongs to no section, so it cannot be published.
+  for (const c of pf.children || []) {
+    if (pd(c).kind === 'chrome') { checkHeader(page.title, c); continue; }
+    if (c.visible === false || sectionFrames.includes(c)) continue;
+    skipped.push(`${page.title}: “${c.name}” is outside every section — move it inside a Section frame`);
+  }
   // Sections carry a stable sid. Figma frames carry the index they were drawn with; the order list for that
   // drawing (its seed) is remembered so reordering sections here never scrambles later syncs.
   let sidN = Math.max(-1, ...page.sections.map(s => +String(s.sid || '').replace(/\D/g, '') || -1));
@@ -380,6 +416,20 @@ for (const pf of pageFrames) {
             out(`${page.title}: image replaced (${n.name})`);
           });
         }
+      } else if (block.type === 'shape') {
+        // Colour: follow the Figma fill only when it changed since it was drawn / last published.
+        const now = figmaShapeColor(n), site0 = shapeColorOf(block);
+        const ref = (!fresh && prev.color) || d.color || site0;
+        entry.color = now || ref;
+        if (now && !site0 && ref && now !== ref) skipped.push(`${page.title} / ${sf.name}: shape colour change to ${now} can't be published for this shape — ask Claude`);
+        if (now && site0 && now !== ref && now !== site0) {
+          const name = Object.entries(theme.palette).find(([, v]) => v === now);
+          if (name) pending.push(async () => {
+            block.css = block.css.replace(/(--shape-block-background-color:\s*hsla\(var\(--)[A-Za-z]+(-hsl\))/g, `$1${name[0]}$2`);
+            out(`${page.title}: shape ${d.id} colour → ${name[0]} (${now})`);
+          });
+          else { entry.color = ref; skipped.push(`${page.title} / ${sf.name}: shape colour ${now} is not one of the site's colours (${Object.values(theme.palette).join(', ')})`); }
+        }
       } else if (block.type === 'button') {
         const t = (n.children || []).find(c => c.type === 'TEXT');
         if (t) {
@@ -430,6 +480,8 @@ for (const pf of pageFrames) {
     page.sections.splice(0, page.sections.length, ...rest);
   }
 }
+
+if (headerEdited.length) skipped.push(`Header (${headerEdited.join(', ')}): edits to the header aren't published — ask Claude to change the menu`);
 
 // Header dropdown: a new section with a heading gets its own entry (build.mjs sorts entries into page order).
 for (const { page, sec } of newSections) {

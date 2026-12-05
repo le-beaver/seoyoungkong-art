@@ -155,6 +155,7 @@ async function buildBlock(b, sec, theme, padTop, images, seed, parent) {
     }
     if ('fills' in node && node.type === 'RECTANGLE') node.fills = solid(color);
     node.name = 'Shape: ' + (b.shape || 'shape');
+    meta.color = color.toUpperCase();
   } else if (b.type === 'button') {
     node = figma.createFrame();
     node.resize(bx.w, Math.min(bx.h, 59));
@@ -296,7 +297,8 @@ async function buildPage({ page, images, site, seed, isFooter }) {
     const nav = figma.createText();
     nav.fontName = FONT.body; nav.characters = site.nav.map(n => n.label).join('     ');
     nav.fontSize = 18; nav.fills = solid(first.nav); nav.x = 595; nav.y = (61 - nav.height) / 2; hdr.appendChild(nav);
-    hdr.locked = true; set(hdr, { kind: 'chrome' });
+    // what was drawn, so the sync can tell when someone typed into the (locked) header
+    hdr.locked = true; set(hdr, { kind: 'chrome', title: title.characters, nav: nav.characters });
     root.appendChild(hdr);
   }
 
@@ -366,17 +368,21 @@ function serialize(node, imagesWanted) {
 async function exportSite() {
   await figma.loadAllPagesAsync();
   const frames = [];
+  const strays = [];   // other top-level layers on Site pages: not published, but the sync lists them
   const wanted = new Set();
   for (const pg of figma.root.children) {
     if (pg.getSharedPluginData(NS, 'kind') !== 'canvas') continue;
-    for (const f of pg.children) if (f.getSharedPluginData(NS, 'kind') === 'page') frames.push(serialize(f, wanted));
+    for (const f of pg.children) {
+      if (f.getSharedPluginData(NS, 'kind') === 'page') frames.push(serialize(f, wanted));
+      else if (f.visible !== false) strays.push({ page: pg.name, name: f.name });
+    }
   }
   const images = {};
   for (const hash of wanted) {
     const img = figma.getImageByHash(hash);
     if (img) images[hash] = await img.getBytesAsync();
   }
-  return { file: { version: String(Date.now()), document: { id: '0:0', type: 'DOCUMENT', children: [{ id: '0:1', type: 'CANVAS', children: frames }] } }, images };
+  return { file: { version: String(Date.now()), document: { id: '0:0', type: 'DOCUMENT', strays, children: [{ id: '0:1', type: 'CANVAS', children: frames }] } }, images };
 }
 
 // The "back up page" Figma file is a frozen copy of the old site: it must never publish to the live site.
