@@ -1,16 +1,7 @@
 {
-  "version": "1796435706191",
-  "at": "2026-12-05T01:55:32.336Z",
-  "changes": [
-    "AD Work: section “Section 12” background → #FFFFFF (black → white)",
-    "AD Work: section “Section 13” background → #FFFFFF (black → white)",
-    "AD Work: section “Section 16” background → #000000 (white → black)",
-    "AD Work: section “Section 17” background → #000000 (white → black)",
-    "AD Work: section “Section 19” background → #000000 (white → black)",
-    "AD Work: section “Section 20” background → #000000 (white → black)",
-    "AD Work: text → “Sometimes, it feels like nothing ever goes your wa”",
-    "AD Work: sections reordered"
-  ],
+  "version": "1796435820442",
+  "at": "2026-12-05T01:57:34.233Z",
+  "changes": [],
   "skipped": [],
   "notes": [
     "Figma page “Art (Copy) — /art-1” is not on the site (scratch copy; new site pages are added by Claude)",
