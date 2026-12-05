@@ -204,19 +204,24 @@ const NAV_TILE = { w: 320, h: 200 }; // 2x the 160x100 tile
 const blockById = new Map();
 for (const pg of site.pages) for (const sec of pg.sections) for (const b of sec.blocks) blockById.set(b.id, { block: b, page: pg });
 const navThumbs = new Map();
-const key = it => JSON.stringify([it.img, !!it.logo, !!it.trim, it.crop || null]);
+const key = it => JSON.stringify([it.file || it.img, !!it.logo, !!it.trim, it.crop || null]);
 {
   const { default: sharp } = await import('sharp');
   fs.mkdirSync(path.join(DIST, 'media/nav'), { recursive: true });
   for (const n of site.nav) for (const it of n.menu || []) {
-    const src = it.img && blockById.get(it.img)?.block.src;
+    const src = it.file || (it.img && blockById.get(it.img)?.block.src);   // it.file: image uploaded to public/ just for the tile
     if (!src || navThumbs.has(key(it))) continue;
     const name = path.basename(src).replace(/\.\w+$/, '') + (it.logo ? '-logo' : it.crop ? '-crop' : '-thumb') + '.webp';
     let img = sharp(path.join('public', src)).rotate();
     if (it.crop) img = sharp(await img.extract(it.crop).toBuffer());          // {left, top, width, height} in source px
     // Logos on a plain white margin: trim it so the mark fills the tile (only where flagged; coloured banners keep theirs).
     if (it.logo && it.trim) img = sharp(await img.trim({ threshold: 24 }).toBuffer());
-    await (it.logo
+    // Uploaded tile image: keep it whole, fill the spare edge with its own corner colour.
+    let edge = null;
+    if (it.file) { const { data } = await img.clone().extract({ left: 0, top: 0, width: 1, height: 1 }).raw().toBuffer({ resolveWithObject: true }); edge = { r: data[0], g: data[1], b: data[2], alpha: 1 }; }
+    await (it.file
+      ? img.resize({ width: NAV_TILE.w, height: NAV_TILE.h, fit: 'contain', background: edge })
+      : it.logo
       ? img.resize({ width: NAV_TILE.w - 32, height: NAV_TILE.h - 32, fit: 'inside', withoutEnlargement: true })
       : img.resize({ width: NAV_TILE.w, height: NAV_TILE.h, fit: 'cover', position: 'attention' })
     ).webp({ quality: 80 }).toFile(path.join(DIST, 'media/nav', name));
