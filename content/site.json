@@ -1586,335 +1586,6 @@
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
           "width": "full-bleed",
-          "rowsMobile": 13,
-          "rowsDesktop": 8,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "52920525f8e935673b5d",
-              "type": "text",
-              "m": {
-                "area": "1/3/8/9",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "1/2/4/16",
-                "z": 9,
-                "justify": "flex-end",
-                "align": "flex-end"
-              },
-              "css": "#block-52920525f8e935673b5d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-52920525f8e935673b5d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-52920525f8e935673b5d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-52920525f8e935673b5d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-52920525f8e935673b5d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-52920525f8e935673b5d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-52920525f8e935673b5d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-52920525f8e935673b5d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h1>Set Experience</h1>"
-            },
-            {
-              "id": "yui_3_17_2_1_1764485881967_9841",
-              "type": "image",
-              "m": {
-                "area": "8/2/14/10",
-                "z": 6,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "5/11/9/17",
-                "z": 5,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-yui_3_17_2_1_1764485881967_9841 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
-              "src": "/media/untitled-design-2-2ea7025c.webp",
-              "alt": "",
-              "dims": "1920x1080"
-            }
-          ],
-          "sid": "s15"
-        },
-        {
-          "theme": "white",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 44,
-          "rowsDesktop": 10,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "cc1d1005ffd7c05a5ee9",
-              "type": "video",
-              "m": {
-                "area": "1/2/9/10",
-                "z": 7,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/2/11/10",
-                "z": 7,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-cc1d1005ffd7c05a5ee9 {\n  }\n  #block-cc1d1005ffd7c05a5ee9 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-cc1d1005ffd7c05a5ee9 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-cc1d1005ffd7c05a5ee9 {\n    }\n@media screen and (max-width: 767px) {\n#block-cc1d1005ffd7c05a5ee9 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-cc1d1005ffd7c05a5ee9 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-cc1d1005ffd7c05a5ee9 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-cc1d1005ffd7c05a5ee9 { background-color: transparent; }\n          #block-cc1d1005ffd7c05a5ee9 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "b9e46119-c99e-470e-ba10-16de0e00a3de",
-                "aspect": 1.7833333333333334,
-                "duration": 16.5
-              }
-            },
-            {
-              "id": "e9e521ecc3973aa099ae",
-              "type": "video",
-              "m": {
-                "area": "11/2/19/10",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/10/11/18",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-e9e521ecc3973aa099ae {\n  }\n  #block-e9e521ecc3973aa099ae .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-e9e521ecc3973aa099ae {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-e9e521ecc3973aa099ae {\n    }\n@media screen and (max-width: 767px) {\n#block-e9e521ecc3973aa099ae {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-e9e521ecc3973aa099ae .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-e9e521ecc3973aa099ae { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-e9e521ecc3973aa099ae { background-color: transparent; }\n          #block-e9e521ecc3973aa099ae .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "148240f1-7901-44d6-86aa-c55bd5569995",
-                "aspect": 1.7796296296296297,
-                "duration": 14.733333
-              }
-            },
-            {
-              "id": "f3e527e0401f6eae73e2",
-              "type": "video",
-              "m": {
-                "area": "19/2/27/10",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/18/11/26",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-f3e527e0401f6eae73e2 {\n  }\n  #block-f3e527e0401f6eae73e2 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-f3e527e0401f6eae73e2 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-f3e527e0401f6eae73e2 {\n    }\n@media screen and (max-width: 767px) {\n#block-f3e527e0401f6eae73e2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-f3e527e0401f6eae73e2 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-f3e527e0401f6eae73e2 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-f3e527e0401f6eae73e2 { background-color: transparent; }\n          #block-f3e527e0401f6eae73e2 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "d2dfc53a-57c0-47f7-8b93-74ac5b7423d7",
-                "aspect": 1.7814814814814814,
-                "duration": 15.833333
-              }
-            },
-            {
-              "id": "55eee1582bfeffae0937",
-              "type": "text",
-              "m": {
-                "area": "27/2/36/10",
-                "z": 11,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "2/2/4/26",
-                "z": 11,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-55eee1582bfeffae0937 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-55eee1582bfeffae0937 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-55eee1582bfeffae0937 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-55eee1582bfeffae0937 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-55eee1582bfeffae0937 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
-            },
-            {
-              "id": "b83886b0de7427d03dcf",
-              "type": "text",
-              "m": {
-                "area": "36/2/45/10",
-                "z": 12,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "3/2/4/26",
-                "z": 12,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-b83886b0de7427d03dcf {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b83886b0de7427d03dcf .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b83886b0de7427d03dcf {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b83886b0de7427d03dcf {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b83886b0de7427d03dcf .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<p>Pre-Production Assistant and Storyboard Artist : Seoyoung (Elly) Kong | Director: Scott Rice</p>"
-            }
-          ],
-          "sid": "s16"
-        },
-        {
-          "theme": "white",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 6,
-          "rowsDesktop": 6,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "yui_3_17_2_1_1764485881967_10453",
-              "type": "image",
-              "m": {
-                "area": "1/2/7/10",
-                "z": 1,
-                "justify": "center",
-                "align": "center"
-              },
-              "d": {
-                "area": "2/11/6/17",
-                "z": 1,
-                "justify": "center",
-                "align": "center"
-              },
-              "css": "#block-yui_3_17_2_1_1764485881967_10453 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1146/644;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-yui_3_17_2_1_1764485881967_10453 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
-              "src": "/media/screenshot-2025-11-30-at-1-30-42-am-1f3cd859.webp",
-              "alt": "",
-              "dims": "1146x644"
-            }
-          ],
-          "sid": "s18"
-        },
-        {
-          "theme": "white",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
-          "rowsMobile": 44,
-          "rowsDesktop": 10,
-          "rowScale": 0.0215,
-          "gap": 11,
-          "blocks": [
-            {
-              "id": "8de3e709b13b2c3bccf2",
-              "type": "video",
-              "m": {
-                "area": "1/2/9/10",
-                "z": 7,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/2/11/10",
-                "z": 7,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-8de3e709b13b2c3bccf2 {\n  }\n  #block-8de3e709b13b2c3bccf2 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-8de3e709b13b2c3bccf2 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-8de3e709b13b2c3bccf2 {\n    }\n@media screen and (max-width: 767px) {\n#block-8de3e709b13b2c3bccf2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-8de3e709b13b2c3bccf2 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-8de3e709b13b2c3bccf2 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-8de3e709b13b2c3bccf2 { background-color: transparent; }\n          #block-8de3e709b13b2c3bccf2 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "5620e4bd-ecf5-4610-9fd9-29b87d946857",
-                "aspect": 1.7777777777777777,
-                "duration": 17.142125
-              }
-            },
-            {
-              "id": "6be392ec578b8ed57197",
-              "type": "video",
-              "m": {
-                "area": "11/2/19/10",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/10/11/18",
-                "z": 8,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-6be392ec578b8ed57197 {\n  }\n  #block-6be392ec578b8ed57197 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-6be392ec578b8ed57197 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-6be392ec578b8ed57197 {\n    }\n@media screen and (max-width: 767px) {\n#block-6be392ec578b8ed57197 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-6be392ec578b8ed57197 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-6be392ec578b8ed57197 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-6be392ec578b8ed57197 { background-color: transparent; }\n          #block-6be392ec578b8ed57197 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "02a00ff1-d115-438a-ae86-23bb28e3bde5",
-                "aspect": 1.7777777777777777,
-                "duration": 17.142125
-              }
-            },
-            {
-              "id": "311fe5114bd75aac48bb",
-              "type": "video",
-              "m": {
-                "area": "19/2/27/10",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "4/18/11/26",
-                "z": 9,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-311fe5114bd75aac48bb {\n  }\n  #block-311fe5114bd75aac48bb .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-311fe5114bd75aac48bb {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-311fe5114bd75aac48bb {\n    }\n@media screen and (max-width: 767px) {\n#block-311fe5114bd75aac48bb {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-311fe5114bd75aac48bb .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-311fe5114bd75aac48bb { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-311fe5114bd75aac48bb { background-color: transparent; }\n          #block-311fe5114bd75aac48bb .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
-              "video": {
-                "kind": "native",
-                "id": "a2e09af6-1713-4304-ae36-2f6479b7d1d4",
-                "aspect": 1.7777777777777777,
-                "duration": 17.142125
-              }
-            },
-            {
-              "id": "af91619ea11701d26a62",
-              "type": "text",
-              "m": {
-                "area": "27/2/36/10",
-                "z": 12,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "1/2/4/26",
-                "z": 12,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-af91619ea11701d26a62 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-af91619ea11701d26a62 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-af91619ea11701d26a62 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-af91619ea11701d26a62 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-af91619ea11701d26a62 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-af91619ea11701d26a62 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
-            },
-            {
-              "id": "d0e68a049ae13e0e5809",
-              "type": "text",
-              "m": {
-                "area": "36/2/45/10",
-                "z": 13,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "d": {
-                "area": "2/2/3/26",
-                "z": 13,
-                "justify": "flex-start",
-                "align": "flex-start"
-              },
-              "css": "#block-d0e68a049ae13e0e5809 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d0e68a049ae13e0e5809 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d0e68a049ae13e0e5809 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d0e68a049ae13e0e5809 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d0e68a049ae13e0e5809 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
-              "scaled": false,
-              "html": "<p>Pre-Production and On-Set Production Assistant / Pitch Designer : Seoyoung (Elly) Kong | Director: Scott Rice</p>"
-            }
-          ],
-          "sid": "s19"
-        },
-        {
-          "theme": "black",
-          "padTop": "calc(0vmax / 10)",
-          "padBottom": "calc(0vmax / 10)",
-          "height": "custom",
-          "width": "full-bleed",
           "rowsMobile": 12,
           "rowsDesktop": 6,
           "rowScale": 0.0215,
@@ -1964,7 +1635,7 @@
           "sid": "s11"
         },
         {
-          "theme": "black",
+          "theme": "white",
           "padTop": "calc(0vmax / 10)",
           "padBottom": "calc(0vmax / 10)",
           "height": "custom",
@@ -2111,10 +1782,339 @@
               },
               "css": "#block-2d27b7cb7eb501c239c0 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-2d27b7cb7eb501c239c0 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-2d27b7cb7eb501c239c0 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-2d27b7cb7eb501c239c0 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-2d27b7cb7eb501c239c0 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-2d27b7cb7eb501c239c0 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-2d27b7cb7eb501c239c0 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-2d27b7cb7eb501c239c0 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--white\">Sometimes, it feels like nothing ever goes your way. But with the Ninja Crispi, your meals never miss a beat. Food should be reliable, the certainty you can count on when nothing else seems to go as planned. Because some days, it’s not about getting everything right, but knowing at least one thing will be.</span></p>"
+              "html": "<p>Sometimes, it feels like nothing ever goes your way. But with the Ninja Crispi, your meals never miss a beat. Food should be reliable, the certainty you can count on when nothing else seems to go as planned. Because some days, it’s not about getting everything right, but knowing at least one thing will be.</p>"
             }
           ],
           "sid": "s12"
+        },
+        {
+          "theme": "black",
+          "padTop": "calc(0vmax / 10)",
+          "padBottom": "calc(0vmax / 10)",
+          "height": "custom",
+          "width": "full-bleed",
+          "rowsMobile": 13,
+          "rowsDesktop": 8,
+          "rowScale": 0.0215,
+          "gap": 11,
+          "blocks": [
+            {
+              "id": "52920525f8e935673b5d",
+              "type": "text",
+              "m": {
+                "area": "1/3/8/9",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "1/2/4/16",
+                "z": 9,
+                "justify": "flex-end",
+                "align": "flex-end"
+              },
+              "css": "#block-52920525f8e935673b5d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-52920525f8e935673b5d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-52920525f8e935673b5d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-52920525f8e935673b5d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-52920525f8e935673b5d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-52920525f8e935673b5d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-52920525f8e935673b5d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-52920525f8e935673b5d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<h1>Set Experience</h1>"
+            },
+            {
+              "id": "yui_3_17_2_1_1764485881967_9841",
+              "type": "image",
+              "m": {
+                "area": "8/2/14/10",
+                "z": 6,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "5/11/9/17",
+                "z": 5,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-yui_3_17_2_1_1764485881967_9841 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
+              "src": "/media/untitled-design-2-2ea7025c.webp",
+              "alt": "",
+              "dims": "1920x1080"
+            }
+          ],
+          "sid": "s15"
+        },
+        {
+          "theme": "black",
+          "padTop": "calc(0vmax / 10)",
+          "padBottom": "calc(0vmax / 10)",
+          "height": "custom",
+          "width": "full-bleed",
+          "rowsMobile": 44,
+          "rowsDesktop": 10,
+          "rowScale": 0.0215,
+          "gap": 11,
+          "blocks": [
+            {
+              "id": "cc1d1005ffd7c05a5ee9",
+              "type": "video",
+              "m": {
+                "area": "1/2/9/10",
+                "z": 7,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/2/11/10",
+                "z": 7,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-cc1d1005ffd7c05a5ee9 {\n  }\n  #block-cc1d1005ffd7c05a5ee9 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-cc1d1005ffd7c05a5ee9 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-cc1d1005ffd7c05a5ee9 {\n    }\n@media screen and (max-width: 767px) {\n#block-cc1d1005ffd7c05a5ee9 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-cc1d1005ffd7c05a5ee9 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-cc1d1005ffd7c05a5ee9 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-cc1d1005ffd7c05a5ee9 { background-color: transparent; }\n          #block-cc1d1005ffd7c05a5ee9 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "b9e46119-c99e-470e-ba10-16de0e00a3de",
+                "aspect": 1.7833333333333334,
+                "duration": 16.5
+              }
+            },
+            {
+              "id": "e9e521ecc3973aa099ae",
+              "type": "video",
+              "m": {
+                "area": "11/2/19/10",
+                "z": 8,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/10/11/18",
+                "z": 8,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-e9e521ecc3973aa099ae {\n  }\n  #block-e9e521ecc3973aa099ae .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-e9e521ecc3973aa099ae {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-e9e521ecc3973aa099ae {\n    }\n@media screen and (max-width: 767px) {\n#block-e9e521ecc3973aa099ae {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-e9e521ecc3973aa099ae .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-e9e521ecc3973aa099ae { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-e9e521ecc3973aa099ae { background-color: transparent; }\n          #block-e9e521ecc3973aa099ae .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "148240f1-7901-44d6-86aa-c55bd5569995",
+                "aspect": 1.7796296296296297,
+                "duration": 14.733333
+              }
+            },
+            {
+              "id": "f3e527e0401f6eae73e2",
+              "type": "video",
+              "m": {
+                "area": "19/2/27/10",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/18/11/26",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-f3e527e0401f6eae73e2 {\n  }\n  #block-f3e527e0401f6eae73e2 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-f3e527e0401f6eae73e2 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-f3e527e0401f6eae73e2 {\n    }\n@media screen and (max-width: 767px) {\n#block-f3e527e0401f6eae73e2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-f3e527e0401f6eae73e2 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-f3e527e0401f6eae73e2 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-f3e527e0401f6eae73e2 { background-color: transparent; }\n          #block-f3e527e0401f6eae73e2 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "d2dfc53a-57c0-47f7-8b93-74ac5b7423d7",
+                "aspect": 1.7814814814814814,
+                "duration": 15.833333
+              }
+            },
+            {
+              "id": "55eee1582bfeffae0937",
+              "type": "text",
+              "m": {
+                "area": "27/2/36/10",
+                "z": 11,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "2/2/4/26",
+                "z": 11,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-55eee1582bfeffae0937 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-55eee1582bfeffae0937 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-55eee1582bfeffae0937 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-55eee1582bfeffae0937 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-55eee1582bfeffae0937 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
+            },
+            {
+              "id": "b83886b0de7427d03dcf",
+              "type": "text",
+              "m": {
+                "area": "36/2/45/10",
+                "z": 12,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "3/2/4/26",
+                "z": 12,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-b83886b0de7427d03dcf {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b83886b0de7427d03dcf .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b83886b0de7427d03dcf {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b83886b0de7427d03dcf {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b83886b0de7427d03dcf .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<p>Pre-Production Assistant and Storyboard Artist : Seoyoung (Elly) Kong | Director: Scott Rice</p>"
+            }
+          ],
+          "sid": "s16"
+        },
+        {
+          "theme": "black",
+          "padTop": "calc(0vmax / 10)",
+          "padBottom": "calc(0vmax / 10)",
+          "height": "custom",
+          "width": "full-bleed",
+          "rowsMobile": 6,
+          "rowsDesktop": 6,
+          "rowScale": 0.0215,
+          "gap": 11,
+          "blocks": [
+            {
+              "id": "yui_3_17_2_1_1764485881967_10453",
+              "type": "image",
+              "m": {
+                "area": "1/2/7/10",
+                "z": 1,
+                "justify": "center",
+                "align": "center"
+              },
+              "d": {
+                "area": "2/11/6/17",
+                "z": 1,
+                "justify": "center",
+                "align": "center"
+              },
+              "css": "#block-yui_3_17_2_1_1764485881967_10453 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1146/644;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-yui_3_17_2_1_1764485881967_10453 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
+              "src": "/media/screenshot-2025-11-30-at-1-30-42-am-1f3cd859.webp",
+              "alt": "",
+              "dims": "1146x644"
+            }
+          ],
+          "sid": "s18"
+        },
+        {
+          "theme": "black",
+          "padTop": "calc(0vmax / 10)",
+          "padBottom": "calc(0vmax / 10)",
+          "height": "custom",
+          "width": "full-bleed",
+          "rowsMobile": 44,
+          "rowsDesktop": 10,
+          "rowScale": 0.0215,
+          "gap": 11,
+          "blocks": [
+            {
+              "id": "8de3e709b13b2c3bccf2",
+              "type": "video",
+              "m": {
+                "area": "1/2/9/10",
+                "z": 7,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/2/11/10",
+                "z": 7,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-8de3e709b13b2c3bccf2 {\n  }\n  #block-8de3e709b13b2c3bccf2 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-8de3e709b13b2c3bccf2 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-8de3e709b13b2c3bccf2 {\n    }\n@media screen and (max-width: 767px) {\n#block-8de3e709b13b2c3bccf2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-8de3e709b13b2c3bccf2 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-8de3e709b13b2c3bccf2 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-8de3e709b13b2c3bccf2 { background-color: transparent; }\n          #block-8de3e709b13b2c3bccf2 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "5620e4bd-ecf5-4610-9fd9-29b87d946857",
+                "aspect": 1.7777777777777777,
+                "duration": 17.142125
+              }
+            },
+            {
+              "id": "6be392ec578b8ed57197",
+              "type": "video",
+              "m": {
+                "area": "11/2/19/10",
+                "z": 8,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/10/11/18",
+                "z": 8,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-6be392ec578b8ed57197 {\n  }\n  #block-6be392ec578b8ed57197 .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-6be392ec578b8ed57197 {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-6be392ec578b8ed57197 {\n    }\n@media screen and (max-width: 767px) {\n#block-6be392ec578b8ed57197 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-6be392ec578b8ed57197 .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-6be392ec578b8ed57197 { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-6be392ec578b8ed57197 { background-color: transparent; }\n          #block-6be392ec578b8ed57197 .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "02a00ff1-d115-438a-ae86-23bb28e3bde5",
+                "aspect": 1.7777777777777777,
+                "duration": 17.142125
+              }
+            },
+            {
+              "id": "311fe5114bd75aac48bb",
+              "type": "video",
+              "m": {
+                "area": "19/2/27/10",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "4/18/11/26",
+                "z": 9,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-311fe5114bd75aac48bb {\n  }\n  #block-311fe5114bd75aac48bb .intrinsic {\n    --tweak-video-block-padding: initial;\n}\n  .fe-block-311fe5114bd75aac48bb {\n      mix-blend-mode: var(--tweak-video-block-blend);\n      border-radius: var(--tweak-video-block-radius);\n  }\n  .fe-block-311fe5114bd75aac48bb {\n    }\n@media screen and (max-width: 767px) {\n#block-311fe5114bd75aac48bb {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-311fe5114bd75aac48bb .intrinsic {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }\n#block-311fe5114bd75aac48bb { border-width: 0; height: auto; }\n@media screen and (max-width: 767px) {\n          #block-311fe5114bd75aac48bb { background-color: transparent; }\n          #block-311fe5114bd75aac48bb .intrinsic { background-color: var(--tweak-video-block-background-color); }\n        }",
+              "video": {
+                "kind": "native",
+                "id": "a2e09af6-1713-4304-ae36-2f6479b7d1d4",
+                "aspect": 1.7777777777777777,
+                "duration": 17.142125
+              }
+            },
+            {
+              "id": "af91619ea11701d26a62",
+              "type": "text",
+              "m": {
+                "area": "27/2/36/10",
+                "z": 12,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "1/2/4/26",
+                "z": 12,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-af91619ea11701d26a62 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-af91619ea11701d26a62 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-af91619ea11701d26a62 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-af91619ea11701d26a62 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-af91619ea11701d26a62 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-af91619ea11701d26a62 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
+            },
+            {
+              "id": "d0e68a049ae13e0e5809",
+              "type": "text",
+              "m": {
+                "area": "36/2/45/10",
+                "z": 13,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "d": {
+                "area": "2/2/3/26",
+                "z": 13,
+                "justify": "flex-start",
+                "align": "flex-start"
+              },
+              "css": "#block-d0e68a049ae13e0e5809 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d0e68a049ae13e0e5809 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d0e68a049ae13e0e5809 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d0e68a049ae13e0e5809 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d0e68a049ae13e0e5809 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
+              "scaled": false,
+              "html": "<p>Pre-Production and On-Set Production Assistant / Pitch Designer : Seoyoung (Elly) Kong | Director: Scott Rice</p>"
+            }
+          ],
+          "sid": "s19"
         }
       ]
     },
