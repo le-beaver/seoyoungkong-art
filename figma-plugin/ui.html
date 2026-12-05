@@ -239,6 +239,7 @@ function watchLive(version) {
       if (+st.version >= +version) {
         const n = (st.changes || []).length, sk = st.skipped || [];
         log(`Live ✓ ${n ? n + ' change' + (n === 1 ? '' : 's') : 'no new changes'} on ${site}` + (n ? '\n  - ' + st.changes.slice(0, 12).join('\n  - ') + (n > 12 ? `\n  … and ${n - 12} more` : '') : ''));
+        if ((st.notes || []).length) log('Note: ' + st.notes.join('\nNote: '));
         if (sk.length) {
           $('log').innerHTML = `<span class="err">Not published (${sk.length}):</span>\n  - ` + sk.map(x => x.replace(/[<&]/g, c => c === '<' ? '&lt;' : '&amp;')).join('\n  - ') + '\n' + $('log').innerHTML;
           post({ type: 'notify', text: `Live, but ${sk.length} thing${sk.length === 1 ? '' : 's'} could not be published — see the plugin`, error: true });

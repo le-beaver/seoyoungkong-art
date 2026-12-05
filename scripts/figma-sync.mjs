@@ -172,7 +172,7 @@ const newSections = [];   // sections added from Figma; their headings join the 
 for (const pf of pageFrames) {
   const slug = (pd(pf).slug || '').replace(/^\//, '');
   const page = slug === '__footer' ? { title: 'Footer', sections: site.footer.sections } : site.pages.find(p => p.slug === slug);
-  if (!page) { console.log('Skipping unknown page', slug); skipped.push(`Figma page “${pf.name}” is not a site page (new pages are added by Claude/site.json)`); continue; }
+  if (!page) { console.log('Skipping unknown page', slug); notes.push(`Figma page “${pf.name}” is not on the site (scratch copy; new site pages are added by Claude)`); continue; }
   const isFooter = slug === '__footer';
   // Section frames: the plugin's own, plus plain frames the user drew straight on the page (new sections).
   const sectionFrames = (pf.children || []).filter(c => pd(c).kind === 'section' || (!isFooter && c.type === 'FRAME' && !pd(c).kind && c.visible !== false));
@@ -444,13 +444,14 @@ for (const { page, sec } of newSections) {
 }
 
 // What this publish did, served at /publish-status.json so the Figma plugin can say when it is live.
-if (!DRY && FIGMA_FIXTURE) fs.writeFileSync('content/publish-status.json', JSON.stringify({ version: String(file.version), at: new Date().toISOString(), changes, skipped }, null, 2) + '\n');
+if (!DRY && FIGMA_FIXTURE) fs.writeFileSync('content/publish-status.json', JSON.stringify({ version: String(file.version), at: new Date().toISOString(), changes, skipped, notes }, null, 2) + '\n');
 
 if (!DRY) {
   fs.writeFileSync(STATE_PATH, JSON.stringify(newState, null, 2) + '\n');
   if (changes.length || sidsAdded) fs.writeFileSync(SITE_PATH, JSON.stringify(site, null, 2));
 }
 let summary = changes.length ? `Figma edits: ${changes.length} change(s)\n\n- ${changes.join('\n- ')}` : 'No content changes.';
+if (notes.length) summary += `\n\nNotes:\n- ${notes.join('\n- ')}`;
 if (skipped.length) { summary += `\n\nNot published (${skipped.length}):\n- ${skipped.join('\n- ')}`; console.log('⚠ ' + skipped.join('\n⚠ ')); }
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `skipped=${skipped.length}\n`);
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `changed=${changes.length ? 'true' : 'false'}\n`);
