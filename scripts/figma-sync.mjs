@@ -166,6 +166,7 @@ function findSectionBySeed(slugPath, index) {
 }
 const figId = n => 'fig' + n.id.replace(/[^0-9a-z]/gi, '');
 const clone = o => JSON.parse(JSON.stringify(o));
+const notes = [];     // harmless things worth mentioning (scratch Figma pages)
 const skipped = [];
 const newSections = [];   // sections added from Figma; their headings join the page's header dropdown   // things in Figma the sync could not apply; listed in the summary so nothing is lost silently
 
