@@ -198,10 +198,11 @@ main { padding-top: var(--hdr-h); }
   .mcl.one > .fe-block { width: 100%; grid-area: auto; }
   .mcl.one[style*="--mar"] > .fe-block { aspect-ratio: var(--mar); }
   .mcl.txt + .mcl.txt { margin-top: -8px; }   /* a label and the text under it read as one */
-  .mcl.many { display: grid; aspect-ratio: var(--mar); grid-template-columns: repeat(var(--mcols), minmax(0, 1fr)); grid-template-rows: repeat(var(--mrows), minmax(0, 1fr)); column-gap: 1.4%; row-gap: 0; }
-  .mcl.many > .fe-block { min-height: 0; }
+  .mcl.many { display: grid; aspect-ratio: var(--mar); grid-template-columns: repeat(var(--mcols), minmax(0, 1fr)); grid-template-rows: repeat(var(--mrows), 1fr); column-gap: 1.4%; row-gap: 0; }
+  /* text laid over a picture may need more room on a phone: its rows grow (1fr keeps the content minimum) */
+  .mcl.many > .fe-block:not(:has(.html-block)) { min-height: 0; }
   .mrow { display: flex; gap: 12px; align-items: flex-start; }
-  .mrow > .mcl { flex: var(--mspan) 1 0; width: auto; }
+  .mrow > .mcl { flex: var(--mspan) 1 0; width: auto; min-width: 0; }
   .mrow.n4, .mrow.n3 { flex-wrap: wrap; }
   .mrow.n4 > .mcl { flex: 0 0 calc(50% - 6px); }
   .mrow.n3 > .mcl { flex: 0 0 calc((100% - 24px) / 3); }

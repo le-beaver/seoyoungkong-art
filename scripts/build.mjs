@@ -135,25 +135,28 @@ function renderGallery(s, b, i) {
 }
 
 // ---------- phone layout, generated from the desktop layout ----------
-// Phones show the blocks in desktop reading order (top to bottom, then left to right) with even spacing.
-// Blocks that overlap on desktop (a photo with a shape and a label on it) stay together as one unit that keeps
-// its desktop arrangement. Small pictures that sit side by side on desktop (logos, sketches) stay side by side.
-// Desktop is untouched: the wrappers are display: contents there.
+// Phones show the blocks in desktop reading order with even spacing: top to bottom, and blocks that sit side by
+// side on desktop (their rows mostly overlap) left to right. Blocks laid over a picture on desktop (a photo with a
+// shape and a label on it) stay together as one unit that keeps its desktop arrangement. Small pictures that sit
+// side by side on desktop (logos, sketches) stay side by side. Desktop is untouched: the wrappers are
+// display: contents there.
 const GRID = JSON.parse(fs.readFileSync('src/theme.json', 'utf8')).grid;
 const area4 = a => String(a).split('/').map(Number);
+const PICTURE = ['image', 'shape', 'video', 'embed'];
 function mobilePlan(s) {
   const container = Math.min(GRID.maxWidth, GRID.frameWidth - 2 * GRID.gutter);
   const colW = (container - GRID.gap * 23) / 24, rowH = container * (s.rowScale || GRID.rowScale);
   const pxW = (c1, c2) => (c2 - c1) * (colW + GRID.gap) - GRID.gap;
   const pxH = (r1, r2) => (r2 - r1) * (rowH + GRID.gap) - GRID.gap;
   const items = s.blocks.map((b, i) => { const [r1, c1, r2, c2] = area4(b.d.area); return { b, i, r1, c1, r2, c2 }; });
-  // clusters: blocks whose desktop areas overlap
+  // clusters: blocks laid over a picture
   const parent = items.map((_, i) => i);
   const find = i => parent[i] === i ? i : (parent[i] = find(parent[i]));
-  // Real overlays only: at least 30% of the smaller block covered. Two text boxes that touch are just loose
-  // boxes, never one unit.
+  // Real overlays only: at least 30% of the smaller block covered, and at least one of the two is a picture the
+  // other sits on. Text, buttons and text next to each other are loose boxes, never one unit (their text would
+  // overflow a fixed-shape unit on a phone).
   const hit = (a, b) => {
-    if (a.b.type === 'text' && b.b.type === 'text') return false;
+    if (!PICTURE.includes(a.b.type) && !PICTURE.includes(b.b.type)) return false;
     const ov = Math.max(0, Math.min(a.r2, b.r2) - Math.max(a.r1, b.r1)) * Math.max(0, Math.min(a.c2, b.c2) - Math.max(a.c1, b.c1));
     const small = Math.min((a.r2 - a.r1) * (a.c2 - a.c1), (b.r2 - b.r1) * (b.c2 - b.c1));
     return ov > 0 && ov / small >= 0.3;
@@ -166,39 +169,46 @@ function mobilePlan(s) {
     r1: Math.min(...m.map(x => x.r1)), r2: Math.max(...m.map(x => x.r2)),
     c1: Math.min(...m.map(x => x.c1)), c2: Math.max(...m.map(x => x.c2)),
   })).sort((a, b) => a.r1 - b.r1 || a.c1 - b.c1);
-  // bands: clusters side by side (their rows overlap)
-  const bands = [];
+  // lines: units side by side on desktop, read left to right. A unit joins the current line only when, for every
+  // unit already in it, the rows overlap by at least half the shorter one and it starts in that unit's top third,
+  // so a tall picture beside a stack of shorter ones never pulls the stack into its line, and a picture that
+  // starts lower down reads after it. Text never shares a line with pictures: a label beside a photo grid reads
+  // before it, not inside it.
+  const isText = x => x.m.every(y => !PICTURE.includes(y.b.type));
+  const side = (a, b) => Math.min(a.r2, b.r2) - Math.max(a.r1, b.r1) >= 0.5 * Math.min(a.r2 - a.r1, b.r2 - b.r1)
+    && b.r1 - a.r1 < (a.r2 - a.r1) / 3;
+  const lines = [];
   for (const c of clusters) {
-    // text never shares a band with pictures: a wide label beside a photo grid reads before it, not inside it
-    const isText = x => x.m.length === 1 && x.m[0].b.type === 'text';
-    const last = bands[bands.length - 1];
-    const band = last && isText(c) === isText(last[0]) && last.some(x => x.r1 < c.r2 && c.r1 < x.r2) ? last : null;
-    if (band) band.push(c); else bands.push([c]);
+    const last = lines[lines.length - 1];
+    if (last && isText(c) === isText(last[0]) && last.every(x => side(x, c))) last.push(c); else lines.push([c]);
   }
-  for (const bd of bands) bd.sort((a, b) => a.c1 - b.c1 || a.r1 - b.r1);
+  for (const ln of lines) ln.sort((a, b) => a.c1 - b.c1 || a.r1 - b.r1);
   const isPic = c => c.m.every(x => ['image', 'shape'].includes(x.b.type));
-  return bands.map(bd => {
-    // small pictures side by side stay in a row (up to 3), everything else stacks
-    const row = bd.length > 1 && bd.length <= 9 && bd.every(c => isPic(c) && c.c2 - c.c1 <= 8);
-    return { row, clusters: bd.map(c => {
+  return lines.map(ln => {
+    // small pictures side by side stay in a row, everything else stacks
+    const row = ln.length > 1 && ln.length <= 9 && ln.every(c => isPic(c) && c.c2 - c.c1 <= 8);
+    return { row, clusters: ln.map(c => {
       const w = pxW(c.c1, c.c2), h = pxH(c.r1, c.r2), span = c.c2 - c.c1;
-      const text = c.m.length === 1 && ['text', 'button'].includes(c.m[0].b.type);
-      const media = c.m.some(x => ['video', 'embed'].includes(x.b.type));
-      // width on a phone: full for text, video and anything wider than a third of the page, else twice its desktop share
-      const width = text || row || media || c.m.length > 1 || span >= 9 ? 100 : Math.max(40, Math.round(span / 24 * 200));
-      const align = text || width === 100 ? 'stretch' : c.c1 <= 4 ? 'flex-start' : c.c2 >= 24 && c.c1 > 12 ? 'flex-end' : 'center';
-      return { ...c, text, ar: +(w / h).toFixed(4), width, align, span, cols: c.c2 - c.c1, rows: c.r2 - c.r1 };
+      const text = isText(c);
+      // a picture stacked on its own is full width, except a small, short one (a logo), which is centred
+      const logo = !row && !text && c.m.length === 1 && isPic(c) && span < 9 && c.r2 - c.r1 <= 6;
+      const width = logo ? Math.max(40, Math.round(span / 24 * 200)) : 100;
+      // one contained picture: the unit takes the picture's own shape, so no empty band shows around it
+      let ar = +(w / h).toFixed(4);
+      const b = c.m[0].b, [iw, ih] = String(b.dims || '').split('x').map(Number);
+      if (c.m.length === 1 && b.type === 'image' && iw && ih && /object-fit:\s*contain/.test(b.css || '')) ar = +(iw / ih).toFixed(4);
+      return { ...c, text, ar, width, align: logo ? 'center' : 'stretch', span, cols: c.c2 - c.c1, rows: c.r2 - c.r1 };
     }) };
   });
 }
 function renderBlocksMobileOrdered(s) {
   const plan = mobilePlan(s);
-  return plan.map(band => {
-    const html = band.clusters.map(c => {
+  return plan.map(line => {
+    const html = line.clusters.map(c => {
       const st = [`--mw:${c.width}%`, `--mal:${c.align}`, `--mspan:${c.span}`];
       if (c.m.length === 1) {
         const b = c.m[0].b;
-        const ar = c.text || ['button'].includes(b.type) ? null : c.ar;
+        const ar = c.text ? null : c.ar;
         return `<div class="mcl one${c.text ? ' txt' : ''}" style="${st.join(';')}${ar ? `;--mar:${ar}` : ''}">${renderBlock(b)}</div>`;
       }
       // overlapping blocks: a small grid in the cluster's own desktop coordinates
@@ -206,7 +216,7 @@ function renderBlocksMobileOrdered(s) {
       const inner = c.m.map(x => renderBlock(x.b, `${x.r1 - c.r1 + 1}/${x.c1 - c.c1 + 1}/${x.r2 - c.r1 + 1}/${x.c2 - c.c1 + 1}`)).join('');
       return `<div class="mcl many" style="${st.join(';')}">${inner}</div>`;
     }).join('');
-    return band.row ? `<div class="mrow${band.clusters.length === 4 ? ' n4' : band.clusters.length > 4 ? ' n3' : ''}">${html}</div>` : html;
+    return line.row ? `<div class="mrow${line.clusters.length === 4 ? ' n4' : line.clusters.length > 4 ? ' n3' : ''}">${html}</div>` : html;
   }).join('');
 }
 
