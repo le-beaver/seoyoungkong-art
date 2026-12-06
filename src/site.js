@@ -252,3 +252,24 @@ document.querySelectorAll('.vp').forEach(frame => {
   frame.addEventListener('focusin', wake);
   frame.addEventListener('pointerleave', () => { if (!v.paused) { clearTimeout(idle); frame.classList.add('vp-idle'); } });
 });
+
+// ---------- embeds load on demand ----------
+// iframes carry data-src and get their src when scrolled within a screen of view; YouTube waits for a click.
+(() => {
+  const frames = [...document.querySelectorAll('iframe[data-src]')];
+  const load = f => { if (!f.src) f.src = f.dataset.src; };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(e.target); io.unobserve(e.target); } }), { rootMargin: '100% 0px' });
+    frames.forEach(f => io.observe(f));
+  } else frames.forEach(load);
+  document.addEventListener('click', e => {
+    const box = e.target.closest('.yt-lite');
+    if (!box || box.querySelector('iframe')) return;
+    const f = document.createElement('iframe');
+    f.src = box.dataset.src; f.title = 'YouTube video';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'; f.allowFullscreen = true;
+    box.append(f); f.focus();
+  });
+})();
+// ---------- photos stay cached between visits ----------
+if ('serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));

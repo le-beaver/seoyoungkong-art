@@ -1,20 +1,21 @@
 {
+  "aliases": { "#E42278": "#D41C6E", "#ED7BAB": "#C2447E" },
   "palette": {
-    "accent": "#E42278",
-    "darkAccent": "#ED7BAB",
+    "accent": "#D41C6E",
+    "darkAccent": "#C2447E",
     "lightAccent": "#F5D3DD",
     "white": "#FFFFFF",
     "black": "#000000"
   },
   "themes": {
-    "white":          { "bg": "#FFFFFF", "h": "#000000", "p": "#000000", "large": "#000000", "small": "#FFFFFF", "nav": "#E42278" },
-    "white-bold":     { "bg": "#FFFFFF", "h": "#E42278", "p": "#E42278", "large": "#E42278", "small": "#000000", "nav": "#E42278" },
+    "white":          { "bg": "#FFFFFF", "h": "#000000", "p": "#000000", "large": "#000000", "small": "#FFFFFF", "nav": "#D41C6E" },
+    "white-bold":     { "bg": "#FFFFFF", "h": "#D41C6E", "p": "#D41C6E", "large": "#D41C6E", "small": "#000000", "nav": "#D41C6E" },
     "light":          { "bg": "#F5D3DD", "h": "#000000", "p": "#000000", "large": "#000000", "small": "#000000", "nav": "#000000" },
-    "light-bold":     { "bg": "#F5D3DD", "h": "#E42278", "p": "#000000", "large": "#000000", "small": "#ED7BAB", "nav": "#000000" },
-    "bright-inverse": { "bg": "#FFFFFF", "h": "#E42278", "p": "#E42278", "large": "#E42278", "small": "#E42278", "nav": "#E42278" },
-    "bright":         { "bg": "#E42278", "h": "#FFFFFF", "p": "#FFFFFF", "large": "#FFFFFF", "small": "#E42278", "nav": "#FFFFFF" },
-    "dark":           { "bg": "#ED7BAB", "h": "#FFFFFF", "p": "#FFFFFF", "large": "#FFFFFF", "small": "#FFFFFF", "nav": "#FFFFFF" },
-    "dark-bold":      { "bg": "#ED7BAB", "h": "#FFFFFF", "p": "#FFFFFF", "large": "#FFFFFF", "small": "#FFFFFF", "nav": "#FFFFFF" },
+    "light-bold":     { "bg": "#F5D3DD", "h": "#D41C6E", "p": "#000000", "large": "#000000", "small": "#C2447E", "nav": "#000000" },
+    "bright-inverse": { "bg": "#FFFFFF", "h": "#D41C6E", "p": "#D41C6E", "large": "#D41C6E", "small": "#D41C6E", "nav": "#D41C6E" },
+    "bright":         { "bg": "#D41C6E", "h": "#FFFFFF", "p": "#FFFFFF", "large": "#FFFFFF", "small": "#D41C6E", "nav": "#FFFFFF" },
+    "dark":           { "bg": "#C2447E", "h": "#FFFFFF", "p": "#FFFFFF", "large": "#FFFFFF", "small": "#FFFFFF", "nav": "#FFFFFF" },
+    "dark-bold":      { "bg": "#C2447E", "h": "#FFFFFF", "p": "#FFFFFF", "large": "#FFFFFF", "small": "#FFFFFF", "nav": "#FFFFFF" },
     "black":          { "bg": "#000000", "h": "#FFFFFF", "p": "#FFFFFF", "large": "#FFFFFF", "small": "#FFFFFF", "nav": "#FFFFFF" },
     "black-bold":     { "bg": "#000000", "h": "#FFFFFF", "p": "#FFFFFF", "large": "#FFFFFF", "small": "#FFFFFF", "nav": "#FFFFFF" }
   },

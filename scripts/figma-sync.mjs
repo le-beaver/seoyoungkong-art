@@ -47,7 +47,8 @@ const parseArea = a => String(a).split('/').map(Number);
 
 // ---------- helpers ----------
 const pd = n => (n.sharedPluginData && n.sharedPluginData[NS]) || {};
-const toHex = c => '#' + [c.r, c.g, c.b].map(v => Math.round(v * 255).toString(16).padStart(2, '0')).join('').toUpperCase();
+// Old pinks (before the 2026-12 contrast fix) still drawn in Figma map to today's site colors.
+const toHex = c => { const h = '#' + [c.r, c.g, c.b].map(v => Math.round(v * 255).toString(16).padStart(2, '0')).join('').toUpperCase(); return (theme.aliases || {})[h] || h; };
 const sig = o => crypto.createHash('sha1').update(JSON.stringify(o)).digest('hex').slice(0, 16);
 const relBox = (n, frame) => {
   const a = n.absoluteBoundingBox, f = frame.absoluteBoundingBox;

@@ -6,8 +6,8 @@
 @font-face { font-family: "Space Grotesk"; src: url(fonts/space-grotesk-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 
 :root {
-  --accent-hsl: 333.4, 78.23%, 51.37%;
-  --darkAccent-hsl: 334.74, 76%, 70.59%;
+  --accent-hsl: 333.26, 76.67%, 47.06%;   /* #D41C6E: #E42278 darkened for 4.5:1 contrast */
+  --darkAccent-hsl: 332.38, 50.81%, 51.37%;   /* #C2447E: #ED7BAB darkened for 4.5:1 with white */
   --lightAccent-hsl: 342.35, 62.96%, 89.41%;
   --white-hsl: 0, 0%, 100%;
   --black-hsl: 0, 0%, 0%;
@@ -34,7 +34,7 @@
 [data-theme="light-bold"] { --bg: var(--lightAccent); --h: var(--accent); --p-l: #000; --p-m: #000; --p-s: var(--darkAccent); --link: var(--accent); --nav: #000; --title: var(--accent); --b1-bg: var(--accent); --b1-fg: #fff; --b2-bg: var(--accent); --b2-fg: #fff; }
 [data-theme="bright-inverse"] { --bg: #fff; --h: var(--accent); --p-l: var(--accent); --p-m: var(--accent); --p-s: var(--accent); --link: var(--accent); --nav: var(--accent); --title: var(--accent); --b1-bg: var(--accent); --b1-fg: #fff; --b2-bg: var(--accent); --b2-fg: #fff; }
 [data-theme="bright"] { --bg: var(--accent); --h: #fff; --p-l: #fff; --p-m: #fff; --p-s: var(--accent); --link: var(--accent); --nav: #fff; --title: #fff; --b1-bg: #fff; --b1-fg: var(--accent); --b2-bg: #fff; --b2-fg: var(--accent); }
-[data-theme="dark"] { --bg: var(--darkAccent); --h: #fff; --p-l: #fff; --p-m: #fff; --p-s: #fff; --link: var(--darkAccent); --nav: #fff; --title: #fff; --b1-bg: var(--lightAccent); --b1-fg: var(--darkAccent); --b2-bg: var(--lightAccent); --b2-fg: var(--darkAccent); }
+[data-theme="dark"] { --bg: var(--darkAccent); --h: #fff; --p-l: #fff; --p-m: #fff; --p-s: #fff; --link: var(--darkAccent); --nav: #fff; --title: #fff; --b1-bg: #fff; --b1-fg: var(--darkAccent); --b2-bg: #fff; --b2-fg: var(--darkAccent); }
 [data-theme="dark-bold"] { --bg: var(--darkAccent); --h: #fff; --p-l: #fff; --p-m: #fff; --p-s: #fff; --link: #fff; --nav: #fff; --title: #fff; --b1-bg: #fff; --b1-fg: #000; --b2-bg: #fff; --b2-fg: #000; }
 [data-theme="black"], [data-theme="black-bold"] { --bg: #000; --h: #fff; --p-l: #fff; --p-m: #fff; --p-s: #fff; --link: #fff; --nav: #fff; --title: #fff; --b1-bg: #fff; --b1-fg: #000; --b2-bg: #fff; --b2-fg: #000; }
 
@@ -48,6 +48,8 @@ a { color: inherit; }
 /* Squarespace's header skip link: a filled primary button in the header theme, uppercase */
 .skip { position: absolute; left: -1000em; top: 1.5em; z-index: 2; max-width: calc(100vw - 2.6em); padding: .6em 1.2em; border: 2px solid var(--b1-bg); border-radius: 300px; background: var(--b1-bg); color: var(--b1-fg); font-family: var(--body-font); font-weight: 600; font-size: 1rem; line-height: normal; text-transform: uppercase; text-decoration: underline; }
 .skip:focus { left: 1.3em; }
+/* visible keyboard focus everywhere */
+a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 /* Type scale: same formulas Squarespace uses, size values 4 / 2.8 / 2.2 / 1.6 / 1.4 / 1 / .9 */
 .sqs-html-content h1 { --v: 4; color: var(--h); }
@@ -55,6 +57,11 @@ a { color: inherit; }
 .sqs-html-content h3 { --v: 2.2; color: var(--h); }
 .sqs-html-content h4 { --v: 1.6; color: var(--h); }
 .sqs-html-content p, .sqs-html-content li, .sqs-html-content pre { --v: 1; color: var(--p-m); }
+/* Headings are renumbered at build so the outline never skips a level; .hd-hN keeps the look of the level the editor chose */
+.sqs-html-content :is(h1, h2, h3, h4).hd-h1 { --v: 4; }
+.sqs-html-content :is(h1, h2, h3, h4).hd-h2 { --v: 2.8; }
+.sqs-html-content :is(h1, h2, h3, h4).hd-h3 { --v: 2.2; }
+.sqs-html-content :is(h1, h2, h3, h4).hd-h4 { --v: 1.6; }
 .sqs-html-content .sqsrte-large { --v: 1.4; color: var(--p-l); }
 .sqs-html-content .sqsrte-small { --v: .9; color: var(--p-s); }
 .sqs-html-content h1, .sqs-html-content h2, .sqs-html-content h3, .sqs-html-content h4 {
@@ -380,3 +387,10 @@ footer > .sec > .sec-in { width: 100%; }
   .gal-row { display: flex; }
   .gal-item { flex: var(--ar) 1 0; }
 }
+
+/* YouTube until clicked: thumbnail + play button */
+.yt-lite { position: relative; background: #000; }
+.yt-lite > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.yt-play { position: absolute; inset: 0; margin: auto; width: 68px; height: 48px; padding: 0; border: 0; background: none; cursor: pointer; opacity: .85; transition: opacity .2s; }
+.yt-lite:hover .yt-play, .yt-play:focus-visible { opacity: 1; }
+.yt-lite > iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }

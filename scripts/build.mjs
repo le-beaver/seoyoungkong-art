@@ -29,7 +29,54 @@ function youtubeId(u) {
   return m && m[1];
 }
 
-function renderBlock(b, clusterArea) {
+// ---------- responsive images ----------
+// Every photo is published as name.webp (≤2000px wide) and name-800.webp. The build adds name-400.webp and
+// name-1200.webp so phones and small tiles download a picture their size, not the 800/2000 ones.
+const VARIANTS = new Map();   // dist path -> { from: source file, width }
+function srcsetFor(src, w) {
+  if (!/^\/media\/.+\.webp$/.test(src)) return `${src} 2000w`;
+  const W = w || 2000, full = Math.min(2000, W), base = src.replace(/\.webp$/, '');
+  const list = [];
+  const add = (file, width, from) => { if (from) VARIANTS.set(file, { from, width }); list.push(`${file} ${width}w`); };
+  if (W > 480) add(`${base}-400.webp`, 400, `public${base}-800.webp`);
+  add(`${base}-800.webp`, Math.min(800, W));
+  if (W > 1400) add(`${base}-1200.webp`, 1200, `public${src}`);
+  if (full > 800) add(src, full);
+  return list.join(', ');
+}
+// The first pictures on a page are what people see first: fetch them right away, the rest when scrolled near.
+let imgOnPage = 0;
+const loadAttrs = () => (++imgOnPage <= 2 ? ` loading="eager"${imgOnPage === 1 ? ' fetchpriority="high"' : ''}` : ' loading="lazy"');
+
+// Embeds (Canva, Google, Miro, …) load when scrolled within a screen of view (site.js), not with the page.
+const lazyFrame = (src, title, allow) => `<iframe data-src="${esc(src)}" title="${esc(title)}" allow="${allow}" allowfullscreen></iframe><noscript><iframe src="${esc(src)}" title="${esc(title)}" allowfullscreen></iframe></noscript>`;
+const embedTitle = u => { try { const h = new URL(u).hostname.replace(/^www\./, ''); return /canva/.test(h) ? 'Canva presentation' : /docs\.google/.test(h) ? 'Google document' : /miro/.test(h) ? 'Miro board' : /vimeo/.test(h) ? 'Vimeo video' : 'Embedded content from ' + h; } catch { return 'Embedded content'; } };
+
+// Accessible name for a linked picture: its alt text, else the page or site it opens.
+function linkName(b) {
+  if (b.alt) return b.alt;
+  const href = String(b.href || '');
+  const nav = site.nav.find(n => href.replace(/\/$/, '') === n.href.replace(/\/$/, ''));
+  if (nav) return nav.label;
+  if (href === '/' || href === '') return 'Home';
+  const pg = site.pages.find(p => p.slug && href.replace(/^\/|\/$/g, '') === p.slug);
+  if (pg) return pg.title;
+  try { const u = new URL(href); return 'Open ' + u.hostname.replace(/^www\./, '') + (b.target === '_blank' ? ' (new tab)' : ''); } catch { return 'Open link'; }
+}
+// Headings in page order never skip a level (h1 → h4 becomes h1 → h2) for screen readers; the original level
+// stays as a class so it looks the same.
+function fixHeadingOrder(html) {
+  let prev = 0;
+  return html.replace(/<h([1-6])(\s[^>]*)?>([\s\S]*?)<\/h\1>/g, (m, lvl, attrs = '', inner) => {
+    lvl = +lvl;
+    const want = prev === 0 ? Math.min(lvl, 2) : Math.min(lvl, prev + 1);   // the first heading may be an h1 or h2
+    prev = want;
+    if (want === lvl) return m;
+    const cls = /class="/.test(attrs) ? attrs.replace(/class="/, `class="hd-h${lvl} `) : `${attrs} class="hd-h${lvl}"`;
+    return `<h${want}${cls}>${inner}</h${want}>`;
+  });
+}
+function renderBlock(b, clusterArea, opts = {}) {
   const vars = [
     `--am:${clusterArea || b.m.area}`, `--ad:${b.d.area}`, `--zm:${b.m.z}`, `--zd:${b.d.z}`,
     `--jm:${b.m.justify || "flex-start"}`, `--jd:${b.d.justify || "flex-start"}`,
@@ -50,13 +97,13 @@ function renderBlock(b, clusterArea) {
         break;
       }
       const isGif = b.src.endsWith('.gif');
-      const small = b.src.replace(/\.webp$/, '-800.webp');
       const [w, h] = (b.dims || '').split('x').map(Number);
       const cols = span(b.d.area);
-      const sizes = `(max-width: 767px) 100vw, ${Math.round((cols / 24) * 100)}vw`;
-      const img = `<img src="${b.src}"${isGif ? '' : ` srcset="${small} 800w, ${b.src} 2000w" sizes="${sizes}"`}${w ? ` width="${w}" height="${h}"` : ''} alt="${esc(b.alt)}" loading="lazy" decoding="async" data-edit="${b.id}">`;
+      // phones: the share of the screen this picture gets in the phone layout (set by renderBlocksMobileOrdered)
+      const sizes = `(max-width: 767px) ${Math.max(10, Math.round(opts.mvw || 100))}vw, ${Math.round((cols / 24) * 100)}vw`;
+      const img = `<img src="${b.src}"${isGif ? '' : ` srcset="${srcsetFor(b.src, w)}" sizes="${sizes}"`}${w ? ` width="${w}" height="${h}"` : ''} alt="${esc(b.alt)}"${loadAttrs()} decoding="async" data-edit="${b.id}">`;
       const wrapped = b.href
-        ? `<a class="content-fill" href="${esc(b.href)}"${b.target ? ` target="${b.target}" rel="noopener"` : ''}>${img}</a>`
+        ? `<a class="content-fill" href="${esc(b.href)}"${b.target ? ` target="${b.target}" rel="noopener"` : ''} aria-label="${esc(linkName(b))}">${img}</a>`
         : b.lightbox
           ? `<button type="button" class="content-fill lb-trigger" data-full="${b.src}" data-theme-lb="${b.lightbox}" aria-label="View fullsize${b.alt ? ': ' + esc(b.alt) : ''}">${img}</button>`
           : `<div class="content-fill">${img}</div>`;
@@ -83,14 +130,17 @@ function renderBlock(b, clusterArea) {
       } else {
         const yt = youtubeId(v.url);
         const src = yt ? `https://www.youtube-nocookie.com/embed/${yt}` : v.url;
-        inner = `<div class="media-frame" style="aspect-ratio:${+ratio.toFixed(5)}"><iframe src="${esc(src)}" title="Video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>`;
+        // YouTube: a thumbnail + play button until clicked, so the ~1.5 MB player only loads for people who watch
+        inner = yt
+          ? `<div class="media-frame yt-lite" style="aspect-ratio:${+ratio.toFixed(5)}" data-src="${esc(src)}?autoplay=1"><img src="https://i.ytimg.com/vi/${yt}/hqdefault.jpg" alt="" loading="lazy" decoding="async"><button type="button" class="yt-play" aria-label="Play video${b.title ? ': ' + esc(b.title) : ''}"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path d="M66.5 7.7A8.5 8.5 0 0 0 60.5 1.7C55.2.3 34 .3 34 .3S12.8.3 7.5 1.7A8.5 8.5 0 0 0 1.5 7.7C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></button></div>`
+          : `<div class="media-frame" style="aspect-ratio:${+ratio.toFixed(5)}">${lazyFrame(src, 'Video', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share')}</div>`;
       }
       break;
     }
     case 'embed':
       cls += ' embed-block';
       inner = b.url
-        ? `<div class="embed-frame"${b.ratio ? ` style="aspect-ratio:${+(100 / b.ratio).toFixed(5)}"` : ''}><iframe src="${esc(b.url)}" title="Embedded content" loading="lazy" allowfullscreen allow="fullscreen"></iframe></div>`
+        ? `<div class="embed-frame"${b.ratio ? ` style="aspect-ratio:${+(100 / b.ratio).toFixed(5)}"` : ''}>${lazyFrame(b.url, embedTitle(b.url), 'fullscreen')}</div>`
         : `<div class="embed-frame">${b.html || ''}</div>`;
       break;
     case 'accordion':
@@ -126,8 +176,7 @@ function renderGallery(s, b, i) {
   const rows = b.rows ? b.rows.reduce((a, n) => (a.out.push(b.items.slice(a.i, a.i + n)), a.i += n, a), { out: [], i: 0 }).out : stripRows(b.items, b);
   const fig = it => {
     const ar = aspectOf(it), [w, h] = String(it.dims || '').split('x');
-    const small = it.src.replace(/\.webp$/, '-800.webp');
-    return `<figure class="gal-item" style="--ar:${+ar.toFixed(5)}"><img src="${it.src}" srcset="${small} 800w, ${it.src} 2000w" sizes="(max-width: 767px) 100vw, ${Math.min(100, Math.round(ar / rows.find(r => r.includes(it)).reduce((n, x) => n + aspectOf(x), 0) * 100))}vw"${w ? ` width="${w}" height="${h}"` : ''} alt="${esc(it.alt)}" loading="lazy" decoding="async"></figure>`;
+    return `<figure class="gal-item" style="--ar:${+ar.toFixed(5)}"><img src="${it.src}" srcset="${srcsetFor(it.src, +w)}" sizes="(max-width: 767px) 100vw, ${Math.min(100, Math.round(ar / rows.find(r => r.includes(it)).reduce((n, x) => n + aspectOf(x), 0) * 100))}vw"${w ? ` width="${w}" height="${h}"` : ''} alt="${esc(it.alt)}" loading="lazy" decoding="async"></figure>`;
   };
   // mobilePadTop: Squarespace adds 20px above some galleries on phones only (gutter-sized, as measured)
   const secStyle = b.mobilePadTop ? ` style="--gal-pt-m:${b.mobilePadTop}"` : '';
@@ -221,16 +270,19 @@ function mobilePlan(s) {
 function renderBlocksMobileOrdered(s) {
   const plan = mobilePlan(s);
   return plan.map(line => {
+    // percent of the phone screen width one unit of this line gets (for image sizes)
+    const total = line.clusters.reduce((n, c) => n + c.span, 0);
+    const rowShare = c => !line.row ? c.width : line.clusters.length === 4 ? 48 : line.clusters.length > 4 ? 31 : 100 * c.span / total;
     const html = line.clusters.map(c => {
       const st = [`--mw:${c.width}%`, `--mal:${c.align}`, `--mspan:${c.span}`];
       if (c.m.length === 1) {
         const b = c.m[0].b;
         const ar = c.text ? null : c.ar;
-        return `<div class="mcl one${c.text ? ' txt' : ''}" style="${st.join(';')}${ar ? `;--mar:${ar}` : ''}">${renderBlock(b)}</div>`;
+        return `<div class="mcl one${c.text ? ' txt' : ''}" style="${st.join(';')}${ar ? `;--mar:${ar}` : ''}">${renderBlock(b, null, { mvw: rowShare(c) })}</div>`;
       }
       // overlapping blocks: a small grid in the cluster's own desktop coordinates
       st.push(`--mar:${c.ar}`, `--mcols:${c.cols}`, `--mrows:${c.rows}`);
-      const inner = c.m.map(x => renderBlock(x.b, c.mob ? c.mob.area(x) : `${x.r1 - c.r1 + 1}/${x.c1 - c.c1 + 1}/${x.r2 - c.r1 + 1}/${x.c2 - c.c1 + 1}`)).join('');
+      const inner = c.m.map(x => renderBlock(x.b, c.mob ? c.mob.area(x) : `${x.r1 - c.r1 + 1}/${x.c1 - c.c1 + 1}/${x.r2 - c.r1 + 1}/${x.c2 - c.c1 + 1}`, { mvw: rowShare(c) * Math.min(1, (x.c2 - x.c1) / Math.max(1, c.c2 - c.c1)) })).join('');
       return `<div class="mcl many" style="${st.join(';')}">${inner}</div>`;
     }).join('');
     return line.row ? `<div class="mrow${line.clusters.length === 4 ? ' n4' : line.clusters.length > 4 ? ' n3' : ''}">${html}</div>` : html;
@@ -249,7 +301,11 @@ function renderSection(s, i) {
 const blockCss = sections => sections.flatMap(s => s.blocks.map(b => b.css || '')).join('\n')
   .replace(/\n\s*\n/g, '\n');
 
+// Internal page links point at the final address (/art/, not /art): GitHub Pages would redirect, costing ~0.8 s.
+const PAGE_SLUGS = new Set(['home', ...site.pages.map(p => p.slug).filter(Boolean)]);
+const slashLinks = html => html.replace(/href="\/([a-z0-9-]+)(#[^"]*)?"/g, (m, slug, hash = '') => PAGE_SLUGS.has(slug) ? `href="/${slug}/${hash}"` : m);
 function renderPage(page) {
+  imgOnPage = 0;
   const first = page.sections[0]?.theme || 'white';
   const url = '/' + page.slug;
   const title = page.slug ? `${page.title} — ${site.title}` : site.title;
@@ -276,7 +332,7 @@ ${page.hidden || NOINDEX ? '<meta name="robots" content="noindex">' : ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/archivo-black-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/space-grotesk-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/styles.css?v=${BUILD_ID}">
+<style>${SITE_CSS}</style>
 <style>${blockCss([...page.sections, ...(site.footer?.sections || [])])}</style>
 </head>
 <body>
@@ -289,16 +345,18 @@ ${page.hidden || NOINDEX ? '<meta name="robots" content="noindex">' : ''}
   </div>
 </header>
 <nav class="menu" data-theme="${first}" aria-label="Mobile">${mobileItems}</nav>
-<main id="main">
+${fixHeadingOrder(`<main id="main">
 ${page.sections.map(renderSection).join('\n')}
 </main>
-<footer>${footer}</footer>
+<footer>${footer}</footer>`)}
 <script src="/site.js?v=${BUILD_ID}" defer></script>
 </body>
 </html>`;
 }
 
 const BUILD_ID = Date.now().toString(36);
+// The stylesheet is small: inlined into every page so nothing blocks the first paint.
+const SITE_CSS = fs.readFileSync('src/styles.css', 'utf8').replace(/url\(fonts\//g, 'url(/fonts/').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n');
 
 // ---------- nav dropdowns ----------
 // site.nav[].menu: [{ label, at: block id to jump to, img: image block id (null = none), logo: true for brand logos } | { heading }]
@@ -361,11 +419,11 @@ const navDrop = (n, id, cls = 'nav-drop') => {
 for (const page of site.pages) {
   const dir = path.join(DIST, page.slug);
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, 'index.html'), withBase(renderPage(page)));
+  fs.writeFileSync(path.join(dir, 'index.html'), withBase(slashLinks(renderPage(page))));
 }
 // /home was the same as the homepage on Squarespace (same title "Seoyoung (Elly) Kong", canonical to /)
 fs.mkdirSync(path.join(DIST, 'home'), { recursive: true });
-fs.writeFileSync(path.join(DIST, 'home', 'index.html'), withBase(renderPage(site.pages[0])));
+fs.writeFileSync(path.join(DIST, 'home', 'index.html'), withBase(slashLinks(renderPage(site.pages[0]))));
 // 404
 fs.writeFileSync(path.join(DIST, '404.html'), withBase(renderPage({
   slug: '404', title: 'Page not found', hidden: true,
@@ -381,6 +439,39 @@ copy('src/site.js', path.join(DIST, 'site.js'));
 copy('src/favicon.svg', path.join(DIST, 'favicon.svg'));
 copy('public/media', path.join(DIST, 'media'));
 if (fs.existsSync('public/video')) copy('public/video', path.join(DIST, 'video'));
+// smaller photo sizes (see srcsetFor), kept in .cache/img between builds so only new photos are resized
+{
+  const { default: sharp } = await import('sharp');
+  const CACHE = '.cache/img';
+  fs.mkdirSync(CACHE, { recursive: true });
+  let made = 0;
+  for (const [file, { from, width }] of VARIANTS) {
+    const cached = path.join(CACHE, path.basename(file)), out = path.join(DIST, file);
+    if (!fs.existsSync(from)) continue;
+    if (!fs.existsSync(cached)) { await sharp(from).resize({ width, withoutEnlargement: true }).webp({ quality: width <= 400 ? 72 : 78 }).toFile(cached); made++; }
+    fs.copyFileSync(cached, out);
+  }
+  if (made) console.log(`made ${made} smaller photo sizes`);
+}
+// Repeat visits: a service worker keeps photos, fonts and posters (GitHub Pages only lets browsers cache 10 min)
+fs.writeFileSync(path.join(DIST, 'sw.js'), `// ${BUILD_ID}
+const C = 'media-v1';
+self.addEventListener('install', e => self.skipWaiting());
+self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
+self.addEventListener('fetch', e => {
+  const u = new URL(e.request.url);
+  if (e.request.method !== 'GET' || u.origin !== location.origin || !/^\\/(media|fonts)\\/|^\\/video\\/[^/]+\\/poster\\./.test(u.pathname)) return;
+  // Photo names carry their content hash, so a saved copy is never out of date: use it without asking the server.
+  // Menu thumbnails can be re-cropped under the same name: show the saved one, refresh it in the background.
+  const refresh = u.pathname.startsWith('/media/nav/');
+  e.respondWith(caches.open(C).then(async c => {
+    const hit = await c.match(e.request);
+    if (hit && !refresh) return hit;
+    const net = fetch(e.request).then(r => { if (r.ok && r.status === 200) c.put(e.request, r.clone()); return r; }).catch(() => hit);
+    return hit || net;
+  }));
+});
+`);
 const fsrc = 'node_modules/@fontsource';
 copy(`${fsrc}/archivo-black/files/archivo-black-latin-400-normal.woff2`, path.join(DIST, 'fonts/archivo-black-400.woff2'));
 for (const w of [400, 500, 600, 700]) copy(`${fsrc}/space-grotesk/files/space-grotesk-latin-${w}-normal.woff2`, path.join(DIST, `fonts/space-grotesk-${w}.woff2`));
