@@ -34,29 +34,11 @@ mItems.forEach(item => {
   item.querySelector('.m-drop').addEventListener('click', e => { if (e.target.closest('a')) body.classList.remove('menu-open'); });
 });
 
-// "Scaled" text blocks: like Squarespace's auto-fit text, every paragraph is grown on its own to the
-// block width (no gaps between them); on desktop the stack is then shrunk if it is taller than the block.
-function fit() {
-  document.querySelectorAll('.scaled').forEach(block => {
-    const content = block.querySelector('.sqs-html-content');
-    const kids = [...content.children];
-    const W = block.clientWidth, H = block.clientHeight;
-    if (!W || !H || !kids.length) return;
-    const sizes = kids.map(el => {
-      el.style.setProperty('--fit', '100px');
-      el.style.display = 'inline-block';
-      const w = el.getBoundingClientRect().width;
-      el.style.display = '';
-      return w ? Math.floor(100 * W / w * 10) / 10 : 100;
-    });
-    const total = sizes.reduce((a, b) => a + b, 0);
-    const shrink = innerWidth >= 768 && total > H ? H / total : 1;
-    kids.forEach((el, i) => el.style.setProperty('--fit', Math.floor(sizes[i] * shrink * 10) / 10 + 'px'));
-  });
-}
+// "Scaled" text blocks: fit() lives in src/fit.js, inlined at the end of each page so the text is sized
+// before the first paint (no layout shift); refit once web fonts arrive and on resize.
+const fit = window.fit || (() => {});
 document.fonts?.ready.then(fit);
 addEventListener('resize', fit);
-fit();
 
 // Lightbox for images that had "View fullsize" on Squarespace: one image, 95% backdrop, image as large as
 // fits inside a 2% inset, thin boxed close button (Squarespace's image-block lightbox has no arrows)

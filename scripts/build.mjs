@@ -30,17 +30,20 @@ function youtubeId(u) {
 }
 
 // ---------- responsive images ----------
-// Every photo is published as name.webp (≤2000px wide) and name-800.webp. The build adds name-400.webp and
-// name-1200.webp so phones and small tiles download a picture their size, not the 800/2000 ones.
+// Every photo is published as name.webp (≤2000px wide) and name-800.webp. The build adds a ladder of smaller and
+// in-between widths (~10–20% apart) so each phone and tile size downloads a file close to the pixels it shows.
+const SMALL_WIDTHS = [160, 200, 240, 280, 320, 360, 400, 440, 480, 560, 640, 720];   // made from name-800.webp
+const LARGE_WIDTHS = [960, 1200, 1600];                                             // made from name.webp
 const VARIANTS = new Map();   // dist path -> { from: source file, width }
 function srcsetFor(src, w) {
   if (!/^\/media\/.+\.webp$/.test(src)) return `${src} 2000w`;
   const W = w || 2000, full = Math.min(2000, W), base = src.replace(/\.webp$/, '');
   const list = [];
   const add = (file, width, from) => { if (from) VARIANTS.set(file, { from, width }); list.push(`${file} ${width}w`); };
-  if (W > 480) add(`${base}-400.webp`, 400, `public${base}-800.webp`);
-  add(`${base}-800.webp`, Math.min(800, W));
-  if (W > 1400) add(`${base}-1200.webp`, 1200, `public${src}`);
+  const mid = Math.min(800, W);
+  for (const x of SMALL_WIDTHS) if (x < mid * 0.92) add(`${base}-${x}.webp`, x, `public${base}-800.webp`);
+  add(`${base}-800.webp`, mid);
+  for (const x of LARGE_WIDTHS) if (x > 800 && x < full * 0.92) add(`${base}-${x}.webp`, x, `public${src}`);
   if (full > 800) add(src, full);
   return list.join(', ');
 }
@@ -320,6 +323,8 @@ function renderPage(page) {
   const mobileItems = site.nav.map((n, i) => { const d = navDrop(n, `md-${i}`, 'm-drop'); return `<div class="m-item${d ? ' has-drop' : ''}">${navLink(n)}${d ? caret(n, `md-${i}`) : ''}${d}</div>`; }).join('');
   const footer = site.footer ? site.footer.sections.map((s, i) => renderSection(s, 'f' + i)).join('') : '';
   const hasVideo = page.sections.some(s => s.blocks.some(b => b.video?.kind === 'native'));
+  const sections = page.sections.map(renderSection).join('\n');
+  const hasScaled = /class="[^"]*\bscaled\b/.test(sections + footer);
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -349,9 +354,10 @@ ${page.hidden || NOINDEX ? '<meta name="robots" content="noindex">' : ''}
 </header>
 <nav class="menu" data-theme="${first}" aria-label="Mobile">${mobileItems}</nav>
 ${fixHeadingOrder(`<main id="main">
-${page.sections.map(renderSection).join('\n')}
+${sections}
 </main>
 <footer>${footer}</footer>`)}
+${hasScaled ? `<script>${FIT_JS}</script>` : ''}
 <script src="/site.js?v=${BUILD_ID}" defer></script>
 </body>
 </html>`;
@@ -359,6 +365,8 @@ ${page.sections.map(renderSection).join('\n')}
 
 const BUILD_ID = Date.now().toString(36);
 // The stylesheet is small: inlined into every page so nothing blocks the first paint.
+// Scaled-text sizing runs inline, before the first paint, so it never shifts the page (see src/fit.js)
+const FIT_JS = fs.readFileSync('src/fit.js', 'utf8').replace(/^\/\/.*\n/gm, '').replace(/\s*\n\s*/g, '');
 const SITE_CSS = fs.readFileSync('src/styles.css', 'utf8').replace(/url\(fonts\//g, 'url(/fonts/').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '\n');
 
 // ---------- nav dropdowns ----------
@@ -451,7 +459,7 @@ if (fs.existsSync('public/video')) copy('public/video', path.join(DIST, 'video')
   for (const [file, { from, width }] of VARIANTS) {
     const cached = path.join(CACHE, path.basename(file)), out = path.join(DIST, file);
     if (!fs.existsSync(from)) continue;
-    if (!fs.existsSync(cached)) { await sharp(from).resize({ width, withoutEnlargement: true }).webp({ quality: width <= 400 ? 72 : 78 }).toFile(cached); made++; }
+    if (!fs.existsSync(cached)) { await sharp(from).resize({ width, withoutEnlargement: true }).webp({ quality: width <= 480 ? 72 : 78 }).toFile(cached); made++; }
     fs.copyFileSync(cached, out);
   }
   if (made) console.log(`made ${made} smaller photo sizes`);

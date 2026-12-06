@@ -95,6 +95,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
 .sqsrte-text-color--lightAccent { color: var(--lightAccent); }
 .sqsrte-text-color--white { color: #fff; }
 .sqsrte-text-color--black { color: #000; }
+/* the block is as wide as its slot, never widened by its own unwrapped text (fit() measures that width) */
+.scaled { contain: inline-size; }
 .scaled .sqs-html-content { white-space: nowrap; }
 .scaled .sqs-html-content > * { font-size: var(--fit, inherit) !important; line-height: 1; margin: 0 !important; }
 
