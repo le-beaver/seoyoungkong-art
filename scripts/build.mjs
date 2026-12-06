@@ -142,7 +142,7 @@ function renderBlock(b, clusterArea, opts = {}) {
       inner = b.url
         ? (b.poster && b.posterFor === b.url
           // Canva slideshows: a still of the first slide until clicked (the player is ~1.3 MB and sets cookies)
-          ? `<div class="embed-frame lite-embed"${b.ratio ? ` style="aspect-ratio:${+(100 / b.ratio).toFixed(5)}"` : ''} data-src="${esc(b.url)}" data-title="${esc(embedTitle(b.url))}"><img src="${b.poster}" srcset="${b.poster.replace(/\.webp$/, '-800.webp')} 640w, ${b.poster} 1280w" sizes="(max-width: 767px) 88vw, 60vw" alt="" ${loadAttrs().trim()} decoding="async"><button type="button" class="lite-play" aria-label="View ${esc(embedTitle(b.url))}"><span aria-hidden="true">▶</span> View slides</button></div>`
+          ? `<div class="embed-frame lite-embed"${b.ratio ? ` style="aspect-ratio:${+(100 / b.ratio).toFixed(5)}"` : ''} data-src="${esc(b.url)}" data-title="${esc(embedTitle(b.url))}"><img src="${b.poster}" srcset="${b.poster.replace(/\.webp$/, '-800.webp')} 640w, ${b.poster} 1280w" sizes="(max-width: 767px) 88vw, 60vw" alt="" ${loadAttrs().trim()} decoding="async"><button type="button" class="lite-play" aria-label="View slides: ${esc(embedTitle(b.url))}"><span aria-hidden="true">▶</span> View slides</button></div>`
           : `<div class="embed-frame"${b.ratio ? ` style="aspect-ratio:${+(100 / b.ratio).toFixed(5)}"` : ''}>${lazyFrame(b.url, embedTitle(b.url), 'fullscreen')}</div>`)
         : `<div class="embed-frame">${b.html || ''}</div>`;
       break;
