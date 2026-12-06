@@ -263,6 +263,13 @@ document.querySelectorAll('.vp').forEach(frame => {
     frames.forEach(f => io.observe(f));
   } else frames.forEach(load);
   document.addEventListener('click', e => {
+    const lite = e.target.closest('.lite-embed');
+    if (lite && !lite.querySelector('iframe')) {
+      const f = document.createElement('iframe');
+      f.src = lite.dataset.src; f.title = lite.dataset.title || 'Embedded content'; f.allow = 'fullscreen'; f.allowFullscreen = true;
+      lite.append(f); lite.querySelector('.lite-play')?.remove(); f.focus();
+      return;
+    }
     const box = e.target.closest('.yt-lite');
     if (!box || box.querySelector('iframe')) return;
     const f = document.createElement('iframe');

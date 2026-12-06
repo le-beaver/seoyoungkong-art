@@ -1181,7 +1181,9 @@
                 "align": "flex-start"
               },
               "url": "https://www.canva.com/design/DAHH_cZmuM0/JOOkWJMDnZHrpQhSeTKkBg/view?embed&meta",
-              "ratio": 56.25
+              "ratio": 56.25,
+              "poster": "/media/canva-DAHH_cZmuM0-poster.webp",
+              "posterFor": "https://www.canva.com/design/DAHH_cZmuM0/JOOkWJMDnZHrpQhSeTKkBg/view?embed&meta"
             },
             {
               "id": "b5f411dcd100a1031ee1",
@@ -3147,7 +3149,9 @@
                 "align": "flex-start"
               },
               "url": "https://www.canva.com/design/DAGlV55bip4/s0BNRAqURnJYtcI2H7T9iQ/view?embed&meta",
-              "ratio": 56.25
+              "ratio": 56.25,
+              "poster": "/media/canva-DAGlV55bip4-poster.webp",
+              "posterFor": "https://www.canva.com/design/DAGlV55bip4/s0BNRAqURnJYtcI2H7T9iQ/view?embed&meta"
             },
             {
               "id": "f2a0c05ebf4b15a44d3b",

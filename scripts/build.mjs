@@ -100,7 +100,7 @@ function renderBlock(b, clusterArea, opts = {}) {
       const [w, h] = (b.dims || '').split('x').map(Number);
       const cols = span(b.d.area);
       // phones: the share of the screen this picture gets in the phone layout (set by renderBlocksMobileOrdered)
-      const sizes = `(max-width: 767px) ${Math.max(10, Math.round(opts.mvw || 100))}vw, ${Math.round((cols / 24) * 100)}vw`;
+      const sizes = `(max-width: 767px) ${Math.max(10, Math.round((opts.mvw || 100) * 0.88))}vw, ${Math.round((cols / 24) * 100)}vw`;
       const img = `<img src="${b.src}"${isGif ? '' : ` srcset="${srcsetFor(b.src, w)}" sizes="${sizes}"`}${w ? ` width="${w}" height="${h}"` : ''} alt="${esc(b.alt)}"${loadAttrs()} decoding="async" data-edit="${b.id}">`;
       const wrapped = b.href
         ? `<a class="content-fill" href="${esc(b.href)}"${b.target ? ` target="${b.target}" rel="noopener"` : ''} aria-label="${esc(linkName(b))}">${img}</a>`
@@ -140,7 +140,10 @@ function renderBlock(b, clusterArea, opts = {}) {
     case 'embed':
       cls += ' embed-block';
       inner = b.url
-        ? `<div class="embed-frame"${b.ratio ? ` style="aspect-ratio:${+(100 / b.ratio).toFixed(5)}"` : ''}>${lazyFrame(b.url, embedTitle(b.url), 'fullscreen')}</div>`
+        ? (b.poster && b.posterFor === b.url
+          // Canva slideshows: a still of the first slide until clicked (the player is ~1.3 MB and sets cookies)
+          ? `<div class="embed-frame lite-embed"${b.ratio ? ` style="aspect-ratio:${+(100 / b.ratio).toFixed(5)}"` : ''} data-src="${esc(b.url)}" data-title="${esc(embedTitle(b.url))}"><img src="${b.poster}" srcset="${b.poster.replace(/\.webp$/, '-800.webp')} 640w, ${b.poster} 1280w" sizes="(max-width: 767px) 88vw, 60vw" alt="" ${loadAttrs().trim()} decoding="async"><button type="button" class="lite-play" aria-label="View ${esc(embedTitle(b.url))}"><span aria-hidden="true">▶</span> View slides</button></div>`
+          : `<div class="embed-frame"${b.ratio ? ` style="aspect-ratio:${+(100 / b.ratio).toFixed(5)}"` : ''}>${lazyFrame(b.url, embedTitle(b.url), 'fullscreen')}</div>`)
         : `<div class="embed-frame">${b.html || ''}</div>`;
       break;
     case 'accordion':
