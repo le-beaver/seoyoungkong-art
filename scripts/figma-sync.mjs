@@ -173,6 +173,17 @@ function findSectionBySeed(slugPath, index) {
   return page && order ? page.sections.find(s => s.sid === order[+index]) : null;
 }
 const figId = n => 'fig' + n.id.replace(/[^0-9a-z]/gi, '');
+const fxJobs = [];
+// A layer's box in its section frame, plus its biggest font size for text (Figma px, 1440-wide frame).
+const fxOf = (n, box) => {
+  const r = v => Math.round(v * 10) / 10;
+  const fx = { x: r(box.x), y: r(box.y), w: r(box.width), h: r(box.height) };
+  if (n.type === 'TEXT') {
+    const sizes = [n.style && n.style.fontSize, ...Object.values(n.styleOverrideTable || {}).map(o => o.fontSize)].filter(Boolean);
+    if (sizes.length) fx.fs = r(Math.max(...sizes));
+  }
+  return fx;
+};
 const clone = o => JSON.parse(JSON.stringify(o));
 const notes = [];     // harmless things worth mentioning (scratch Figma pages)
 const skipped = [];   // things in Figma the sync could not apply; listed in the summary so nothing is lost silently
@@ -227,6 +238,7 @@ for (const pf of pageFrames) {
   // Galleries are read-only in Figma (and older Figma files don't draw them at all), so they never count or get deleted.
   let seen = 0, total = 0;
   const pending = [];
+  fxJobs.length = 0;
 
   for (const sf of sectionFrames) {
     const sd = pd(sf);
@@ -263,6 +275,7 @@ for (const pf of pageFrames) {
       } else skipped.push(`${page.title} / ${sf.name}: background ${bgNow} is not one of the site's section colors`);
     }
     kept.set(sec.sid, sf.absoluteBoundingBox ? sf.absoluteBoundingBox.y : 0);
+    if (sf.absoluteBoundingBox) { const fx = { w: Math.round(sf.absoluteBoundingBox.width * 10) / 10, h: Math.round(sf.absoluteBoundingBox.height * 10) / 10 }; if (JSON.stringify(sec.fx) !== JSON.stringify(fx)) { sec.fx = fx; sidsAdded = true; } }
     total += sec.blocks.filter(b => b.type !== 'gallery').length;
     const padTop = +sd.padTop || 0;
     const present = new Set();
@@ -277,6 +290,7 @@ for (const pf of pageFrames) {
       // and layers copied in from another section or page, become new blocks cloned from their source.
       const isOwn = d.kind === 'block' && !seenIds.has(d.id) && sec.blocks.some(b => b.id === d.id);
       if (d.kind === 'block') seenIds.add(d.id);
+      if (n.visible !== false) fxJobs.push([sec, isOwn ? d.id : figId(n), fxOf(n, box)]);
       if (!isOwn) {
         if (n.visible === false) continue;
         const img = imageFillOf(n);
@@ -469,6 +483,11 @@ for (const pf of pageFrames) {
   }
   for (const fn of pending) {
     try { await fn(); } catch (e) { skipped.push(`${page.title}: ${e.message}`); }
+  }
+  // Exact Figma boxes (used by sections marked "exact" to place blocks like the Figma frame on desktop).
+  for (const [sec, id, fx] of fxJobs.splice(0)) {
+    const blk = sec.blocks.find(x => x.id === id);
+    if (blk && JSON.stringify(blk.fx) !== JSON.stringify(fx)) { blk.fx = fx; sidsAdded = true; }
   }
 
   // Sections deleted or moved in Figma. Needs at least one section frame, never touches the footer.

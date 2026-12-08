@@ -83,7 +83,7 @@ function renderBlock(b, clusterArea, opts = {}) {
   const vars = [
     `--am:${clusterArea || b.m.area}`, `--ad:${b.d.area}`, `--zm:${b.m.z}`, `--zd:${b.d.z}`,
     `--jm:${b.m.justify || "flex-start"}`, `--jd:${b.d.justify || "flex-start"}`,
-  ].join(';');
+  ].join(';') + (b.fxVars || '');
   let cls = 'sqs-block', inner = '';
   switch (b.type) {
     case 'text':
@@ -300,8 +300,13 @@ function renderSection(s, i) {
   if (gal) return renderGallery(s, gal, i);
   const vars = [`--rows-m:${s.rowsMobile}`, `--rows-d:${s.rowsDesktop}`, `--row-scale:${s.rowScale}`];
   const pad = [s.padTop && `--pt:${s.padTop}`, s.padBottom && `--pb:${s.padBottom}`].filter(Boolean);
+  // "Exact" sections (Figma-placed): on desktop every block sits where it is in the Figma frame, scaled with the width.
+  const exact = s.exact && s.fx && s.blocks.every(x => x.fx);
+  const pc = v => +(v * 100).toFixed(3) + '%';
+  for (const x of s.blocks) x.fxVars = exact ? `;--fl:${pc(x.fx.x / s.fx.w)};--ft:${pc(x.fx.y / s.fx.h)};--fw:${pc(x.fx.w / s.fx.w)};--fh:${pc(x.fx.h / s.fx.h)}${x.fx.fs ? `;--ffs:${x.fx.fs}` : ''}` : '';
+  if (exact) vars.push(`--fxw:${s.fx.w}`, `--fxar:${s.fx.w}/${s.fx.h}`);
   const bg = s.bgImage ? `<div class="sec-bg"><img src="${s.bgImage}" alt="" loading="lazy"></div>` : '';
-  return `<section class="sec h-${s.height || 'custom'}" data-theme="${s.theme || 'white'}" data-section="${i}">${bg}<div class="sec-in" style="${pad.join(';')}"><div class="fe" style="${vars.join(';')}">${renderBlocksMobileOrdered(s)}</div></div></section>`;
+  return `<section class="sec h-${s.height || 'custom'}${exact ? ' exact' : ''}" data-theme="${s.theme || 'white'}" data-section="${i}">${bg}<div class="sec-in" style="${pad.join(';')}"><div class="fe" style="${vars.join(';')}">${renderBlocksMobileOrdered(s)}</div></div></section>`;
 }
 
 const blockCss = sections => sections.flatMap(s => s.blocks.map(b => b.css || '')).join('\n')

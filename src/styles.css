@@ -197,6 +197,14 @@ main { padding-top: var(--hdr-h); }
     grid-template-columns: minmax(var(--grid-gutter), 1fr) repeat(24, minmax(0, var(--cell-max-width))) minmax(var(--grid-gutter), 1fr);
   }
 }
+/* Exact sections: desktop blocks placed from their Figma boxes (--fl/--ft/--fw/--fh), text sized from Figma (--ffs). */
+@media (min-width: 768px) {
+  .sec.exact .sec-in { padding: 0 !important; min-height: 0; }
+  .sec.exact .fe { display: block; container-type: inline-size; aspect-ratio: var(--fxar); width: 100%; max-width: calc(var(--sqs-site-max-width) * 1440 / 1353.6); margin: 0 auto; overflow: visible; }
+  .sec.exact .fe-block { position: absolute; left: var(--fl); top: var(--ft); width: var(--fw); height: var(--fh); }
+  .sec.exact .fe-block .sqs-html-content { padding: 0; }
+  .sec.exact .fe-block .sqs-html-content > * { font-size: calc(var(--ffs, 16) * 100cqw / var(--fxw)); line-height: 1.2; margin: 0; }
+}
 /* Phone layout wrappers (see mobilePlan in build.mjs): invisible on desktop, a stacked flow on phones. */
 .mcl, .mrow { display: contents; }
 @media (max-width: 767px) {
