@@ -203,7 +203,11 @@ main { padding-top: var(--hdr-h); }
   .sec.exact .fe { display: block; container-type: inline-size; aspect-ratio: var(--fxar); width: 100%; max-width: calc(var(--sqs-site-max-width) * 1440 / 1353.6); margin: 0 auto; overflow: visible; }
   .sec.exact .fe-block { position: absolute; left: var(--fl); top: var(--ft); width: var(--fw); height: var(--fh); }
   .sec.exact .fe-block .sqs-html-content { padding: 0; }
-  .sec.exact .fe-block .sqs-html-content > * { font-size: calc(var(--ffs, 16) * 100cqw / var(--fxw)); line-height: 1.2; margin: 0; }
+  /* Figma text boxes are top-aligned and a fixed-height box lets text overflow downward; line heights are the theme's (same as the plugin). */
+  .sec.exact .fe-block > .sqs-block.html-block { justify-content: flex-start; overflow: visible; }
+  .sec.exact .fe-block .sqs-html-content > * { font-size: calc(var(--ffs, 16) * 100cqw / var(--fxw)); margin: 0; }
+  /* the plugin sets paragraphSpacing 12 on every text layer */
+  .sec.exact .fe-block .sqs-html-content > * + * { margin-top: calc(12 * 100cqw / var(--fxw)); }
 }
 /* Phone layout wrappers (see mobilePlan in build.mjs): invisible on desktop, a stacked flow on phones. */
 .mcl, .mrow { display: contents; }

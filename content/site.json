@@ -156,14 +156,7 @@
             },
             "css": "#block-1ef259890a647da8c8b3 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-1ef259890a647da8c8b3 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-1ef259890a647da8c8b3 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-1ef259890a647da8c8b3 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-1ef259890a647da8c8b3 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-1ef259890a647da8c8b3 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-1ef259890a647da8c8b3 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-1ef259890a647da8c8b3 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
             "scaled": false,
-            "html": "<pre style=\"text-align: center\"><code>2026 seoyoungkong.art</code></pre>",
-            "fx": {
-              "x": 43.2,
-              "y": 54.5,
-              "w": 443.9,
-              "h": 27,
-              "fs": 18
-            }
+            "html": "<pre style=\"text-align: center\"><code>2026 seoyoungkong.art</code></pre>"
           },
           {
             "id": "3d0775dfa30e2cd01198",
@@ -182,21 +175,10 @@
             },
             "css": "#block-3d0775dfa30e2cd01198 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-3d0775dfa30e2cd01198 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-3d0775dfa30e2cd01198 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-3d0775dfa30e2cd01198 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-3d0775dfa30e2cd01198 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-3d0775dfa30e2cd01198 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-3d0775dfa30e2cd01198 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-3d0775dfa30e2cd01198 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
             "scaled": false,
-            "html": "<pre style=\"text-align:center\"><code>Connect with me: ellyk0310@gmail.com</code></pre>",
-            "fx": {
-              "x": 952.9,
-              "y": 54.5,
-              "w": 443.9,
-              "h": 27,
-              "fs": 18
-            }
+            "html": "<pre style=\"text-align:center\"><code>Connect with me: ellyk0310@gmail.com</code></pre>"
           }
         ],
-        "sid": "s0",
-        "fx": {
-          "w": 1440,
-          "h": 138.1
-        }
+        "sid": "s0"
       }
     ]
   },
@@ -651,9 +633,9 @@
               ],
               "fx": {
                 "x": 1196,
-                "y": 382,
+                "y": 378,
                 "w": 148,
-                "h": 90,
+                "h": 18,
                 "fs": 15
               }
             }
@@ -700,21 +682,10 @@
               },
               "css": "#block-33396ede832706526f96 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-33396ede832706526f96 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-33396ede832706526f96 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-33396ede832706526f96 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-33396ede832706526f96 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-33396ede832706526f96 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-33396ede832706526f96 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-33396ede832706526f96 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\" data-rte-preserve-empty=\"true\">AD Work</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 557.6,
-                "h": 187,
-                "fs": 124.2
-              }
+              "html": "<p class=\"sqsrte-large\" data-rte-preserve-empty=\"true\">AD Work</p>"
             }
           ],
-          "sid": "s0",
-          "fx": {
-            "w": 1440,
-            "h": 229.6
-          }
+          "sid": "s0"
         },
         {
           "theme": "white",
@@ -745,13 +716,7 @@
               "css": "#block-a8df8517390ba0bba192 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1090/678;\n      }\n      #block-a8df8517390ba0bba192 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-a8df8517390ba0bba192 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-a8df8517390ba0bba192 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-a8df8517390ba0bba192 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/screenshot-2026-05-10-at-6-13-10-pm-2629a41f.webp",
               "alt": "",
-              "dims": "1090x678",
-              "fx": {
-                "x": 384.4,
-                "y": 0,
-                "w": 443.9,
-                "h": 149.4
-              }
+              "dims": "1090x678"
             },
             {
               "id": "26438a6cf14e4d46bc00",
@@ -771,20 +736,10 @@
               "css": "#block-26438a6cf14e4d46bc00 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 678/678;\n      }\n      #block-26438a6cf14e4d46bc00 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-26438a6cf14e4d46bc00 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-26438a6cf14e4d46bc00 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-26438a6cf14e4d46bc00 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/untitled-design-31-4cbdc04c.webp",
               "alt": "",
-              "dims": "678x678",
-              "fx": {
-                "x": 725.5,
-                "y": 0,
-                "w": 330.1,
-                "h": 149.4
-              }
+              "dims": "678x678"
             }
           ],
-          "sid": "s1",
-          "fx": {
-            "w": 1440,
-            "h": 149.4
-          }
+          "sid": "s1"
         },
         {
           "theme": "white",
@@ -816,13 +771,7 @@
               "src": "/media/ooh-2-d0668306.webp",
               "alt": "",
               "dims": "1631x1131",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 240.6,
-                "w": 671.3,
-                "h": 510.3
-              }
+              "lightbox": "light"
             },
             {
               "id": "e03eaacdb2146cfef0d6",
@@ -843,13 +792,7 @@
               "src": "/media/ooh-3-6a25eb19.webp",
               "alt": "",
               "dims": "1542x1069",
-              "lightbox": "light",
-              "fx": {
-                "x": 725.5,
-                "y": 240.6,
-                "w": 671.3,
-                "h": 510.3
-              }
+              "lightbox": "light"
             },
             {
               "id": "112c01420cde4db218ba",
@@ -870,13 +813,7 @@
               "src": "/media/ooh-4-3f6ae9fc.webp",
               "alt": "",
               "dims": "1614x1118",
-              "lightbox": "light",
-              "fx": {
-                "x": 725.5,
-                "y": 761.9,
-                "w": 671.3,
-                "h": 510.3
-              }
+              "lightbox": "light"
             },
             {
               "id": "669845cf7439ed0ab4f2",
@@ -897,13 +834,7 @@
               "src": "/media/ooh-1-0f4eab43.webp",
               "alt": "",
               "dims": "1676x1158",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 761.9,
-                "w": 671.3,
-                "h": 510.3
-              }
+              "lightbox": "light"
             },
             {
               "id": "6ee5af61f462aa3c8225",
@@ -924,13 +855,7 @@
               "src": "/media/newyorktimesxfacetime-1-624f4312.webp",
               "alt": "",
               "dims": "1080x1350",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 1884.8,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "945fdc41b366ef09dcb6",
@@ -951,13 +876,7 @@
               "src": "/media/newyorktimesxfacetime-2-81a7bf47.webp",
               "alt": "",
               "dims": "1080x1350",
-              "lightbox": "light",
-              "fx": {
-                "x": 498.1,
-                "y": 1884.8,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "cbcb6b0cd9b9701d3eff",
@@ -978,13 +897,7 @@
               "src": "/media/newyorktimesxfacetime-3-cc9799e4.webp",
               "alt": "",
               "dims": "1080x1350",
-              "lightbox": "light",
-              "fx": {
-                "x": 952.9,
-                "y": 1884.8,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "2651dc589be6fc892e60",
@@ -1005,13 +918,7 @@
               "src": "/media/newyorktimesxfacetime-4-d2322e97.webp",
               "alt": "",
               "dims": "1920x1080",
-              "lightbox": "light",
-              "fx": {
-                "x": 384.4,
-                "y": 1283.3,
-                "w": 1012.5,
-                "h": 590.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "fcfadd25cb6b93b66054",
@@ -1032,13 +939,7 @@
               "src": "/media/social-1-e49ae8e7.webp",
               "alt": "",
               "dims": "607x1080",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 1243.2,
-                "w": 330.1,
-                "h": 670.7
-              }
+              "lightbox": "light"
             },
             {
               "id": "1bd49531ea29e6d53ab0",
@@ -1057,14 +958,7 @@
               },
               "css": "#block-1bd49531ea29e6d53ab0 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-1bd49531ea29e6d53ab0 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-1bd49531ea29e6d53ab0 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-1bd49531ea29e6d53ab0 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-1bd49531ea29e6d53ab0 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-1bd49531ea29e6d53ab0 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-1bd49531ea29e6d53ab0 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-1bd49531ea29e6d53ab0 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
               "id": "341dbbd2f7658f98980b",
@@ -1083,14 +977,7 @@
               },
               "css": "#block-341dbbd2f7658f98980b {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-341dbbd2f7658f98980b .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-341dbbd2f7658f98980b {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-341dbbd2f7658f98980b {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-341dbbd2f7658f98980b {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-341dbbd2f7658f98980b {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-341dbbd2f7658f98980b {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-341dbbd2f7658f98980b .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong and Anna Sink</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 80.2,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong and Anna Sink</p>"
             },
             {
               "id": "a5478f2c89ca09a93b79",
@@ -1109,14 +996,7 @@
               },
               "css": "#block-a5478f2c89ca09a93b79 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-a5478f2c89ca09a93b79 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-a5478f2c89ca09a93b79 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-a5478f2c89ca09a93b79 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-a5478f2c89ca09a93b79 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-a5478f2c89ca09a93b79 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-a5478f2c89ca09a93b79 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-a5478f2c89ca09a93b79 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 120.3,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>"
             },
             {
               "id": "1827a06220d7cf73a730",
@@ -1135,21 +1015,10 @@
               },
               "css": "#block-1827a06220d7cf73a730 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-1827a06220d7cf73a730 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-1827a06220d7cf73a730 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-1827a06220d7cf73a730 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-1827a06220d7cf73a730 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-1827a06220d7cf73a730 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-1827a06220d7cf73a730 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-1827a06220d7cf73a730 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">With the current state of the world, where more people live farther apart yet are connected by technology, we sometimes forget about those who really matter. However, even if we remember to call, especially our parents, what do we even talk about? Give yourself a reason to call by gamifying the connection. (Yes, it’s true, we made the integration.)</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 160.4,
-                "w": 1353.6,
-                "h": 81,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\">With the current state of the world, where more people live farther apart yet are connected by technology, we sometimes forget about those who really matter. However, even if we remember to call, especially our parents, what do we even talk about? Give yourself a reason to call by gamifying the connection. (Yes, it’s true, we made the integration.)</p>"
             }
           ],
-          "sid": "s2",
-          "fx": {
-            "w": 1440,
-            "h": 2515.5
-          }
+          "sid": "s2"
         },
         {
           "theme": "black",
@@ -1180,13 +1049,7 @@
               "css": "#block-88a7cd6228a4365e90d2 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/581;\n      }\n      #block-88a7cd6228a4365e90d2 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-88a7cd6228a4365e90d2 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-88a7cd6228a4365e90d2 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-88a7cd6228a4365e90d2 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/untitled-design-32-ea06c708.webp",
               "alt": "",
-              "dims": "1920x581",
-              "fx": {
-                "x": 554.9,
-                "y": 40.1,
-                "w": 273.3,
-                "h": 69.2
-              }
+              "dims": "1920x581"
             },
             {
               "id": "9261a6d54d09d0ef36e7",
@@ -1206,20 +1069,10 @@
               "css": "#block-9261a6d54d09d0ef36e7 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 354/630;\n      }\n      #block-9261a6d54d09d0ef36e7 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-9261a6d54d09d0ef36e7 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-9261a6d54d09d0ef36e7 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-9261a6d54d09d0ef36e7 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/2024-aaa-addy-flat-award-897x1024-eb1deac8.webp",
               "alt": "",
-              "dims": "354x630",
-              "fx": {
-                "x": 782.4,
-                "y": 0,
-                "w": 159.6,
-                "h": 149.4
-              }
+              "dims": "354x630"
             }
           ],
-          "sid": "s3",
-          "fx": {
-            "w": 1440,
-            "h": 149.4
-          }
+          "sid": "s3"
         },
         {
           "theme": "black",
@@ -1251,13 +1104,7 @@
               "src": "/media/screenshot-2025-11-19-at-7-59-21-pm-729bf591.webp",
               "alt": "",
               "dims": "889x1144",
-              "lightbox": "light",
-              "fx": {
-                "x": 498.1,
-                "y": 200.5,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "12ae17edae8cd93e8db4",
@@ -1278,13 +1125,7 @@
               "src": "/media/screenshot-2025-11-19-at-7-54-34-pm-d0f53573.webp",
               "alt": "",
               "dims": "890x1146",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 200.5,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "de5e4e86dd384696679f",
@@ -1305,13 +1146,7 @@
               "src": "/media/screenshot-2025-11-19-at-10-01-25-pm-ad219bf2.webp",
               "alt": "",
               "dims": "876x1138",
-              "lightbox": "light",
-              "fx": {
-                "x": 952.9,
-                "y": 200.5,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "976fd1ebff00d77c9f3a",
@@ -1330,14 +1165,7 @@
               },
               "css": "#block-976fd1ebff00d77c9f3a {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-976fd1ebff00d77c9f3a .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-976fd1ebff00d77c9f3a {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-976fd1ebff00d77c9f3a {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-976fd1ebff00d77c9f3a {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-976fd1ebff00d77c9f3a {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-976fd1ebff00d77c9f3a {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-976fd1ebff00d77c9f3a .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 0,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
               "id": "4eedc357e522a1d0a253",
@@ -1356,14 +1184,7 @@
               },
               "css": "#block-4eedc357e522a1d0a253 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-4eedc357e522a1d0a253 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-4eedc357e522a1d0a253 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-4eedc357e522a1d0a253 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-4eedc357e522a1d0a253 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-4eedc357e522a1d0a253 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-4eedc357e522a1d0a253 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-4eedc357e522a1d0a253 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong and Rasa Ghaffaripour</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong and Rasa Ghaffaripour</p>"
             },
             {
               "id": "1f6562e3c25f93960445",
@@ -1382,14 +1203,7 @@
               },
               "css": "#block-1f6562e3c25f93960445 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-1f6562e3c25f93960445 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-1f6562e3c25f93960445 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-1f6562e3c25f93960445 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-1f6562e3c25f93960445 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-1f6562e3c25f93960445 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-1f6562e3c25f93960445 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-1f6562e3c25f93960445 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 80.2,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>"
             },
             {
               "id": "e15cf03606ec1d2dd9de",
@@ -1408,21 +1222,10 @@
               },
               "css": "#block-e15cf03606ec1d2dd9de {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-e15cf03606ec1d2dd9de .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-e15cf03606ec1d2dd9de {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-e15cf03606ec1d2dd9de {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-e15cf03606ec1d2dd9de {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-e15cf03606ec1d2dd9de {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-e15cf03606ec1d2dd9de {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-e15cf03606ec1d2dd9de .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--white\">Whether we intend to or not, taking on any endurance sport will oftentimes leave us working hard alone. Working out will always be difficult, but having a community to fall back on makes it easier.</span></p>",
-              "fx": {
-                "x": 43.2,
-                "y": 120.3,
-                "w": 1353.6,
-                "h": 54,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--white\">Whether we intend to or not, taking on any endurance sport will oftentimes leave us working hard alone. Working out will always be difficult, but having a community to fall back on makes it easier.</span></p>"
             }
           ],
-          "sid": "s4",
-          "fx": {
-            "w": 1440,
-            "h": 831.2
-          }
+          "sid": "s4"
         },
         {
           "theme": "white",
@@ -1453,20 +1256,10 @@
               "css": "#block-5d99f4feb728f71688a1 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 2453/1409;\n      }\n      #block-5d99f4feb728f71688a1 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-5d99f4feb728f71688a1 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-5d99f4feb728f71688a1 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-5d99f4feb728f71688a1 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/screenshot-2026-05-12-at-1-57-58-am-2d7e0c16.webp",
               "alt": "",
-              "dims": "2453x1409",
-              "fx": {
-                "x": 554.9,
-                "y": 40.1,
-                "w": 330.1,
-                "h": 149.4
-              }
+              "dims": "2453x1409"
             }
           ],
-          "sid": "s5",
-          "fx": {
-            "w": 1440,
-            "h": 229.6
-          }
+          "sid": "s5"
         },
         {
           "theme": "white",
@@ -1497,13 +1290,7 @@
               "url": "https://www.canva.com/design/DAHH_cZmuM0/JOOkWJMDnZHrpQhSeTKkBg/view?embed&meta",
               "ratio": 56.25,
               "poster": "/media/canva-DAHH_cZmuM0-poster.webp",
-              "posterFor": "https://www.canva.com/design/DAHH_cZmuM0/JOOkWJMDnZHrpQhSeTKkBg/view?embed&meta",
-              "fx": {
-                "x": 43.2,
-                "y": 521.3,
-                "w": 1353.6,
-                "h": 791
-              }
+              "posterFor": "https://www.canva.com/design/DAHH_cZmuM0/JOOkWJMDnZHrpQhSeTKkBg/view?embed&meta"
             },
             {
               "id": "b5f411dcd100a1031ee1",
@@ -1526,12 +1313,6 @@
                 "id": "e8ab3169-04fa-4af3-91a2-9fbdd27362e4",
                 "aspect": 1.7777777777777777,
                 "duration": 35.083333
-              },
-              "fx": {
-                "x": 43.2,
-                "y": 240.6,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -1555,12 +1336,6 @@
                 "id": "7b0a8b67-c943-4d5f-9b42-dec5047ffed4",
                 "aspect": 1.7777777777777777,
                 "duration": 30.708333
-              },
-              "fx": {
-                "x": 498.1,
-                "y": 240.6,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -1584,12 +1359,6 @@
                 "id": "a36c26ec-83b1-4ca0-8632-0a18248d2185",
                 "aspect": 1.7777777777777777,
                 "duration": 36.208333
-              },
-              "fx": {
-                "x": 952.9,
-                "y": 240.6,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -1609,14 +1378,7 @@
               },
               "css": "#block-d086af983bbdfca5f2c4 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d086af983bbdfca5f2c4 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d086af983bbdfca5f2c4 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d086af983bbdfca5f2c4 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d086af983bbdfca5f2c4 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d086af983bbdfca5f2c4 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d086af983bbdfca5f2c4 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d086af983bbdfca5f2c4 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 0,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
               "id": "053350d9d72a2a8a201e",
@@ -1635,14 +1397,7 @@
               },
               "css": "#block-053350d9d72a2a8a201e {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-053350d9d72a2a8a201e .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-053350d9d72a2a8a201e {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-053350d9d72a2a8a201e {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-053350d9d72a2a8a201e {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-053350d9d72a2a8a201e {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-053350d9d72a2a8a201e {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-053350d9d72a2a8a201e .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong, Grace Xu, and Laila Dieye | CW: Jessica Mansur</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong, Grace Xu, and Laila Dieye | CW: Jessica Mansur</p>"
             },
             {
               "id": "2074a7f448e2e47d64a9",
@@ -1661,14 +1416,7 @@
               },
               "css": "#block-2074a7f448e2e47d64a9 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-2074a7f448e2e47d64a9 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-2074a7f448e2e47d64a9 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-2074a7f448e2e47d64a9 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-2074a7f448e2e47d64a9 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-2074a7f448e2e47d64a9 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-2074a7f448e2e47d64a9 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-2074a7f448e2e47d64a9 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 80.2,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>"
             },
             {
               "id": "96cc9cf2f8a47b730bbb",
@@ -1687,21 +1435,10 @@
               },
               "css": "#block-96cc9cf2f8a47b730bbb {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-96cc9cf2f8a47b730bbb .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-96cc9cf2f8a47b730bbb {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-96cc9cf2f8a47b730bbb {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-96cc9cf2f8a47b730bbb {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-96cc9cf2f8a47b730bbb {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-96cc9cf2f8a47b730bbb {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-96cc9cf2f8a47b730bbb .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">Owning a cat introduces a kind of psychological chaos, where their unpredictable behavior makes owners overanalyze, question everything, and ultimately change their own behavior to keep the peace. So we reframed cat ownership for what it really feels like: a one-sided, slightly toxic relationship. But maybe it’s all in your head?</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 120.3,
-                "w": 1353.6,
-                "h": 81,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\">Owning a cat introduces a kind of psychological chaos, where their unpredictable behavior makes owners overanalyze, question everything, and ultimately change their own behavior to keep the peace. So we reframed cat ownership for what it really feels like: a one-sided, slightly toxic relationship. But maybe it’s all in your head?</p>"
             }
           ],
-          "sid": "s6",
-          "fx": {
-            "w": 1440,
-            "h": 1312.4
-          }
+          "sid": "s6"
         },
         {
           "theme": "black",
@@ -1732,13 +1469,7 @@
               "css": "#block-yui_3_17_2_1_1764485881967_7547 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 2500/947;\n      }\n      #block-yui_3_17_2_1_1764485881967_7547 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_7547 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_7547 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-yui_3_17_2_1_1764485881967_7547 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/untitled-design-35-ca881eb1.webp",
               "alt": "",
-              "dims": "2500x947",
-              "fx": {
-                "x": 498.1,
-                "y": 40.1,
-                "w": 330.1,
-                "h": 149.4
-              }
+              "dims": "2500x947"
             },
             {
               "id": "3c22989465e98f59906d",
@@ -1758,20 +1489,10 @@
               "css": "#block-3c22989465e98f59906d {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 929/929;\n      }\n      #block-3c22989465e98f59906d .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-3c22989465e98f59906d .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-3c22989465e98f59906d .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-3c22989465e98f59906d {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/untitled-design-34-fc2718f2.webp",
               "alt": "",
-              "dims": "929x929",
-              "fx": {
-                "x": 782.4,
-                "y": 40.1,
-                "w": 273.3,
-                "h": 149.4
-              }
+              "dims": "929x929"
             }
           ],
-          "sid": "s7",
-          "fx": {
-            "w": 1440,
-            "h": 269.7
-          }
+          "sid": "s7"
         },
         {
           "theme": "black-bold",
@@ -1803,13 +1524,7 @@
               "src": "/media/compressedimage-1-ac4da443.webp",
               "alt": "",
               "dims": "5400x7200",
-              "lightbox": "light",
-              "fx": {
-                "x": 384.4,
-                "y": 200.5,
-                "w": 330.1,
-                "h": 470.2
-              }
+              "lightbox": "light"
             },
             {
               "id": "3414f01456a5aa2122e7",
@@ -1830,13 +1545,7 @@
               "src": "/media/compressedimage-d613e850.webp",
               "alt": "",
               "dims": "5400x7200",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 200.5,
-                "w": 330.1,
-                "h": 470.2
-              }
+              "lightbox": "light"
             },
             {
               "id": "8f82bcbae2edfe743bfc",
@@ -1857,13 +1566,7 @@
               "src": "/media/compressedimage-2-99930b88.webp",
               "alt": "",
               "dims": "5400x7200",
-              "lightbox": "light",
-              "fx": {
-                "x": 725.5,
-                "y": 200.5,
-                "w": 330.1,
-                "h": 470.2
-              }
+              "lightbox": "light"
             },
             {
               "id": "1a075985671769b6003a",
@@ -1884,13 +1587,7 @@
               "src": "/media/untitled-design-29-42b1a541.webp",
               "alt": "",
               "dims": "2268x756",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 681.7,
-                "w": 1353.6,
-                "h": 470.2
-              }
+              "lightbox": "light"
             },
             {
               "id": "75c987bb9f95314a9dc7",
@@ -1911,13 +1608,7 @@
               "src": "/media/compressedimage-3-c1d097a8.webp",
               "alt": "",
               "dims": "5400x7200",
-              "lightbox": "light",
-              "fx": {
-                "x": 1066.7,
-                "y": 200.5,
-                "w": 330.1,
-                "h": 470.2
-              }
+              "lightbox": "light"
             },
             {
               "id": "3e46d145513052115627",
@@ -1936,14 +1627,7 @@
               },
               "css": "#block-3e46d145513052115627 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-3e46d145513052115627 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-3e46d145513052115627 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-3e46d145513052115627 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-3e46d145513052115627 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-3e46d145513052115627 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-3e46d145513052115627 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-3e46d145513052115627 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 0,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
               "id": "032fe5996e6b8d7341d2",
@@ -1962,14 +1646,7 @@
               },
               "css": "#block-032fe5996e6b8d7341d2 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-032fe5996e6b8d7341d2 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-032fe5996e6b8d7341d2 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-032fe5996e6b8d7341d2 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-032fe5996e6b8d7341d2 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-032fe5996e6b8d7341d2 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-032fe5996e6b8d7341d2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-032fe5996e6b8d7341d2 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong | CW: Siddhaarth Mayekar</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong | CW: Siddhaarth Mayekar</p>"
             },
             {
               "id": "eb30608ac19364e2ebf4",
@@ -1988,14 +1665,7 @@
               },
               "css": "#block-eb30608ac19364e2ebf4 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-eb30608ac19364e2ebf4 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-eb30608ac19364e2ebf4 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-eb30608ac19364e2ebf4 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-eb30608ac19364e2ebf4 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-eb30608ac19364e2ebf4 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-eb30608ac19364e2ebf4 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-eb30608ac19364e2ebf4 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 80.2,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>"
             },
             {
               "id": "78c0a835ce27a4cbbabc",
@@ -2014,21 +1684,10 @@
               },
               "css": "#block-78c0a835ce27a4cbbabc {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-78c0a835ce27a4cbbabc .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-78c0a835ce27a4cbbabc {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-78c0a835ce27a4cbbabc {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-78c0a835ce27a4cbbabc {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-78c0a835ce27a4cbbabc {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-78c0a835ce27a4cbbabc {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-78c0a835ce27a4cbbabc .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\"><strong>Sometimes you need a break, a break from everything, a break to hide away from the rest of the world, where no one will find you. The Great Basin National Park is tucked away where no one visits. Lose yourself amongst the caves, trees, and stars.</strong></p>",
-              "fx": {
-                "x": 43.2,
-                "y": 120.3,
-                "w": 1353.6,
-                "h": 54,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\"><strong>Sometimes you need a break, a break from everything, a break to hide away from the rest of the world, where no one will find you. The Great Basin National Park is tucked away where no one visits. Lose yourself amongst the caves, trees, and stars.</strong></p>"
             }
           ],
-          "sid": "s8",
-          "fx": {
-            "w": 1440,
-            "h": 1192.1
-          }
+          "sid": "s8"
         },
         {
           "theme": "white",
@@ -2059,13 +1718,7 @@
               "css": "#block-0852acf73cebed2b13d8 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 966/423;\n      }\n      #block-0852acf73cebed2b13d8 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-0852acf73cebed2b13d8 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-0852acf73cebed2b13d8 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-0852acf73cebed2b13d8 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/screenshot-2025-11-30-at-1-17-45-am-df54e157.webp",
               "alt": "",
-              "dims": "966x423",
-              "fx": {
-                "x": 612,
-                "y": 31.7,
-                "w": 216.4,
-                "h": 149.4
-              }
+              "dims": "966x423"
             },
             {
               "id": "186ee0fe7c34ba661c05",
@@ -2085,20 +1738,10 @@
               "css": "#block-186ee0fe7c34ba661c05 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 2500/495;\n      }\n      #block-186ee0fe7c34ba661c05 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-186ee0fe7c34ba661c05 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-186ee0fe7c34ba661c05 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-186ee0fe7c34ba661c05 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/untitled-design-36-2b2ce523.webp",
               "alt": "",
-              "dims": "2500x495",
-              "fx": {
-                "x": 612,
-                "y": 152,
-                "w": 216.4,
-                "h": 69.2
-              }
+              "dims": "2500x495"
             }
           ],
-          "sid": "s11",
-          "fx": {
-            "w": 1440,
-            "h": 222
-          }
+          "sid": "s11"
         },
         {
           "theme": "white",
@@ -2130,13 +1773,7 @@
               "src": "/media/ninja-crispi-campaign-2-5a5ce195.webp",
               "alt": "",
               "dims": "5400x7200",
-              "lightbox": "dark",
-              "fx": {
-                "x": 43.2,
-                "y": 240.6,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "dark"
             },
             {
               "id": "956bd28f0efaa93f21ef",
@@ -2157,13 +1794,7 @@
               "src": "/media/ninja-crispi-campaign-3-478287aa.webp",
               "alt": "",
               "dims": "5400x7200",
-              "lightbox": "dark",
-              "fx": {
-                "x": 498.1,
-                "y": 240.6,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "dark"
             },
             {
               "id": "31206b036f00f1843082",
@@ -2184,13 +1815,7 @@
               "src": "/media/ninja-crispi-campaign-1-4a1ae0e4.webp",
               "alt": "",
               "dims": "5400x7200",
-              "lightbox": "dark",
-              "fx": {
-                "x": 952.9,
-                "y": 240.6,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "dark"
             },
             {
               "id": "c4d5ce7736da3d9af473",
@@ -2209,14 +1834,7 @@
               },
               "css": "#block-c4d5ce7736da3d9af473 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-c4d5ce7736da3d9af473 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-c4d5ce7736da3d9af473 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-c4d5ce7736da3d9af473 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-c4d5ce7736da3d9af473 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-c4d5ce7736da3d9af473 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-c4d5ce7736da3d9af473 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-c4d5ce7736da3d9af473 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 0,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
               "id": "2458ce1d716fcc2976a3",
@@ -2235,14 +1853,7 @@
               },
               "css": "#block-2458ce1d716fcc2976a3 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-2458ce1d716fcc2976a3 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-2458ce1d716fcc2976a3 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-2458ce1d716fcc2976a3 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-2458ce1d716fcc2976a3 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-2458ce1d716fcc2976a3 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-2458ce1d716fcc2976a3 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-2458ce1d716fcc2976a3 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong | CW: Amanda (Mandy) Sierra</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p data-rte-preserve-empty=\"true\">AD: Seoyoung (Elly) Kong | CW: Amanda (Mandy) Sierra</p>"
             },
             {
               "id": "7f7ad9aeff6ef8931b73",
@@ -2261,14 +1872,7 @@
               },
               "css": "#block-7f7ad9aeff6ef8931b73 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-7f7ad9aeff6ef8931b73 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-7f7ad9aeff6ef8931b73 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-7f7ad9aeff6ef8931b73 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-7f7ad9aeff6ef8931b73 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-7f7ad9aeff6ef8931b73 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-7f7ad9aeff6ef8931b73 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-7f7ad9aeff6ef8931b73 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 80.2,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Insight</span></h3>"
             },
             {
               "id": "2d27b7cb7eb501c239c0",
@@ -2287,21 +1891,10 @@
               },
               "css": "#block-2d27b7cb7eb501c239c0 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-2d27b7cb7eb501c239c0 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-2d27b7cb7eb501c239c0 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-2d27b7cb7eb501c239c0 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-2d27b7cb7eb501c239c0 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-2d27b7cb7eb501c239c0 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-2d27b7cb7eb501c239c0 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-2d27b7cb7eb501c239c0 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p>Sometimes, it feels like nothing ever goes your way. But with the Ninja Crispi, your meals never miss a beat. Food should be reliable, the certainty you can count on when nothing else seems to go as planned. Because some days, it’s not about getting everything right, but knowing at least one thing will be.</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 120.3,
-                "w": 1353.6,
-                "h": 54,
-                "fs": 18
-              }
+              "html": "<p>Sometimes, it feels like nothing ever goes your way. But with the Ninja Crispi, your meals never miss a beat. Food should be reliable, the certainty you can count on when nothing else seems to go as planned. Because some days, it’s not about getting everything right, but knowing at least one thing will be.</p>"
             }
           ],
-          "sid": "s12",
-          "fx": {
-            "w": 1440,
-            "h": 871.3
-          }
+          "sid": "s12"
         },
         {
           "theme": "black",
@@ -2331,14 +1924,7 @@
               },
               "css": "#block-52920525f8e935673b5d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-52920525f8e935673b5d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-52920525f8e935673b5d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-52920525f8e935673b5d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-52920525f8e935673b5d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-52920525f8e935673b5d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-52920525f8e935673b5d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-52920525f8e935673b5d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h1>Set Experience</h1>",
-              "fx": {
-                "x": 43.2,
-                "y": 35.3,
-                "w": 785,
-                "h": 74,
-                "fs": 69.8
-              }
+              "html": "<h1>Set Experience</h1>"
             },
             {
               "id": "yui_3_17_2_1_1764485881967_9841",
@@ -2358,20 +1944,10 @@
               "css": "#block-yui_3_17_2_1_1764485881967_9841 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1080;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_9841 .js-content-mode-element-system_desktop {\n        display: block;\n      }",
               "src": "/media/untitled-design-2-2ea7025c.webp",
               "alt": "",
-              "dims": "1920x1080",
-              "fx": {
-                "x": 554.9,
-                "y": 160.4,
-                "w": 330.1,
-                "h": 149.4
-              }
+              "dims": "1920x1080"
             }
           ],
-          "sid": "s15",
-          "fx": {
-            "w": 1440,
-            "h": 309.8
-          }
+          "sid": "s15"
         },
         {
           "theme": "black",
@@ -2405,12 +1981,6 @@
                 "id": "b9e46119-c99e-470e-ba10-16de0e00a3de",
                 "aspect": 1.7833333333333334,
                 "duration": 16.5
-              },
-              "fx": {
-                "x": 43.2,
-                "y": 120.3,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -2434,12 +2004,6 @@
                 "id": "148240f1-7901-44d6-86aa-c55bd5569995",
                 "aspect": 1.7796296296296297,
                 "duration": 14.733333
-              },
-              "fx": {
-                "x": 498.1,
-                "y": 120.3,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -2463,12 +2027,6 @@
                 "id": "d2dfc53a-57c0-47f7-8b93-74ac5b7423d7",
                 "aspect": 1.7814814814814814,
                 "duration": 15.833333
-              },
-              "fx": {
-                "x": 952.9,
-                "y": 120.3,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -2488,14 +2046,7 @@
               },
               "css": "#block-55eee1582bfeffae0937 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-55eee1582bfeffae0937 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-55eee1582bfeffae0937 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-55eee1582bfeffae0937 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-55eee1582bfeffae0937 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-55eee1582bfeffae0937 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
               "id": "b83886b0de7427d03dcf",
@@ -2514,21 +2065,10 @@
               },
               "css": "#block-b83886b0de7427d03dcf {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b83886b0de7427d03dcf .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b83886b0de7427d03dcf {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b83886b0de7427d03dcf {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b83886b0de7427d03dcf {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b83886b0de7427d03dcf .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p>Pre-Production Assistant and Storyboard Artist : Seoyoung (Elly) Kong | Director: Scott Rice</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 80.2,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p>Pre-Production Assistant and Storyboard Artist : Seoyoung (Elly) Kong | Director: Scott Rice</p>"
             }
           ],
-          "sid": "s16",
-          "fx": {
-            "w": 1440,
-            "h": 390
-          }
+          "sid": "s16"
         },
         {
           "theme": "black",
@@ -2559,20 +2099,10 @@
               "css": "#block-yui_3_17_2_1_1764485881967_10453 {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1146/644;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-yui_3_17_2_1_1764485881967_10453 .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-yui_3_17_2_1_1764485881967_10453 {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/screenshot-2025-11-30-at-1-30-42-am-1f3cd859.webp",
               "alt": "",
-              "dims": "1146x644",
-              "fx": {
-                "x": 554.9,
-                "y": 40.1,
-                "w": 330.1,
-                "h": 149.4
-              }
+              "dims": "1146x644"
             }
           ],
-          "sid": "s18",
-          "fx": {
-            "w": 1440,
-            "h": 229.6
-          }
+          "sid": "s18"
         },
         {
           "theme": "black",
@@ -2606,12 +2136,6 @@
                 "id": "5620e4bd-ecf5-4610-9fd9-29b87d946857",
                 "aspect": 1.7777777777777777,
                 "duration": 17.142125
-              },
-              "fx": {
-                "x": 43.2,
-                "y": 120.3,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -2635,12 +2159,6 @@
                 "id": "02a00ff1-d115-438a-ae86-23bb28e3bde5",
                 "aspect": 1.7777777777777777,
                 "duration": 17.142125
-              },
-              "fx": {
-                "x": 498.1,
-                "y": 120.3,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -2664,12 +2182,6 @@
                 "id": "a2e09af6-1713-4304-ae36-2f6479b7d1d4",
                 "aspect": 1.7777777777777777,
                 "duration": 17.142125
-              },
-              "fx": {
-                "x": 952.9,
-                "y": 120.3,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -2689,14 +2201,7 @@
               },
               "css": "#block-af91619ea11701d26a62 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-af91619ea11701d26a62 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-af91619ea11701d26a62 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-af91619ea11701d26a62 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-af91619ea11701d26a62 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-af91619ea11701d26a62 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-af91619ea11701d26a62 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 0,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
               "id": "d0e68a049ae13e0e5809",
@@ -2715,21 +2220,10 @@
               },
               "css": "#block-d0e68a049ae13e0e5809 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d0e68a049ae13e0e5809 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d0e68a049ae13e0e5809 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d0e68a049ae13e0e5809 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d0e68a049ae13e0e5809 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d0e68a049ae13e0e5809 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p>Pre-Production and On-Set Production Assistant / Pitch Designer : Seoyoung (Elly) Kong | Director: Scott Rice</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p>Pre-Production and On-Set Production Assistant / Pitch Designer : Seoyoung (Elly) Kong | Director: Scott Rice</p>"
             }
           ],
-          "sid": "s19",
-          "fx": {
-            "w": 1440,
-            "h": 422
-          }
+          "sid": "s19"
         }
       ]
     },
@@ -2766,21 +2260,10 @@
               },
               "css": "#block-9d4b95c710bc04fc391d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-9d4b95c710bc04fc391d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-9d4b95c710bc04fc391d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-9d4b95c710bc04fc391d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-9d4b95c710bc04fc391d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-9d4b95c710bc04fc391d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-9d4b95c710bc04fc391d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-9d4b95c710bc04fc391d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\">Art</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 216.4,
-                "h": 187,
-                "fs": 124.2
-              }
+              "html": "<p class=\"sqsrte-large\">Art</p>"
             }
           ],
-          "sid": "s0",
-          "fx": {
-            "w": 1440,
-            "h": 229.6
-          }
+          "sid": "s0"
         },
         {
           "theme": "white",
@@ -2817,13 +2300,7 @@
                 20,
                 20,
                 20
-              ],
-              "fx": {
-                "x": 43.2,
-                "y": 0,
-                "w": 1353.6,
-                "h": 3237.3
-              }
+              ]
             },
             {
               "id": "78b765b37129390ef4f8",
@@ -2842,14 +2319,7 @@
               },
               "css": "#block-78b765b37129390ef4f8 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-78b765b37129390ef4f8 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-78b765b37129390ef4f8 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-78b765b37129390ef4f8 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-78b765b37129390ef4f8 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-78b765b37129390ef4f8 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-78b765b37129390ef4f8 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-78b765b37129390ef4f8 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--white\">Photography</span></p>",
-              "fx": {
-                "x": 100.1,
-                "y": 80.2,
-                "w": 330.1,
-                "h": 79,
-                "fs": 52.1
-              }
+              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--white\">Photography</span></p>"
             },
             {
               "id": "219827925781ae720c45",
@@ -2870,13 +2340,7 @@
               "src": "/media/color-4-2-1-4f8e8b44.webp",
               "alt": "",
               "dims": "5664x3982",
-              "lightbox": "dark",
-              "fx": {
-                "x": 498.1,
-                "y": 80.2,
-                "w": 841.9,
-                "h": 670.7
-              }
+              "lightbox": "dark"
             },
             {
               "id": "f460a6567bf5b0b67c5f",
@@ -2897,13 +2361,7 @@
               "src": "/media/minimal-photography-final-1-1203326b.webp",
               "alt": "",
               "dims": "4050x6900",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 320.8,
-                "w": 387,
-                "h": 630.6
-              }
+              "lightbox": "dark"
             },
             {
               "id": "c9cf1cb8c62d229075f1",
@@ -2924,13 +2382,7 @@
               "src": "/media/20230908-201229-edited-5c0388b5.webp",
               "alt": "",
               "dims": "3000x959",
-              "lightbox": "dark",
-              "fx": {
-                "x": 498.1,
-                "y": 721.8,
-                "w": 841.9,
-                "h": 309.8
-              }
+              "lightbox": "dark"
             },
             {
               "id": "ea54fc4f4f783a76a61d",
@@ -2951,13 +2403,7 @@
               "src": "/media/20230906-191004-edited-32421f22.webp",
               "alt": "",
               "dims": "2250x3000",
-              "lightbox": "dark",
-              "fx": {
-                "x": 952.9,
-                "y": 1042.7,
-                "w": 387,
-                "h": 550.4
-              }
+              "lightbox": "dark"
             },
             {
               "id": "29e1457f6ab2234bc615",
@@ -2978,13 +2424,7 @@
               "src": "/media/20230831-072236-20d62e7c.webp",
               "alt": "",
               "dims": "2704x3362",
-              "lightbox": "dark",
-              "fx": {
-                "x": 498.1,
-                "y": 1042.7,
-                "w": 443.9,
-                "h": 550.4
-              }
+              "lightbox": "dark"
             },
             {
               "id": "a59c6ccdabdc44a88fbd",
@@ -3005,13 +2445,7 @@
               "src": "/media/img-8861-387bd376.webp",
               "alt": "",
               "dims": "4640x6960",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 962.5,
-                "w": 387,
-                "h": 590.5
-              }
+              "lightbox": "dark"
             },
             {
               "id": "f5b95c890f96b555ffbf",
@@ -3032,13 +2466,7 @@
               "src": "/media/img-1955-22a9b0fe.webp",
               "alt": "",
               "dims": "6960x4640",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 1604.1,
-                "w": 614.4,
-                "h": 430.1
-              }
+              "lightbox": "dark"
             },
             {
               "id": "d5a91a56fee777bc862a",
@@ -3059,13 +2487,7 @@
               "src": "/media/img-8179-498150f6.webp",
               "alt": "",
               "dims": "6960x4640",
-              "lightbox": "dark",
-              "fx": {
-                "x": 725.5,
-                "y": 1604.1,
-                "w": 614.4,
-                "h": 430.1
-              }
+              "lightbox": "dark"
             },
             {
               "id": "03a07d5401bbc87b98e2",
@@ -3086,13 +2508,7 @@
               "src": "/media/20231124-161316-507f4dd1.webp",
               "alt": "",
               "dims": "3813x2084",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 2045.2,
-                "w": 898.7,
-                "h": 510.3
-              }
+              "lightbox": "dark"
             },
             {
               "id": "b73a17e1f97f76b838cf",
@@ -3113,13 +2529,7 @@
               "src": "/media/img-8834-a587f2a3.webp",
               "alt": "",
               "dims": "2040x1667",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 2566.6,
-                "w": 671.3,
-                "h": 550.4
-              }
+              "lightbox": "dark"
             },
             {
               "id": "c24600885dc3c16ea2c2",
@@ -3140,13 +2550,7 @@
               "src": "/media/img-8822-2e13515c.webp",
               "alt": "",
               "dims": "2205x3371",
-              "lightbox": "dark",
-              "fx": {
-                "x": 1009.8,
-                "y": 2045.2,
-                "w": 330.1,
-                "h": 510.3
-              }
+              "lightbox": "dark"
             },
             {
               "id": "9eecbf7b438e37276a1e",
@@ -3167,20 +2571,10 @@
               "src": "/media/20230905-230450-edited-86cfda48.webp",
               "alt": "",
               "dims": "2250x3000",
-              "lightbox": "dark",
-              "fx": {
-                "x": 782.4,
-                "y": 2566.6,
-                "w": 557.6,
-                "h": 590.5
-              }
+              "lightbox": "dark"
             }
           ],
-          "sid": "s1",
-          "fx": {
-            "w": 1440,
-            "h": 3237.3
-          }
+          "sid": "s1"
         },
         {
           "theme": "white",
@@ -3210,13 +2604,7 @@
               "src": "/media/sy-series-4-2-9903b6c7.webp",
               "alt": "",
               "dims": "3514x2324",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 456,
-                "w": 785,
-                "h": 510.3
-              }
+              "lightbox": "light"
             },
             {
               "id": "a5db17c2c5ad2d6051d7",
@@ -3235,14 +2623,7 @@
               },
               "css": "#block-a5db17c2c5ad2d6051d7 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-a5db17c2c5ad2d6051d7 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-a5db17c2c5ad2d6051d7 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-a5db17c2c5ad2d6051d7 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-a5db17c2c5ad2d6051d7 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-a5db17c2c5ad2d6051d7 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-a5db17c2c5ad2d6051d7 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-a5db17c2c5ad2d6051d7 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Watercolor</span></p><p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Storybook </span></p>",
-              "fx": {
-                "x": 43.2,
-                "y": 95,
-                "w": 387,
-                "h": 175,
-                "fs": 54.3
-              }
+              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Watercolor</span></p><p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Storybook </span></p>"
             },
             {
               "id": "5d9275b23805fbc36cca",
@@ -3263,13 +2644,7 @@
               "src": "/media/sy-series-02-f37b30cc.webp",
               "alt": "",
               "dims": "2348x3592",
-              "lightbox": "light",
-              "fx": {
-                "x": 839.2,
-                "y": 95,
-                "w": 557.6,
-                "h": 871.3
-              }
+              "lightbox": "light"
             },
             {
               "id": "691bfb7468544e744024",
@@ -3290,13 +2665,7 @@
               "src": "/media/sy-series-03-62af75a9.webp",
               "alt": "",
               "dims": "3424x2335",
-              "lightbox": "light",
-              "fx": {
-                "x": 43.2,
-                "y": 977.3,
-                "w": 671.3,
-                "h": 470.2
-              }
+              "lightbox": "light"
             },
             {
               "id": "898c7d553a47477ffe49",
@@ -3317,20 +2686,10 @@
               "src": "/media/sy-series-04-506071bc.webp",
               "alt": "",
               "dims": "3586x2387",
-              "lightbox": "light",
-              "fx": {
-                "x": 725.5,
-                "y": 977.3,
-                "w": 671.3,
-                "h": 470.2
-              }
+              "lightbox": "light"
             }
           ],
-          "sid": "s4",
-          "fx": {
-            "w": 1440,
-            "h": 1542.6
-          }
+          "sid": "s4"
         },
         {
           "theme": "white",
@@ -3367,13 +2726,7 @@
                 20,
                 20,
                 20
-              ],
-              "fx": {
-                "x": 43.2,
-                "y": 0,
-                "w": 1353.6,
-                "h": 4360.2
-              }
+              ]
             },
             {
               "id": "046dbc093c0972758762",
@@ -3392,14 +2745,7 @@
               },
               "css": "#block-046dbc093c0972758762 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-046dbc093c0972758762 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-046dbc093c0972758762 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-046dbc093c0972758762 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-046dbc093c0972758762 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-046dbc093c0972758762 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-046dbc093c0972758762 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-046dbc093c0972758762 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--white\">Studio Art</span></p>",
-              "fx": {
-                "x": 100.1,
-                "y": 80.2,
-                "w": 387,
-                "h": 118,
-                "fs": 78.4
-              }
+              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--white\">Studio Art</span></p>"
             },
             {
               "id": "36d9a938888cc544281d",
@@ -3420,13 +2766,7 @@
               "src": "/media/sy-clock-98ec31c2.webp",
               "alt": "",
               "dims": "3356x2542",
-              "lightbox": "dark",
-              "fx": {
-                "x": 611.8,
-                "y": 80.2,
-                "w": 728.2,
-                "h": 630.6
-              }
+              "lightbox": "dark"
             },
             {
               "id": "37518f7aef1ddba0a1d3",
@@ -3447,13 +2787,7 @@
               "src": "/media/sy-4-1-13c4d39b.webp",
               "alt": "",
               "dims": "2519x3157",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 401,
-                "w": 500.7,
-                "h": 630.6
-              }
+              "lightbox": "dark"
             },
             {
               "id": "ee0e15b0fea98aeb6203",
@@ -3474,13 +2808,7 @@
               "src": "/media/sy-design-1-f26663cb.webp",
               "alt": "",
               "dims": "3508x2437",
-              "lightbox": "dark",
-              "fx": {
-                "x": 611.8,
-                "y": 721.8,
-                "w": 728.2,
-                "h": 550.4
-              }
+              "lightbox": "dark"
             },
             {
               "id": "d76016664a91522f981b",
@@ -3501,13 +2829,7 @@
               "src": "/media/sy-5-b3d80646.webp",
               "alt": "",
               "dims": "1850x2937",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 1042.7,
-                "w": 500.7,
-                "h": 791
-              }
+              "lightbox": "dark"
             },
             {
               "id": "2b727237ddaa4e26d548",
@@ -3528,13 +2850,7 @@
               "src": "/media/sy-6-1-9f915f76.webp",
               "alt": "",
               "dims": "3171x2413",
-              "lightbox": "dark",
-              "fx": {
-                "x": 611.8,
-                "y": 1283.3,
-                "w": 728.2,
-                "h": 590.5
-              }
+              "lightbox": "dark"
             },
             {
               "id": "67e67d32b4d8cc6dd063",
@@ -3555,13 +2871,7 @@
               "src": "/media/20231031-121406-2-2928024b.webp",
               "alt": "",
               "dims": "1866x2394",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 1844.7,
-                "w": 443.9,
-                "h": 590.5
-              }
+              "lightbox": "dark"
             },
             {
               "id": "fd2870a8ccd13eee5c7e",
@@ -3582,13 +2892,7 @@
               "src": "/media/sy-still-life-6b50985b.webp",
               "alt": "",
               "dims": "2394x3179",
-              "lightbox": "dark",
-              "fx": {
-                "x": 554.9,
-                "y": 1884.8,
-                "w": 387,
-                "h": 510.3
-              }
+              "lightbox": "dark"
             },
             {
               "id": "a21cc3ab0e08043ac42a",
@@ -3609,13 +2913,7 @@
               "src": "/media/seoyoung-7-1d8a2259.webp",
               "alt": "",
               "dims": "1195x1141",
-              "lightbox": "dark",
-              "fx": {
-                "x": 100.1,
-                "y": 2446.2,
-                "w": 443.9,
-                "h": 470.2
-              }
+              "lightbox": "dark"
             },
             {
               "id": "dc745847666a5a0f6103",
@@ -3636,13 +2934,7 @@
               "src": "/media/img-2246-2-34c2c964.webp",
               "alt": "",
               "dims": "2475x3103",
-              "lightbox": "dark",
-              "fx": {
-                "x": 952.9,
-                "y": 1884.8,
-                "w": 387,
-                "h": 510.3
-              }
+              "lightbox": "dark"
             },
             {
               "id": "df4a22b85f371a508bb8",
@@ -3663,13 +2955,7 @@
               "src": "/media/img-1705-98d686e7.webp",
               "alt": "",
               "dims": "2467x2967",
-              "lightbox": "dark",
-              "fx": {
-                "x": 952.9,
-                "y": 2406.1,
-                "w": 387,
-                "h": 510.3
-              }
+              "lightbox": "dark"
             },
             {
               "id": "3cef8311aa62ccef9ade",
@@ -3691,13 +2977,7 @@
               "alt": "",
               "dims": "1024x1024",
               "href": "https://storymaps.arcgis.com/collections/5211db32eef04132aa548380f99074b5?item=9",
-              "target": "_blank",
-              "fx": {
-                "x": 554.9,
-                "y": 2486.3,
-                "w": 387,
-                "h": 390
-              }
+              "target": "_blank"
             },
             {
               "id": "836c036cbc5b4553fdca",
@@ -3718,13 +2998,7 @@
               "src": "/media/img-2220-330c4fbf.webp",
               "alt": "",
               "dims": "4375x1798",
-              "lightbox": "dark",
-              "fx": {
-                "x": 43.2,
-                "y": 2927.5,
-                "w": 1353.6,
-                "h": 550.4
-              }
+              "lightbox": "dark"
             },
             {
               "id": "yui_3_17_2_1_1763753672970_104443",
@@ -3746,20 +3020,10 @@
                 "kind": "embed",
                 "url": "https://www.youtube.com/embed/a05uvo7THyk?feature=oembed",
                 "aspect": 1.7699115044247788
-              },
-              "fx": {
-                "x": 100.1,
-                "y": 3488.9,
-                "w": 1239.9,
-                "h": 750.9
               }
             }
           ],
-          "sid": "s3",
-          "fx": {
-            "w": 1440,
-            "h": 4440
-          }
+          "sid": "s3"
         }
       ]
     },
@@ -3796,14 +3060,7 @@
               },
               "css": "#block-27bc9d58cda6f5823ebe {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-27bc9d58cda6f5823ebe .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-27bc9d58cda6f5823ebe {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-27bc9d58cda6f5823ebe {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-27bc9d58cda6f5823ebe {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-27bc9d58cda6f5823ebe {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-27bc9d58cda6f5823ebe {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-27bc9d58cda6f5823ebe .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p data-rte-preserve-empty=\"true\">Hello!</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 387,
-                "h": 150,
-                "fs": 99.6
-              }
+              "html": "<p data-rte-preserve-empty=\"true\">Hello!</p>"
             },
             {
               "id": "cacb6631a12c52e1f5bd",
@@ -3823,13 +3080,7 @@
               "css": "#block-cacb6631a12c52e1f5bd {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: cover;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 3003/2402;\n      }\n      #block-cacb6631a12c52e1f5bd .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;border-top-left-radius: 30px;border-top-right-radius: 30px;border-bottom-left-radius: 30px;border-bottom-right-radius: 30px;\n      }\n      #block-cacb6631a12c52e1f5bd .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-cacb6631a12c52e1f5bd .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-cacb6631a12c52e1f5bd {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/p-61c-vzt-58c-e615d856.webp",
               "alt": "",
-              "dims": "3003x2402",
-              "fx": {
-                "x": 782.4,
-                "y": 40.1,
-                "w": 614.4,
-                "h": 590.5
-              }
+              "dims": "3003x2402"
             },
             {
               "id": "28e18af0e94c8e9ed8d6",
@@ -3848,14 +3099,7 @@
               },
               "css": "#block-28e18af0e94c8e9ed8d6 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-28e18af0e94c8e9ed8d6 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-28e18af0e94c8e9ed8d6 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-28e18af0e94c8e9ed8d6 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-28e18af0e94c8e9ed8d6 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-28e18af0e94c8e9ed8d6 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-28e18af0e94c8e9ed8d6 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-28e18af0e94c8e9ed8d6 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p style=\"text-align: center\" data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">XD</span></p>",
-              "fx": {
-                "x": 725.5,
-                "y": 301.8,
-                "w": 216.4,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p style=\"text-align: center\" data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">XD</span></p>"
             },
             {
               "id": "ac7218725d357e1927a6",
@@ -3875,13 +3119,7 @@
               "css": "#block-ac7218725d357e1927a6 .sqs-shape-block-container-system_desktop {\n      display: flex;\n    }\n    #block-ac7218725d357e1927a6 .sqs-block-alignment-wrapper {\n      justify-content: center;\n    }\n      #block-ac7218725d357e1927a6 .sqs-shape > * {\n          stroke: none;\n      }\n        #block-ac7218725d357e1927a6 {\n          --shape-block-background-color: \n      hsla(var(--lightAccent-hsl), 1)\n;\n        }\n#block-ac7218725d357e1927a6 .sqs-shape-block-container-system_desktop {\n    \tdisplay: flex;\n    }\n  @media screen and (max-width: 767px) {\n      #block-ac7218725d357e1927a6 .sqs-block-alignment-wrapper {\n          justify-content: center;\n      }\n      #block-ac7218725d357e1927a6 {\n            --shape-block-background-color: \n      hsla(var(--lightAccent-hsl), 1)\n;\n      }\n    }",
               "shape": "flower",
               "viewBox": "0 0 100 100",
-              "svg": "<path d=\"M61.2 84.8c6.3 19.6-28.7 19.6-22.4 0-26.7 19.6-43.2 3-23.6-23.6-19.6 6.3-19.6-28.7 0-22.4-19.6-26.7-3-43.2 23.6-23.6-6.3-19.6 28.7-19.6 22.4 0 26.7-19.6 43.2-3 23.6 23.6 19.6-6.3 19.6 28.7 0 22.4 19.6 26.7 3 43.2-23.6 23.6z\"></path>",
-              "fx": {
-                "x": 725.5,
-                "y": 207.1,
-                "w": 216.4,
-                "h": 216.4
-              }
+              "svg": "<path d=\"M61.2 84.8c6.3 19.6-28.7 19.6-22.4 0-26.7 19.6-43.2 3-23.6-23.6-19.6 6.3-19.6-28.7 0-22.4-19.6-26.7-3-43.2 23.6-23.6-6.3-19.6 28.7-19.6 22.4 0 26.7-19.6 43.2-3 23.6 23.6 19.6-6.3 19.6 28.7 0 22.4 19.6 26.7 3 43.2-23.6 23.6z\"></path>"
             },
             {
               "id": "04e772f12fbda6cf0431",
@@ -3900,14 +3138,7 @@
               },
               "css": "#block-04e772f12fbda6cf0431 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-04e772f12fbda6cf0431 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-04e772f12fbda6cf0431 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-04e772f12fbda6cf0431 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-04e772f12fbda6cf0431 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-04e772f12fbda6cf0431 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-04e772f12fbda6cf0431 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-04e772f12fbda6cf0431 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">My name is Seoyoung or Elly, and I love anything art.</p><p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">I’m a senior Texas Creative advertising major with a studio art minor, media studies film minor, and a creative writing certificate at the University of Texas at Austin.</p><p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">Currently, I am a junior art director intern and production assistant at the Two Shot West agency. I love working with other creatives to help create PSAs, independent films, and other Ads.</p><p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">When I’m not with my partners creating mock-ups, I’m selling art trinkets at Austin fairs, drawing, writing, or finally getting to photoshopping hundreds of my photos from trips to Korea.</p><p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">To know more about me, ask about the time I met David Tennant, cried with joy 5 times, and gave him a custom-painted and sewn necktie, clay necktie clips, and a letter.</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 200.5,
-                "w": 671.3,
-                "h": 340,
-                "fs": 16.2
-              }
+              "html": "<p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">My name is Seoyoung or Elly, and I love anything art.</p><p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">I’m a senior Texas Creative advertising major with a studio art minor, media studies film minor, and a creative writing certificate at the University of Texas at Austin.</p><p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">Currently, I am a junior art director intern and production assistant at the Two Shot West agency. I love working with other creatives to help create PSAs, independent films, and other Ads.</p><p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">When I’m not with my partners creating mock-ups, I’m selling art trinkets at Austin fairs, drawing, writing, or finally getting to photoshopping hundreds of my photos from trips to Korea.</p><p class=\"sqsrte-small\" data-rte-preserve-empty=\"true\">To know more about me, ask about the time I met David Tennant, cried with joy 5 times, and gave him a custom-painted and sewn necktie, clay necktie clips, and a letter.</p>"
             },
             {
               "id": "58c332e17f9e9888c164",
@@ -3930,13 +3161,7 @@
               "target": "_blank",
               "size": "medium",
               "style": "primary",
-              "alignClass": "sqs-block-button-container--center sqs-stretched",
-              "fx": {
-                "x": 43.2,
-                "y": 561.4,
-                "w": 330.1,
-                "h": 59
-              }
+              "alignClass": "sqs-block-button-container--center sqs-stretched"
             },
             {
               "id": "2b607a17a1b2b6c3ad68",
@@ -3959,20 +3184,10 @@
               "target": "_blank",
               "size": "medium",
               "style": "primary",
-              "alignClass": "sqs-block-button-container--center sqs-stretched",
-              "fx": {
-                "x": 384.4,
-                "y": 561.4,
-                "w": 330.1,
-                "h": 59
-              }
+              "alignClass": "sqs-block-button-container--center sqs-stretched"
             }
           ],
-          "sid": "s0",
-          "fx": {
-            "w": 1440,
-            "h": 671
-          }
+          "sid": "s0"
         }
       ]
     },
@@ -4009,21 +3224,10 @@
               },
               "css": "#block-7e0b1c77a4ee32436f54 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-7e0b1c77a4ee32436f54 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-7e0b1c77a4ee32436f54 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-7e0b1c77a4ee32436f54 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-7e0b1c77a4ee32436f54 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-7e0b1c77a4ee32436f54 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-7e0b1c77a4ee32436f54 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-7e0b1c77a4ee32436f54 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\">Fun!</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 2.5,
-                "w": 330.1,
-                "h": 187,
-                "fs": 124.2
-              }
+              "html": "<p class=\"sqsrte-large\">Fun!</p>"
             }
           ],
-          "sid": "s0",
-          "fx": {
-            "w": 1440,
-            "h": 139
-          }
+          "sid": "s0"
         },
         {
           "theme": "bright-inverse",
@@ -4054,13 +3258,7 @@
               "url": "https://www.canva.com/design/DAGlV55bip4/s0BNRAqURnJYtcI2H7T9iQ/view?embed&meta",
               "ratio": 56.25,
               "poster": "/media/canva-DAGlV55bip4-poster.webp",
-              "posterFor": "https://www.canva.com/design/DAGlV55bip4/s0BNRAqURnJYtcI2H7T9iQ/view?embed&meta",
-              "fx": {
-                "x": 43.2,
-                "y": 160.4,
-                "w": 1353.6,
-                "h": 791
-              }
+              "posterFor": "https://www.canva.com/design/DAGlV55bip4/s0BNRAqURnJYtcI2H7T9iQ/view?embed&meta"
             },
             {
               "id": "f2a0c05ebf4b15a44d3b",
@@ -4079,14 +3277,7 @@
               },
               "css": "#block-f2a0c05ebf4b15a44d3b {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-f2a0c05ebf4b15a44d3b .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-f2a0c05ebf4b15a44d3b {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-f2a0c05ebf4b15a44d3b {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-f2a0c05ebf4b15a44d3b {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-f2a0c05ebf4b15a44d3b {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-f2a0c05ebf4b15a44d3b {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-f2a0c05ebf4b15a44d3b .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\">Two Shot West Film Projects</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 1069.3,
-                "h": 108,
-                "fs": 71.7
-              }
+              "html": "<p class=\"sqsrte-large\">Two Shot West Film Projects</p>"
             },
             {
               "id": "yui_3_17_2_1_1764398309562_25043",
@@ -4109,12 +3300,6 @@
                 "id": "56b0c684-113a-48af-af20-ccd354030319",
                 "aspect": 1.7777777777777777,
                 "duration": 571.195625
-              },
-              "fx": {
-                "x": 43.2,
-                "y": 962.5,
-                "w": 1353.6,
-                "h": 791
               }
             },
             {
@@ -4136,13 +3321,7 @@
               "src": "/media/frame-14030-ce4d5277.webp",
               "alt": "",
               "dims": "1920x808",
-              "lightbox": "dark",
-              "fx": {
-                "x": 43.2,
-                "y": 962.5,
-                "w": 1353.6,
-                "h": 590.5
-              }
+              "lightbox": "dark"
             },
             {
               "id": "9d4b0b331fda65296ab0",
@@ -4163,13 +3342,7 @@
               "src": "/media/frame-10669-1-1-1c16b98b.webp",
               "alt": "",
               "dims": "1920x803",
-              "lightbox": "dark",
-              "fx": {
-                "x": 43.2,
-                "y": 1724.4,
-                "w": 1353.6,
-                "h": 630.6
-              }
+              "lightbox": "dark"
             },
             {
               "id": "69d99142b5314705f83b",
@@ -4190,13 +3363,7 @@
               "src": "/media/frame-16018-70fc0dda.webp",
               "alt": "",
               "dims": "1920x807",
-              "lightbox": "dark",
-              "fx": {
-                "x": 43.2,
-                "y": 2366,
-                "w": 1353.6,
-                "h": 550.4
-              }
+              "lightbox": "dark"
             },
             {
               "id": "5a253ec2c40c419c214d",
@@ -4217,20 +3384,10 @@
               "src": "/media/img-7862-8c976b8c.webp",
               "alt": "",
               "dims": "13274x3000",
-              "lightbox": "dark",
-              "fx": {
-                "x": 43.2,
-                "y": 2927.5,
-                "w": 1353.6,
-                "h": 309.8
-              }
+              "lightbox": "dark"
             }
           ],
-          "sid": "s1",
-          "fx": {
-            "w": 1440,
-            "h": 3237.3
-          }
+          "sid": "s1"
         },
         {
           "theme": "black",
@@ -4260,14 +3417,7 @@
               },
               "css": "#block-99ae544a3be67d0ea47d {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-99ae544a3be67d0ea47d .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-99ae544a3be67d0ea47d {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-99ae544a3be67d0ea47d {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-99ae544a3be67d0ea47d {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-99ae544a3be67d0ea47d {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-99ae544a3be67d0ea47d {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-99ae544a3be67d0ea47d .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Student Films</span></p>",
-              "fx": {
-                "x": 43,
-                "y": 0.2,
-                "w": 695,
-                "h": 120,
-                "fs": 88.4
-              }
+              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Student Films</span></p>"
             },
             {
               "id": "6ff81c34be21793014b9",
@@ -4289,12 +3439,6 @@
                 "kind": "embed",
                 "url": "https://www.youtube.com/embed/FwgvfMnlUXA?feature=oembed",
                 "aspect": 1.7699115044247788
-              },
-              "fx": {
-                "x": 43.2,
-                "y": 1724.4,
-                "w": 1353.6,
-                "h": 831.2
               }
             },
             {
@@ -4317,12 +3461,6 @@
                 "kind": "embed",
                 "url": "https://www.youtube.com/embed/ZuhyUzq8aP8?feature=oembed",
                 "aspect": 1.7699115044247788
-              },
-              "fx": {
-                "x": 43.2,
-                "y": 922.4,
-                "w": 1353.6,
-                "h": 871.3
               }
             },
             {
@@ -4345,12 +3483,6 @@
                 "kind": "embed",
                 "url": "https://www.youtube.com/embed/5GqF28bBR5Y?feature=oembed",
                 "aspect": 1.7699115044247788
-              },
-              "fx": {
-                "x": 43.2,
-                "y": 120.3,
-                "w": 1353.6,
-                "h": 831.2
               }
             },
             {
@@ -4371,13 +3503,7 @@
               "css": "#block-2b8f21cc19a1813d0abd {\n        --image-component-focal-point: 50% 50%;\n  --image-component-object-fit: contain;\n  --image-component-overlay-opacity: 0;\n  --image-component-overlay-blend-mode: normal;\n  --image-component-native-aspect-ratio: 1920/1007;\n      }\n      #block-2b8f21cc19a1813d0abd .fluid-image-container.visitor-mode {\n  overflow: hidden;-webkit-mask-image: -webkit-radial-gradient(white, black);clip-path: none;-webkit-clip-path: none;\n      }\n      #block-2b8f21cc19a1813d0abd .js-content-mode-element-wrapper {\n        position: relative;\n        width: 100%;\n        height: 100%;\n        display: none;\n      }\n      #block-2b8f21cc19a1813d0abd .js-content-mode-element-system_desktop {\n        display: block;\n      }\n.fe-block-2b8f21cc19a1813d0abd {\n      --opacity: 100%;\n      --translate-x: 0px;\n      --translate-y: 0px;\n      --rotation: 0deg;\n      --scale-x: 100%;\n      --scale-y: 100%;\n      --skew-x: 0deg;\n      --skew-y: 0deg;\n      --origin-x: 50%;\n      --origin-y: 50%;\n      --block-transform: none;\n      opacity: var(--opacity, 1);\n      transform: var(--block-transform);\n      transform-origin: var(--origin-x) var(--origin-y);\n    }",
               "src": "/media/wild-planet-pitch-1-5cs-2-43b0c3bb.webp",
               "alt": "",
-              "dims": "1920x1007",
-              "fx": {
-                "x": 498.1,
-                "y": 2526.5,
-                "w": 443.9,
-                "h": 149.4
-              }
+              "dims": "1920x1007"
             },
             {
               "id": "3fb947e962310598f26b",
@@ -4400,12 +3526,6 @@
                 "id": "cf0c2c96-5571-47da-b0c9-832db0ce42aa",
                 "aspect": 1.7777777777777777,
                 "duration": 15
-              },
-              "fx": {
-                "x": 43.2,
-                "y": 2887.4,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -4429,12 +3549,6 @@
                 "id": "5c6173f0-a10f-4910-8e4c-68c71978a611",
                 "aspect": 1.7777777777777777,
                 "duration": 15
-              },
-              "fx": {
-                "x": 498.1,
-                "y": 2887.4,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -4458,12 +3572,6 @@
                 "id": "3d35b92e-9493-4e84-90cb-faba31c0e51a",
                 "aspect": 1.7777777777777777,
                 "duration": 15
-              },
-              "fx": {
-                "x": 952.9,
-                "y": 2887.4,
-                "w": 443.9,
-                "h": 269.7
               }
             },
             {
@@ -4483,14 +3591,7 @@
               },
               "css": "#block-0fb88d0fb116ccf9c31c {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-0fb88d0fb116ccf9c31c .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-0fb88d0fb116ccf9c31c {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-0fb88d0fb116ccf9c31c {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-0fb88d0fb116ccf9c31c {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-0fb88d0fb116ccf9c31c {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-0fb88d0fb116ccf9c31c {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-0fb88d0fb116ccf9c31c .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 2686.9,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Role</span></h3>"
             },
             {
               "id": "efae946a5d9303e37280",
@@ -4509,14 +3610,7 @@
               },
               "css": "#block-efae946a5d9303e37280 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-efae946a5d9303e37280 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-efae946a5d9303e37280 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-efae946a5d9303e37280 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-efae946a5d9303e37280 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-efae946a5d9303e37280 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-efae946a5d9303e37280 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-efae946a5d9303e37280 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p>AD/Editor: Seoyoung (Elly) Kong | CW: Johnny Moreno-Cedillo</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 2727,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              "html": "<p>AD/Editor: Seoyoung (Elly) Kong | CW: Johnny Moreno-Cedillo</p>"
             },
             {
               "id": "8035e246233b69a7547f",
@@ -4535,14 +3629,7 @@
               },
               "css": "#block-8035e246233b69a7547f {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-8035e246233b69a7547f .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-8035e246233b69a7547f {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-8035e246233b69a7547f {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-8035e246233b69a7547f {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-8035e246233b69a7547f {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-8035e246233b69a7547f {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-8035e246233b69a7547f .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Comedy Project Insight</span></h3>",
-              "fx": {
-                "x": 43.2,
-                "y": 2767.1,
-                "w": 1353.6,
-                "h": 45,
-                "fs": 38.7
-              }
+              "html": "<h3 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Comedy Project Insight</span></h3>"
             },
             {
               "id": "b2671899a469f1408a49",
@@ -4561,21 +3648,10 @@
               },
               "css": "#block-b2671899a469f1408a49 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b2671899a469f1408a49 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b2671899a469f1408a49 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b2671899a469f1408a49 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b2671899a469f1408a49 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b2671899a469f1408a49 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b2671899a469f1408a49 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b2671899a469f1408a49 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p>You deserve only the best. Tuna dive kilometers like laps, cross continents before sunrise, and we can that protein with nothing to drain only to recycle in your body and to the world. No sludge, just standards. Wild Planet reframes fast food as fast, real food.</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 2807.2,
-                "w": 1353.6,
-                "h": 54,
-                "fs": 18
-              }
+              "html": "<p>You deserve only the best. Tuna dive kilometers like laps, cross continents before sunrise, and we can that protein with nothing to drain only to recycle in your body and to the world. No sludge, just standards. Wild Planet reframes fast food as fast, real food.</p>"
             }
           ],
-          "sid": "s2",
-          "fx": {
-            "w": 1440,
-            "h": 3211
-          }
+          "sid": "s2"
         },
         {
           "theme": "white",
@@ -4611,14 +3687,7 @@
                 35.3,
                 785,
                 74
-              ],
-              "fx": {
-                "x": 43.2,
-                "y": 35.3,
-                "w": 785,
-                "h": 74,
-                "fs": 69.8
-              }
+              ]
             },
             {
               "id": "fig12153",
@@ -4646,13 +3715,7 @@
                 1737.2,
                 1354,
                 762
-              ],
-              "fx": {
-                "x": 43,
-                "y": 1737.2,
-                "w": 1354,
-                "h": 762
-              }
+              ]
             },
             {
               "id": "fig12154",
@@ -4680,13 +3743,7 @@
                 941.2,
                 1354,
                 761
-              ],
-              "fx": {
-                "x": 43,
-                "y": 941.2,
-                "w": 1354,
-                "h": 761
-              }
+              ]
             },
             {
               "id": "fig12155",
@@ -4714,13 +3771,7 @@
                 144.2,
                 1354,
                 762
-              ],
-              "fx": {
-                "x": 43,
-                "y": 144.2,
-                "w": 1354,
-                "h": 762
-              }
+              ]
             },
             {
               "id": "fig12156",
@@ -4748,13 +3799,7 @@
                 3330.2,
                 1354,
                 762
-              ],
-              "fx": {
-                "x": 43,
-                "y": 3330.2,
-                "w": 1354,
-                "h": 762
-              }
+              ]
             },
             {
               "id": "fig12157",
@@ -4782,13 +3827,7 @@
                 2534.2,
                 1354,
                 761
-              ],
-              "fx": {
-                "x": 43,
-                "y": 2534.2,
-                "w": 1354,
-                "h": 761
-              }
+              ]
             },
             {
               "id": "fig12158",
@@ -4816,13 +3855,7 @@
                 4127.2,
                 1354,
                 762
-              ],
-              "fx": {
-                "x": 43,
-                "y": 4127.2,
-                "w": 1354,
-                "h": 762
-              }
+              ]
             },
             {
               "id": "fig12159",
@@ -4850,20 +3883,10 @@
                 4924.2,
                 1354,
                 761
-              ],
-              "fx": {
-                "x": 43,
-                "y": 4924.2,
-                "w": 1354,
-                "h": 761
-              }
+              ]
             }
           ],
-          "sid": "fig12151",
-          "fx": {
-            "w": 1440,
-            "h": 5720
-          }
+          "sid": "fig12151"
         },
         {
           "theme": "black",
@@ -4893,14 +3916,7 @@
               },
               "css": "#block-4336723d162daf717499 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-4336723d162daf717499 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-4336723d162daf717499 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-4336723d162daf717499 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-4336723d162daf717499 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-4336723d162daf717499 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-4336723d162daf717499 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-4336723d162daf717499 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\" data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--accent\">World-Building</span></p>",
-              "fx": {
-                "x": 43,
-                "y": 12.7,
-                "w": 557.6,
-                "h": 108,
-                "fs": 71.7
-              }
+              "html": "<p class=\"sqsrte-large\" data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--accent\">World-Building</span></p>"
             },
             {
               "id": "8903e21edec351fcc946",
@@ -4921,13 +3937,7 @@
               "src": "/media/image-6487327-1-edited-fe0d98f3.webp",
               "alt": "",
               "dims": "710x1692",
-              "lightbox": "light",
-              "fx": {
-                "x": 1082.5,
-                "y": 133.7,
-                "w": 330.1,
-                "h": 670.7
-              }
+              "lightbox": "light"
             },
             {
               "id": "yui_3_17_2_1_1764398309562_32267",
@@ -4945,13 +3955,7 @@
                 "align": "flex-start"
               },
               "url": "https://miro.com/app/live-embed/uXjVPztCkFM=/?moveToWidget=3458764542874498346&cot=14&embedId=515670367646&embedSource=oembed&embedMode=view_only_without_ui",
-              "ratio": 56.25,
-              "fx": {
-                "x": 59,
-                "y": 173.8,
-                "w": 1012.5,
-                "h": 590.5
-              }
+              "ratio": 56.25
             },
             {
               "id": "6b20a3d4aaab759fe3f0",
@@ -4969,13 +3973,7 @@
                 "align": "flex-start"
               },
               "url": "https://docs.google.com/document/d/1DiT2tsgWuieHzURsNSkOT00G3dUdUdvvH-ob5_SXU9o/preview?embedded=true",
-              "ratio": 75.71428571428571,
-              "fx": {
-                "x": 741.3,
-                "y": 815.4,
-                "w": 614.4,
-                "h": 510.3
-              }
+              "ratio": 75.71428571428571
             },
             {
               "id": "1bb613b521aa214254a6",
@@ -4993,13 +3991,7 @@
                 "align": "flex-start"
               },
               "url": "https://docs.google.com/document/d/1kSYI8Dhq1labk5fLpj-Ts3XoamX-VCfFwUADHtptALc/preview?embedded=true",
-              "ratio": 75.71428571428571,
-              "fx": {
-                "x": 115.9,
-                "y": 815.4,
-                "w": 614.4,
-                "h": 510.3
-              }
+              "ratio": 75.71428571428571
             },
             {
               "id": "fig1253",
@@ -5024,21 +4016,10 @@
                 106.7,
                 1353.6,
                 27
-              ],
-              "fx": {
-                "x": 43,
-                "y": 106.7,
-                "w": 1353.6,
-                "h": 27,
-                "fs": 18
-              }
+              ]
             }
           ],
-          "sid": "s3",
-          "fx": {
-            "w": 1440,
-            "h": 1353
-          }
+          "sid": "s3"
         },
         {
           "theme": "bright-inverse",
@@ -5068,14 +4049,7 @@
               },
               "css": "#block-120d2eecc2582e3dac5f {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-120d2eecc2582e3dac5f .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-120d2eecc2582e3dac5f {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-120d2eecc2582e3dac5f {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-120d2eecc2582e3dac5f {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-120d2eecc2582e3dac5f {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-120d2eecc2582e3dac5f {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-120d2eecc2582e3dac5f .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Comic</span></p>",
-              "fx": {
-                "x": 40,
-                "y": 17.2,
-                "w": 273.3,
-                "h": 108,
-                "fs": 71.7
-              }
+              "html": "<p class=\"sqsrte-large\"><span class=\"sqsrte-text-color--accent\">Comic</span></p>"
             },
             {
               "id": "e6be889303339960e1b2",
@@ -5094,14 +4068,7 @@
               },
               "css": "#block-e6be889303339960e1b2 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-e6be889303339960e1b2 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-e6be889303339960e1b2 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-e6be889303339960e1b2 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-e6be889303339960e1b2 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-e6be889303339960e1b2 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-e6be889303339960e1b2 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-e6be889303339960e1b2 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h4 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Color</span></h4>",
-              "fx": {
-                "x": 43.2,
-                "y": 160.4,
-                "w": 1353.6,
-                "h": 34,
-                "fs": 28.4
-              }
+              "html": "<h4 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Color</span></h4>"
             },
             {
               "id": "400d341baa25b8640313",
@@ -5122,13 +4089,7 @@
               "src": "/media/cover-bac20ee8.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 270.6,
-                "y": 160.4,
-                "w": 216.4,
-                "h": 269.7
-              }
+              "lightbox": "light"
             },
             {
               "id": "8e677cf69c3a070e03d1",
@@ -5149,13 +4110,7 @@
               "src": "/media/page-1-a4f4b590.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 498.1,
-                "y": 200.5,
-                "w": 102.7,
-                "h": 189.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "1037357e477e27ec1b47",
@@ -5176,13 +4131,7 @@
               "src": "/media/page-2-a6d09dfa.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 611.8,
-                "y": 200.5,
-                "w": 102.7,
-                "h": 189.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "8d3f15b791845fd67aac",
@@ -5203,13 +4152,7 @@
               "src": "/media/page-3-2dad52f4.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 725.5,
-                "y": 200.5,
-                "w": 102.7,
-                "h": 189.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "e2be9adfdd561d39ab46",
@@ -5230,13 +4173,7 @@
               "src": "/media/page-4-7d74d6ab.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 839.2,
-                "y": 200.5,
-                "w": 102.7,
-                "h": 189.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "7b3f15570d7adaf854af",
@@ -5257,13 +4194,7 @@
               "src": "/media/page-5-6169a7d3.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 952.9,
-                "y": 200.5,
-                "w": 102.7,
-                "h": 189.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "f8a10c94d755bea2072d",
@@ -5284,13 +4215,7 @@
               "src": "/media/page-7-ae307208.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 1180.4,
-                "y": 200.5,
-                "w": 102.7,
-                "h": 189.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "ff8bfa304be4995c5691",
@@ -5311,13 +4236,7 @@
               "src": "/media/page-6-d0fdabac.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 1066.7,
-                "y": 200.5,
-                "w": 102.7,
-                "h": 189.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "d9f067774bce90c1b43b",
@@ -5338,13 +4257,7 @@
               "src": "/media/page-8-9309efc1.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 1294.1,
-                "y": 200.5,
-                "w": 102.7,
-                "h": 189.5
-              }
+              "lightbox": "light"
             },
             {
               "id": "d8368bc10a2013ac43d6",
@@ -5363,14 +4276,7 @@
               },
               "css": "#block-d8368bc10a2013ac43d6 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d8368bc10a2013ac43d6 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d8368bc10a2013ac43d6 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d8368bc10a2013ac43d6 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d8368bc10a2013ac43d6 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d8368bc10a2013ac43d6 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d8368bc10a2013ac43d6 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d8368bc10a2013ac43d6 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h4 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Line-Art</span></h4>",
-              "fx": {
-                "x": 43.2,
-                "y": 441.1,
-                "w": 1353.6,
-                "h": 34,
-                "fs": 28.4
-              }
+              "html": "<h4 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Line-Art</span></h4>"
             },
             {
               "id": "fb509adbcee935de5417",
@@ -5391,13 +4297,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-07-52-am-bf617372.webp",
               "alt": "",
               "dims": "990x1490",
-              "lightbox": "light",
-              "fx": {
-                "x": 270.6,
-                "y": 441.1,
-                "w": 216.4,
-                "h": 309.8
-              }
+              "lightbox": "light"
             },
             {
               "id": "21b8742f1a6e916ea281",
@@ -5418,13 +4318,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-08-12-am-4fde3ca7.webp",
               "alt": "",
               "dims": "987x1486",
-              "lightbox": "light",
-              "fx": {
-                "x": 498.1,
-                "y": 521.3,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "30e98075f686b6b7facd",
@@ -5445,13 +4339,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-08-35-am-40f149b7.webp",
               "alt": "",
               "dims": "988x1486",
-              "lightbox": "light",
-              "fx": {
-                "x": 611.8,
-                "y": 521.3,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "b1d81584c7476d7f6a5f",
@@ -5472,13 +4360,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-08-53-am-da2b77a8.webp",
               "alt": "",
               "dims": "988x1486",
-              "lightbox": "light",
-              "fx": {
-                "x": 725.5,
-                "y": 521.3,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "6fde5b3948820cb1fa45",
@@ -5499,13 +4381,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-09-08-am-48470351.webp",
               "alt": "",
               "dims": "990x1486",
-              "lightbox": "light",
-              "fx": {
-                "x": 839.2,
-                "y": 521.3,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "b10c97be3653143f1ea5",
@@ -5526,13 +4402,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-09-29-am-3b823861.webp",
               "alt": "",
               "dims": "990x1488",
-              "lightbox": "light",
-              "fx": {
-                "x": 952.9,
-                "y": 521.3,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "02057ea99ed68959df34",
@@ -5553,13 +4423,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-09-44-am-fc745ffa.webp",
               "alt": "",
               "dims": "990x1486",
-              "lightbox": "light",
-              "fx": {
-                "x": 1066.7,
-                "y": 521.3,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "529a7c9144d512aba9c4",
@@ -5580,13 +4444,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-10-00-am-84372f1d.webp",
               "alt": "",
               "dims": "990x1490",
-              "lightbox": "light",
-              "fx": {
-                "x": 1180.4,
-                "y": 521.3,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "186a28d377a560aa78be",
@@ -5607,13 +4465,7 @@
               "src": "/media/screenshot-2025-11-29-at-2-10-20-am-6cd171ad.webp",
               "alt": "",
               "dims": "988x1486",
-              "lightbox": "light",
-              "fx": {
-                "x": 1294.1,
-                "y": 521.3,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "d87e5d71652a0f87a4d0",
@@ -5632,14 +4484,7 @@
               },
               "css": "#block-d87e5d71652a0f87a4d0 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-d87e5d71652a0f87a4d0 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-d87e5d71652a0f87a4d0 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-d87e5d71652a0f87a4d0 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-d87e5d71652a0f87a4d0 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-d87e5d71652a0f87a4d0 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-d87e5d71652a0f87a4d0 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-d87e5d71652a0f87a4d0 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h4 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">sketches</span></h4>",
-              "fx": {
-                "x": 43.2,
-                "y": 761.9,
-                "w": 1353.6,
-                "h": 34,
-                "fs": 28.4
-              }
+              "html": "<h4 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">sketches</span></h4>"
             },
             {
               "id": "913964a0b6e7579b2119",
@@ -5660,13 +4505,7 @@
               "src": "/media/screenshot-2025-11-29-at-1-53-37-am-db616e3e.webp",
               "alt": "",
               "dims": "940x1406",
-              "lightbox": "light",
-              "fx": {
-                "x": 270.6,
-                "y": 761.9,
-                "w": 216.4,
-                "h": 309.8
-              }
+              "lightbox": "light"
             },
             {
               "id": "a82a020896be1b5c72e0",
@@ -5687,13 +4526,7 @@
               "src": "/media/page-3-sketch-done-b8226413.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 725.5,
-                "y": 842.2,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "2a35bcaa08b40f069bca",
@@ -5714,13 +4547,7 @@
               "src": "/media/page-2-jpg-1-a872a71b.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 611.8,
-                "y": 842.2,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "f78f935478316bd84c30",
@@ -5741,13 +4568,7 @@
               "src": "/media/page-1-final-7d58eaf9.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 498.1,
-                "y": 842.2,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "76c7ff593fe2cb3d43cb",
@@ -5768,13 +4589,7 @@
               "src": "/media/page-4-sketch-done-c7c82da2.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 839.2,
-                "y": 842.2,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "95f427d95ade964c2493",
@@ -5795,13 +4610,7 @@
               "src": "/media/page-7-sketch-done-536fde51.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 1180.4,
-                "y": 842.2,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "d8b49108e985d7265fa4",
@@ -5822,13 +4631,7 @@
               "src": "/media/page-6-sketches-6e0cfd4b.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 1066.7,
-                "y": 842.2,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "fe0bdb23765a3abded4f",
@@ -5849,13 +4652,7 @@
               "src": "/media/page-5-sketch-done-1c3bda69.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 952.9,
-                "y": 842.2,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "d0ffb5188b7822680130",
@@ -5876,13 +4673,7 @@
               "src": "/media/page-8-no-time-lapse-sketch-done-c9cf0b55.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 1294.1,
-                "y": 842.2,
-                "w": 102.7,
-                "h": 149.4
-              }
+              "lightbox": "light"
             },
             {
               "id": "b1cd6602e3d93e79f000",
@@ -5901,14 +4692,7 @@
               },
               "css": "#block-b1cd6602e3d93e79f000 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-b1cd6602e3d93e79f000 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-b1cd6602e3d93e79f000 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-b1cd6602e3d93e79f000 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-b1cd6602e3d93e79f000 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-b1cd6602e3d93e79f000 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-b1cd6602e3d93e79f000 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-b1cd6602e3d93e79f000 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<h4 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Thumbnails</span></h4>",
-              "fx": {
-                "x": 43.2,
-                "y": 1082.8,
-                "w": 1353.6,
-                "h": 34,
-                "fs": 28.4
-              }
+              "html": "<h4 data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">Thumbnails</span></h4>"
             },
             {
               "id": "yui_3_17_2_1_1764398309562_25601",
@@ -5929,13 +4713,7 @@
               "src": "/media/pacifistsoldier-1-d665511d.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 952.9,
-                "y": 1082.8,
-                "w": 330.1,
-                "h": 510.3
-              }
+              "lightbox": "light"
             },
             {
               "id": "3db8a1b0b9411f71b373",
@@ -5956,20 +4734,10 @@
               "src": "/media/thumbnails-a2a097a4.webp",
               "alt": "",
               "dims": "2100x3150",
-              "lightbox": "light",
-              "fx": {
-                "x": 384.4,
-                "y": 1082.8,
-                "w": 330.1,
-                "h": 510.3
-              }
+              "lightbox": "light"
             }
           ],
-          "sid": "s5",
-          "fx": {
-            "w": 1440,
-            "h": 1633
-          }
+          "sid": "s5"
         },
         {
           "theme": "black",
@@ -5999,14 +4767,7 @@
               },
               "css": "#block-9068d81ed21fcf19079c {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-9068d81ed21fcf19079c .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-9068d81ed21fcf19079c {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-9068d81ed21fcf19079c {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-9068d81ed21fcf19079c {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-9068d81ed21fcf19079c {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-9068d81ed21fcf19079c {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-9068d81ed21fcf19079c .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": true,
-              "html": "<p class=\"sqsrte-large\">Creative Writing</p>",
-              "fx": {
-                "x": 43.2,
-                "y": 40.1,
-                "w": 671.3,
-                "h": 108,
-                "fs": 71.7
-              }
+              "html": "<p class=\"sqsrte-large\">Creative Writing</p>"
             },
             {
               "id": "yui_3_17_2_1_1764398309562_33650",
@@ -6024,13 +4785,7 @@
                 "align": "flex-start"
               },
               "url": "https://docs.google.com/document/d/1JDdAeGNlCUkT-f60E596AKZHKzWzK-5HJpqoklOHM4Y/preview?embedded=true",
-              "ratio": 75.71428571428571,
-              "fx": {
-                "x": 156.9,
-                "y": 160.4,
-                "w": 1126.2,
-                "h": 911.4
-              }
+              "ratio": 75.71428571428571
             },
             {
               "id": "757bfdffcaa7875cec9b",
@@ -6048,20 +4803,10 @@
                 "align": "flex-start"
               },
               "url": "https://docs.google.com/document/d/1P1dYPoQ3LOt67V1FG65SnT8BXVAqP6ZgyKxNCU1a53g/preview?embedded=true",
-              "ratio": 75.71428571428571,
-              "fx": {
-                "x": 156.9,
-                "y": 1082.8,
-                "w": 1126.2,
-                "h": 911.4
-              }
+              "ratio": 75.71428571428571
             }
           ],
-          "sid": "s6",
-          "fx": {
-            "w": 1440,
-            "h": 1994.1
-          }
+          "sid": "s6"
         }
       ]
     }

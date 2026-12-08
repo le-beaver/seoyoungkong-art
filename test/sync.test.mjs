@@ -283,7 +283,8 @@ check('moving a layer back restores its original area', load().pages[0].sections
     const lyr = hs.children.find(c => pd(c).type === 'shape');
     const id = pd(lyr).id, before = homeSec().blocks.find(b => b.id === id).fx;
     lyr.absoluteBoundingBox = { ...lyr.absoluteBoundingBox, x: lyr.absoluteBoundingBox.x + 20 };
-    doc.version = 'v3x'; run(write('f3x.json', doc));
+    doc.version = 'v3x'; const o3x = run(write('f3x.json', doc));
+    check('exact section: a move-only publish is listed in the summary', o3x.includes(`moved shape ${id}`) && !o3x.includes('No content changes'), o3x.split('\n').filter(l => l.startsWith('•')).join(' | '));
     const after = homeSec().blocks.find(b => b.id === id).fx;
     check('exact section: moving a shape in Figma moves it on the site', after.x === Math.round((before.x + 20) * 10) / 10 && after.y === before.y, JSON.stringify([before, after]));
     lyr.absoluteBoundingBox = { ...lyr.absoluteBoundingBox, x: lyr.absoluteBoundingBox.x - 20 };
@@ -296,6 +297,24 @@ check('moving a layer back restores its original area', load().pages[0].sections
 const adw = pages.find(p => pd(p).slug === '/ad-work'); sections(adw).forEach(s => (s.children = [])); doc.version = 'v4';
 o = run(write('f4.json', doc));
 check('mass deletion is refused', load().pages.find(p => p.slug === 'ad-work').sections.reduce((n, s) => n + s.blocks.length, 0) > 50, o.match(/⚠.*/)?.[0] || '');
+
+// 5) Stability on the real Figma export: re-publishing an unchanged file (new version number) keeps every exact box
+{
+  const real = path.join(repo, 'figma-inbox/export.json');
+  if (fs.existsSync(real)) {
+    const t2 = fs.mkdtempSync(path.join(os.tmpdir(), 'sync-test-real-'));
+    for (const d of ['content', 'src', 'scripts']) fs.cpSync(path.join(repo, d), path.join(t2, d), { recursive: true });
+    fs.symlinkSync(path.join(repo, 'node_modules'), path.join(t2, 'node_modules'));
+    fs.writeFileSync(path.join(t2, 'package.json'), '{"type":"module"}');
+    const runReal = v => { const d = JSON.parse(fs.readFileSync(real, 'utf8')); d.version = v; fs.writeFileSync(path.join(t2, 'f.json'), JSON.stringify(d)); return execFileSync('node', ['scripts/figma-sync.mjs'], { cwd: t2, env: { ...process.env, FIGMA_FIXTURE: path.join(t2, 'f.json'), FIGMA_IMAGES_FIXTURE: path.join(t2, 'imgs') }, encoding: 'utf8' }); };
+    const exactFx = () => JSON.stringify(JSON.parse(fs.readFileSync(path.join(t2, 'content/site.json'), 'utf8')).pages.flatMap(p => p.sections).filter(s => s.exact).map(s => [s.fx, s.blocks.map(b => [b.id, b.fx])]));
+    runReal('real-1'); const fx1 = exactFx(), site1 = fs.readFileSync(path.join(t2, 'content/site.json'), 'utf8');
+    const o5 = runReal('real-2');
+    check('real export: re-running the sync keeps exact boxes unchanged', exactFx() === fx1 && fs.readFileSync(path.join(t2, 'content/site.json'), 'utf8') === site1, o5.trim().split('\n').filter(l => l.startsWith('•')).join(' | '));
+    check('real export: committed site.json is what the sync produces', exactFx() === JSON.stringify(site.pages.flatMap(p => p.sections).filter(s => s.exact).map(s => [s.fx, s.blocks.map(b => [b.id, b.fx])])));
+    fs.rmSync(t2, { recursive: true, force: true });
+  } else console.log('SKIP  real export tests: figma-inbox/export.json missing');
+}
 
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(results.every(Boolean) ? '\nALL PASS' : '\nSOME FAILED'); process.exit(results.every(Boolean) ? 0 : 1);

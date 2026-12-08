@@ -276,7 +276,7 @@ for (const pf of pageFrames) {
       } else skipped.push(`${page.title} / ${sf.name}: background ${bgNow} is not one of the site's section colors`);
     }
     kept.set(sec.sid, sf.absoluteBoundingBox ? sf.absoluteBoundingBox.y : 0);
-    if (sec.exact && sf.absoluteBoundingBox) { const fx = { w: Math.round(sf.absoluteBoundingBox.width * 10) / 10, h: Math.round(sf.absoluteBoundingBox.height * 10) / 10 }; if (JSON.stringify(sec.fx) !== JSON.stringify(fx)) { sec.fx = fx; sidsAdded = true; } }
+    if (sec.exact && sf.absoluteBoundingBox) { const fx = { w: Math.round(sf.absoluteBoundingBox.width * 10) / 10, h: Math.round(sf.absoluteBoundingBox.height * 10) / 10 }; if (JSON.stringify(sec.fx) !== JSON.stringify(fx)) { if (sec.fx) out(`${page.title}: resized section “${sf.name}”`); sec.fx = fx; sidsAdded = true; } }
     total += sec.blocks.filter(b => b.type !== 'gallery').length;
     const padTop = +sd.padTop || 0;
     const present = new Set();
@@ -488,7 +488,10 @@ for (const pf of pageFrames) {
   // Exact Figma boxes (used by sections marked "exact" to place blocks like the Figma frame on desktop).
   for (const [sec, id, fx] of fxJobs.splice(0)) {
     const blk = sec.blocks.find(x => x.id === id);
-    if (blk && JSON.stringify(blk.fx) !== JSON.stringify(fx)) { blk.fx = fx; sidsAdded = true; }
+    if (!blk || JSON.stringify(blk.fx) === JSON.stringify(fx)) continue;
+    // a box seen for the first time is bookkeeping; a box that changed is a visible move/resize, so list it
+    if (blk.fx) out(`${page.title}: moved ${blk.type} ${id}`);
+    blk.fx = fx; sidsAdded = true;
   }
 
   // Sections deleted or moved in Figma. Needs at least one section frame, never touches the footer.

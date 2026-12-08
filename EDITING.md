@@ -60,4 +60,4 @@ GitHub: repo **Settings → Pages** has custom domain `www.seoyoungkong.art` wit
 
 ## Home tiles follow Figma exactly
 
-The home page's tile section is marked `"exact": true` in `content/site.json`. On desktop each tile, shape and label sits exactly where it is in the Figma Home frame, scaled to the window width (no 24-column rounding). Move or resize a layer there and publish: the site follows. Phones keep their own stacked layout. Any other section can opt in the same way.
+The home page's tile section is marked `"exact": true` in `content/site.json`. On desktop each tile, shape and label sits exactly where it is in the Figma Home frame, scaled to the window width (no 24-column rounding). Move or resize a layer there and publish: the site follows. Phones keep their own stacked layout. Any other section can opt in the same way. Text sits at the top of its Figma text box, like Figma: if a fixed-height box is shorter than its text, the text runs on below it on the site too. Moves show up in the publish summary as “moved …”.
