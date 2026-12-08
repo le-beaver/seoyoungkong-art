@@ -1,7 +1,16 @@
 {
-  "version": "1796435820442",
-  "at": "2026-12-08T17:51:18.763Z",
-  "changes": [],
+  "version": "1796766363563",
+  "at": "2026-12-08T21:46:36.624Z",
+  "changes": [
+    "Art: moved/resized shape 67426e591475d26571e3",
+    "About: text → “<3”",
+    "Fun!: moved/resized embed 1bb613b521aa214254a6",
+    "Fun!: moved/resized image 8903e21edec351fcc946",
+    "Fun!: moved/resized embed 6b20a3d4aaab759fe3f0",
+    "Fun!: moved/resized embed yui_3_17_2_1_1764398309562_32267",
+    "Fun!: moved/resized embed yui_3_17_2_1_1764398309562_33650",
+    "Fun!: moved/resized embed 757bfdffcaa7875cec9b"
+  ],
   "skipped": [],
   "notes": [
     "Figma page “Art (Copy) — /art-1” is not on the site (scratch copy; new site pages are added by Claude)",

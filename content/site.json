@@ -2286,7 +2286,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "1/2/82/26",
+                "area": "1/2/80/26",
                 "z": 2,
                 "justify": "center",
                 "align": "center"
@@ -3099,7 +3099,7 @@
               },
               "css": "#block-28e18af0e94c8e9ed8d6 {\n    --stroke-style: none;--stroke-thickness: 6px;\n  }\n  #block-28e18af0e94c8e9ed8d6 .sqs-html-content {\n    --tweak-text-block-padding: 6% 6% 6% 6%;\n  --tweak-text-block-padding: initial;\n}\n  .fe-block-28e18af0e94c8e9ed8d6 {\n      mix-blend-mode: var(--tweak-text-block-blend\n  );\n      border-radius: var(--tweak-text-block-radius);\n  }\n.fe-block-28e18af0e94c8e9ed8d6 {\n      --tweak-text-block-radius: 0px 0px 0px 0px;\n    }\n  .fe-block-28e18af0e94c8e9ed8d6 {\n      --tweak-text-block-blend\n  : normal;\n    }\n  .fe-block-28e18af0e94c8e9ed8d6 {\n    --blur-value: blur(15px);}\n@media screen and (max-width: 767px) {\n#block-28e18af0e94c8e9ed8d6 {\n            }\n        }\n    @media screen and (max-width: 767px) {\n          #block-28e18af0e94c8e9ed8d6 .sqs-html-content {\n            }\n        }\n  @media screen and (max-width: 767px) {\n        }",
               "scaled": false,
-              "html": "<p style=\"text-align: center\" data-rte-preserve-empty=\"true\"><span class=\"sqsrte-text-color--darkAccent\">XD</span></p>"
+              "html": "<p style=\"text-align: center\"><span class=\"sqsrte-text-color--darkAccent\">&lt;3</span></p>"
             },
             {
               "id": "ac7218725d357e1927a6",
@@ -3895,7 +3895,7 @@
           "height": "custom",
           "width": "full-bleed",
           "rowsMobile": 53,
-          "rowsDesktop": 33,
+          "rowsDesktop": 35,
           "rowScale": 0.0215,
           "gap": 11,
           "blocks": [
@@ -3928,7 +3928,7 @@
                 "align": "center"
               },
               "d": {
-                "area": "4/20/21/26",
+                "area": "6/21/21/26",
                 "z": 11,
                 "justify": "center",
                 "align": "center"
@@ -3949,7 +3949,7 @@
                 "align": "flex-start"
               },
               "d": {
-                "area": "5/2/20/20",
+                "area": "6/2/21/21",
                 "z": 12,
                 "justify": "flex-start",
                 "align": "flex-start"
@@ -3967,7 +3967,7 @@
                 "align": "flex-start"
               },
               "d": {
-                "area": "21/14/34/25",
+                "area": "22/14/36/26",
                 "z": 11,
                 "justify": "flex-start",
                 "align": "flex-start"
@@ -3985,7 +3985,7 @@
                 "align": "flex-start"
               },
               "d": {
-                "area": "21/3/34/14",
+                "area": "22/2/36/14",
                 "z": 10,
                 "justify": "flex-start",
                 "align": "flex-start"
@@ -4779,7 +4779,7 @@
                 "align": "flex-start"
               },
               "d": {
-                "area": "5/4/28/24",
+                "area": "5/2/28/26",
                 "z": 9,
                 "justify": "flex-start",
                 "align": "flex-start"
@@ -4797,7 +4797,7 @@
                 "align": "flex-start"
               },
               "d": {
-                "area": "28/4/51/24",
+                "area": "28/2/51/26",
                 "z": 10,
                 "justify": "flex-start",
                 "align": "flex-start"
