@@ -25,7 +25,7 @@ function textNode(b, themeName) {
     const ty = theme.type[p.type];
     for (const r of p.runs) {
       const color = r.color ? (r.color[0] === '#' ? r.color : theme.palette[r.color]) : th[/^h/.test(p.type) ? 'h' : p.type];
-      const st = { fontFamily: ty.font, fontSize: ty.size, fontWeight: r.bold ? 700 : 600, fills: [{ type: 'SOLID', color: hexToRgb(color) }], ...(r.href ? { hyperlink: { type: 'URL', url: r.href.startsWith('/') ? 'https://le-beaver.github.io/seoyoungkong-art' + r.href : r.href } } : {}) };
+      const st = { fontFamily: ty.font, fontSize: (b.fx && b.fx.fs) || ty.size, fontWeight: r.bold ? 700 : 600, fills: [{ type: 'SOLID', color: hexToRgb(color) }], ...(r.href ? { hyperlink: { type: 'URL', url: r.href.startsWith('/') ? 'https://le-beaver.github.io/seoyoungkong-art' + r.href : r.href } } : {}) };
       const k = JSON.stringify(st); if (!ids[k]) { ids[k] = nextId++; table[ids[k]] = st; }
       chars += r.text; over.push(...Array(r.text.length).fill(ids[k]));
     }
@@ -39,9 +39,9 @@ const pages = [];
 for (const page of site.pages) {
   const sections = []; let y = 0;
   page.sections.forEach((sec, si) => {
-    const pt = 0; const h = sec.rowsDesktop * (rowH + g.gap);
+    const pt = 0; const h = sec.exact && sec.fx ? sec.fx.h : sec.rowsDesktop * (rowH + g.gap);
     const children = sec.blocks.map(b => {
-      const bx = box(b.d.area, pt); const abs = { x: bx.x, y: y + bx.y, width: bx.width, height: bx.height };
+      const bx = sec.exact && b.fx ? { x: b.fx.x, y: b.fx.y, width: b.fx.w, height: b.fx.h } : box(b.d.area, pt); const abs = { x: bx.x, y: y + bx.y, width: bx.width, height: bx.height };
       const base = { id: `${nid++}:1`, name: b.type, absoluteBoundingBox: abs };
       const data = { kind: 'block', id: b.id, type: b.type, seed, area: b.d.area, box: JSON.stringify([bx.x, bx.y, bx.width, bx.height]) };
       if (b.type === 'text') { const t = textNode(b, sec.theme); data.chars = t.characters; return { ...base, ...t, sharedPluginData: { sqsite: data } }; }
@@ -272,6 +272,24 @@ check('moving a layer back restores its original area', load().pages[0].sections
   doc.version = 'v3f8'; run(write('f3f8.json', doc));
   check('setting the shape colour back restores it', shapeColor().every(c => c === origName));
   delete shape.fills;
+}
+
+// 3x) Exact (Figma-placed) home section: moving a layer updates its exact box, and nothing else
+{
+  const home = pages.find(p => pd(p).slug === '/');
+  const hs = sections(home)[0];
+  const homeSec = () => load().pages.find(p => p.slug === '').sections[0];
+  if (homeSec().exact) {
+    const lyr = hs.children.find(c => pd(c).type === 'shape');
+    const id = pd(lyr).id, before = homeSec().blocks.find(b => b.id === id).fx;
+    lyr.absoluteBoundingBox = { ...lyr.absoluteBoundingBox, x: lyr.absoluteBoundingBox.x + 20 };
+    doc.version = 'v3x'; run(write('f3x.json', doc));
+    const after = homeSec().blocks.find(b => b.id === id).fx;
+    check('exact section: moving a shape in Figma moves it on the site', after.x === Math.round((before.x + 20) * 10) / 10 && after.y === before.y, JSON.stringify([before, after]));
+    lyr.absoluteBoundingBox = { ...lyr.absoluteBoundingBox, x: lyr.absoluteBoundingBox.x - 20 };
+    doc.version = 'v3y'; run(write('f3y.json', doc));
+    check('exact section: moving it back restores it', JSON.stringify(homeSec().blocks.find(b => b.id === id).fx) === JSON.stringify(before));
+  } else check('home section is exact', false);
 }
 
 // 4) Safety: wiping a page in Figma does not wipe the site

@@ -57,3 +57,7 @@ seoyoungkong.art is registered at Squarespace Domains (domain only, about $20/ye
 - `3d` → your 3D portfolio (Firebase), unchanged.
 
 GitHub: repo **Settings → Pages** has custom domain `www.seoyoungkong.art` with HTTPS enforced, and the repo variable `CUSTOM_DOMAIN` is `www.seoyoungkong.art`, so the site builds for the domain root. Don't delete those, or the site goes back to the github.io address.
+
+## Home tiles follow Figma exactly
+
+The home page's tile section is marked `"exact": true` in `content/site.json`. On desktop each tile, shape and label sits exactly where it is in the Figma Home frame, scaled to the window width (no 24-column rounding). Move or resize a layer there and publish: the site follows. Phones keep their own stacked layout. Any other section can opt in the same way.

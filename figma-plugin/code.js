@@ -109,7 +109,9 @@ async function imageFill(bytes) {
 }
 
 async function buildBlock(b, sec, theme, padTop, images, seed, parent) {
-  const bx = G.box(b.d.area, padTop);
+  // Exact sections keep each block where it was last drawn in Figma (fx = box in the section frame).
+  const exact = sec.exact && b.fx;
+  const bx = exact ? { x: b.fx.x, y: b.fx.y, w: b.fx.w, h: b.fx.h } : G.box(b.d.area, padTop);
   const meta = { kind: 'block', id: b.id, type: b.type, seed, area: b.d.area };
   let node;
   if (b.type === 'text') {
@@ -120,6 +122,10 @@ async function buildBlock(b, sec, theme, padTop, images, seed, parent) {
       node.textAutoResize = 'WIDTH_AND_HEIGHT';
       const s = Math.min(bx.w / Math.max(1, node.width), bx.h / Math.max(1, node.height));
       scale = s; fillText(node, b.paras, theme, scale);
+    }
+    if (exact && b.fx.fs) {
+      const cur = Math.max(...node.getStyledTextSegments(['fontSize']).map(x => x.fontSize));
+      if (cur && Math.abs(cur - b.fx.fs) > 0.05) { scale *= b.fx.fs / cur; fillText(node, b.paras, theme, scale); }
     }
     node.textAutoResize = 'HEIGHT';
     node.resize(bx.w, Math.max(1, node.height));
@@ -254,6 +260,7 @@ function galleryRows(b) {
 }
 
 function sectionHeight(sec) {
+  if (sec.exact && sec.fx) return { h: sec.fx.h, padTop: 0 };
   const gal = galleryOf(sec);
   if (gal) return { h: galleryRows(gal).h, padTop: G.gutter };
   const content = G.rowsHeight(sec.rowsDesktop);

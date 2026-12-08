@@ -179,7 +179,8 @@ const fxOf = (n, box) => {
   const r = v => Math.round(v * 10) / 10;
   const fx = { x: r(box.x), y: r(box.y), w: r(box.width), h: r(box.height) };
   if (n.type === 'TEXT') {
-    const sizes = [n.style && n.style.fontSize, ...Object.values(n.styleOverrideTable || {}).map(o => o.fontSize)].filter(Boolean);
+    const over = Object.values(n.styleOverrideTable || {}).map(o => o.fontSize).filter(Boolean);
+    const sizes = over.length ? over : [n.style && n.style.fontSize].filter(Boolean);
     if (sizes.length) fx.fs = r(Math.max(...sizes));
   }
   return fx;
@@ -275,7 +276,7 @@ for (const pf of pageFrames) {
       } else skipped.push(`${page.title} / ${sf.name}: background ${bgNow} is not one of the site's section colors`);
     }
     kept.set(sec.sid, sf.absoluteBoundingBox ? sf.absoluteBoundingBox.y : 0);
-    if (sf.absoluteBoundingBox) { const fx = { w: Math.round(sf.absoluteBoundingBox.width * 10) / 10, h: Math.round(sf.absoluteBoundingBox.height * 10) / 10 }; if (JSON.stringify(sec.fx) !== JSON.stringify(fx)) { sec.fx = fx; sidsAdded = true; } }
+    if (sec.exact && sf.absoluteBoundingBox) { const fx = { w: Math.round(sf.absoluteBoundingBox.width * 10) / 10, h: Math.round(sf.absoluteBoundingBox.height * 10) / 10 }; if (JSON.stringify(sec.fx) !== JSON.stringify(fx)) { sec.fx = fx; sidsAdded = true; } }
     total += sec.blocks.filter(b => b.type !== 'gallery').length;
     const padTop = +sd.padTop || 0;
     const present = new Set();
@@ -290,7 +291,7 @@ for (const pf of pageFrames) {
       // and layers copied in from another section or page, become new blocks cloned from their source.
       const isOwn = d.kind === 'block' && !seenIds.has(d.id) && sec.blocks.some(b => b.id === d.id);
       if (d.kind === 'block') seenIds.add(d.id);
-      if (n.visible !== false) fxJobs.push([sec, isOwn ? d.id : figId(n), fxOf(n, box)]);
+      if (sec.exact && n.visible !== false) fxJobs.push([sec, isOwn ? d.id : figId(n), fxOf(n, box)]);
       if (!isOwn) {
         if (n.visible === false) continue;
         const img = imageFillOf(n);
