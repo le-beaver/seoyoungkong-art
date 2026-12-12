@@ -389,8 +389,9 @@ for (const pf of pageFrames) {
 
       // A link set in Figma on a bubble or its words (Prototype → Open link, or a whole-text link) makes the block clickable.
       if (block.type === 'shape' || block.type === 'text') {
-        const wholeLink = isText && (n.characterStyleOverrides || []).length && (n.characterStyleOverrides || []).every(i => n.styleOverrideTable?.[i]?.hyperlink)
-          ? n.styleOverrideTable[n.characterStyleOverrides[0]].hyperlink.url : null;
+        const ov = n.characterStyleOverrides || [];
+        const wholeLink = isText && ov.length && ov.length === (n.characters || '').length && ov.every(i => n.styleOverrideTable?.[i]?.hyperlink?.url)
+          ? n.styleOverrideTable[ov[0]].hyperlink.url : null;
         const raw = n.openUrl || wholeLink;
         const linkTo = raw && relHref(raw);
         if (linkTo && linkTo !== block.href) pending.push(async () => { block.href = linkTo; out(`${page.title}: ${block.type} link → ${linkTo}`); });

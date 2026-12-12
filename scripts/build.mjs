@@ -159,10 +159,14 @@ function renderBlock(b, clusterArea, opts = {}) {
   }
   // A shape or text with a link covers its whole box with it (a bubble and its words click through together).
   // Shapes carry the link for the mouse only; the text keeps the single keyboard stop and accessible name.
-  const cover = b.href && (b.type === 'shape' || b.type === 'text')
-    ? `<a class="block-link" href="${esc(b.href)}"${b.target ? ` target="${b.target}" rel="noopener"` : ''}${b.type === 'shape' ? ' tabindex="-1" aria-hidden="true"' : ` aria-label="${esc(linkName(b))}"`}></a>`
-    : '';
-  return `<div class="fe-block fe-block-${b.id}" style="${vars}"><div class="${cls}" id="block-${b.id}"><div class="sqs-block-content">${inner}</div></div>${cover}</div>`;
+  const linkTag = extra => `<a class="block-link" href="${esc(b.href)}"${b.target ? ` target="${b.target}" rel="noopener"` : ''}${extra}></a>`;
+  const isLinked = b.href && (b.type === 'shape' || b.type === 'text');
+  const mouseOnly = ' tabindex="-1" aria-hidden="true"';
+  // Text boxes from Figma are often shorter than their words (they overflow the box), so the text carries a second
+  // link inside its content that grows with the words; the box-sized one keeps the rest of the box clickable.
+  const cover = isLinked ? linkTag(mouseOnly) : '';
+  const inContent = isLinked && b.type === 'text' ? linkTag(` aria-label="${esc(linkName(b))}"`) : '';
+  return `<div class="fe-block fe-block-${b.id}" style="${vars}"><div class="${cls}" id="block-${b.id}"><div class="sqs-block-content${inContent ? ' has-link' : ''}">${inner}${inContent}</div></div>${cover}</div>`;
 }
 
 // Squarespace "gallery strips" section: justified rows of images, all of one row the same height.

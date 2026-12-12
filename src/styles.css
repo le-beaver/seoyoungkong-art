@@ -229,6 +229,7 @@ main { padding-top: var(--hdr-h); }
   .mrow.n3 > .mcl { flex: 0 0 calc((100% - 24px) / 3); }
 }
 .block-link { position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
+.sqs-block-content.has-link { position: relative; }
 .block-link:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
 .fe-block { position: relative; min-width: 0; grid-area: var(--am); z-index: var(--zm); display: flex; }
 @media (min-width: 768px) { .fe-block { grid-area: var(--ad); z-index: var(--zd); } }
