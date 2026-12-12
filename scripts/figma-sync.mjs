@@ -387,6 +387,15 @@ for (const pf of pageFrames) {
       const fresh = !prev || prev.seed !== d.seed;
       const isText = n.type === 'TEXT';
 
+      // A link set in Figma on a bubble or its words (Prototype → Open link, or a whole-text link) makes the block clickable.
+      if (block.type === 'shape' || block.type === 'text') {
+        const wholeLink = isText && (n.characterStyleOverrides || []).length && (n.characterStyleOverrides || []).every(i => n.styleOverrideTable?.[i]?.hyperlink)
+          ? n.styleOverrideTable[n.characterStyleOverrides[0]].hyperlink.url : null;
+        const raw = n.openUrl || wholeLink;
+        const linkTo = raw && relHref(raw);
+        if (linkTo && linkTo !== block.href) pending.push(async () => { block.href = linkTo; out(`${page.title}: ${block.type} link → ${linkTo}`); });
+      }
+
       // position / size: work out the grid area from where the layer is now, relative to where the
       // plugin put it (orig box + orig area). Applies on any move since the last sync, including moving back.
       let orig; try { orig = JSON.parse(d.box || 'null'); } catch { orig = null; }

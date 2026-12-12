@@ -363,6 +363,8 @@ function textFields(node) {
 function serialize(node, imagesWanted) {
   const out = { id: node.id, type: node.type, name: node.name, visible: node.visible, absoluteBoundingBox: node.absoluteBoundingBox };
   const data = pluginDataOf(node); if (data) out.sharedPluginData = data;
+  // "Open link" prototype interaction on a layer (the link chip Figma draws beside it) becomes its site link.
+  try { for (const r of node.reactions || []) for (const a of (r.actions || (r.action ? [r.action] : []))) if (a && a.type === 'URL' && a.url) { out.openUrl = a.url; break; } } catch (e) {}
   if (node.type === 'TEXT') Object.assign(out, textFields(node));
   else if ('fills' in node) out.fills = paints(node.fills);
   // images we need to upload: new layers, or a fill that differs from what the plugin put there

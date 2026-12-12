@@ -157,7 +157,12 @@ function renderBlock(b, clusterArea, opts = {}) {
     default:
       return '';
   }
-  return `<div class="fe-block fe-block-${b.id}" style="${vars}"><div class="${cls}" id="block-${b.id}"><div class="sqs-block-content">${inner}</div></div></div>`;
+  // A shape or text with a link covers its whole box with it (a bubble and its words click through together).
+  // Shapes carry the link for the mouse only; the text keeps the single keyboard stop and accessible name.
+  const cover = b.href && (b.type === 'shape' || b.type === 'text')
+    ? `<a class="block-link" href="${esc(b.href)}"${b.target ? ` target="${b.target}" rel="noopener"` : ''}${b.type === 'shape' ? ' tabindex="-1" aria-hidden="true"' : ` aria-label="${esc(linkName(b))}"`}></a>`
+    : '';
+  return `<div class="fe-block fe-block-${b.id}" style="${vars}"><div class="${cls}" id="block-${b.id}"><div class="sqs-block-content">${inner}</div></div>${cover}</div>`;
 }
 
 // Squarespace "gallery strips" section: justified rows of images, all of one row the same height.
